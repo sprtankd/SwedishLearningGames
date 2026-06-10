@@ -1,0 +1,7768 @@
+{
+ "themes": [
+  "Essentials & Pronouns",
+  "Common Verbs (Basics)",
+  "Time & Calendar",
+  "Family & People",
+  "Home & Furniture",
+  "Food & Drink",
+  "Body & Health",
+  "Nature & Weather",
+  "City & Transport",
+  "Feelings & Personality",
+  "Work & Career",
+  "Society & Politics",
+  "Adjectives (Describing)",
+  "Adverbs & Connectors",
+  "Numbers & Measurements",
+  "Colors & Shopping",
+  "Actions & Movement",
+  "Communication & Media",
+  "More Useful Verbs",
+  "More Useful Nouns",
+  "More Adjectives & Descriptors",
+  "Expressions & Phrases",
+  "Tech & IT (For Software Engineers)",
+  "Education & Learning"
+ ],
+ "tips": {
+  "Essentials & Pronouns": "Swedish pronouns follow similar patterns to English: jag/I, vi/we, du/you. The tricky one is 'de' (they) — pronounced 'dom'!",
+  "Common Verbs (Basics)": "Swedish verb groups: Group 1 ends in -ar (talar), Group 2 in -er (ringer). Present tense always ends in -r!",
+  "Time & Calendar": "Days end in -dag (like English -day). Months are almost identical to English — easy wins!",
+  "Family & People": "Many family words resemble English/German: mamma/mom, syster/sister, son/son.",
+  "Home & Furniture": "Compound nouns are huge in Swedish: kyl+skåp = refrigerator, tvätt+maskin = washing machine.",
+  "Food & Drink": "Swedish food words often resemble English: kaffe/coffee, te/tea, frukt/fruit.",
+  "Body & Health": "Medical terms often come from Latin/Greek — similar across languages: allergi, diagnos, symptom.",
+  "Nature & Weather": "Weather small-talk is huge in Sweden! Master: sol(sun), regn(rain), snö(snow), vind(wind).",
+  "City & Transport": "Many transport words are international: buss, taxi, station, trafik — almost free vocabulary!",
+  "Feelings & Personality": "Most personality adjectives end in a familiar suffix: -isk (like English -ic): optimistisk, realistisk.",
+  "Work & Career": "Office vocabulary overlaps heavily: projekt, budget, deadline, schema, CV.",
+  "Society & Politics": "Abstract nouns often end in -het (frihet/freedom), -tion (information), -skap (vänskap/friendship).",
+  "Adjectives (Describing)": "Swedish adjectives agree with the noun: en stor bil, ett stort hus, stora bilar. Master en/ett/plural!",
+  "Adverbs & Connectors": "Connectors make you sound fluent fast: dessutom(moreover), däremot(however), alltså(therefore).",
+  "Numbers & Measurements": "Numbers 1-12 are unique. 13-19 add -ton. 20-90 add -tio. Then it's like English!",
+  "Colors & Shopping": "Colors are adjectives — they change form: röd/rött/röda. Practice with objects: röd bil, rött hus.",
+  "Actions & Movement": "Particle verbs are key: gå ut(go out), komma in(come in), åka hem(go home).",
+  "Communication & Media": "Digital vocabulary is largely English-derived: mejla, googla, chatta, blogga — use what you know!",
+  "More Useful Verbs": "Particle verbs are key in Swedish: hålla med(agree), bry sig(care), slappna av(relax). Learn them as fixed phrases!",
+  "More Useful Nouns": "Abstract nouns often end in -het (frihet/freedom), -skap (vänskap/friendship), -else (händelse/event), -ning (förändring/change).",
+  "More Adjectives & Descriptors": "Lagom = uniquely Swedish! It means 'just the right amount' — not too much, not too little. Very useful in daily life!",
+  "Expressions & Phrases": "Learn expressions as whole chunks — don't translate word by word! 'Det gör inget' literally means 'it does nothing' but means 'it doesn't matter'.",
+  "Tech & IT (For Software Engineers)": "Great news: most tech words are international! Server, bugg, deploy, sprint — you already know them. Focus on Swedish-specific terms like 'utvecklare' (developer).",
+  "Education & Learning": "Many education words end in -ning (utbildning, övning, anteckning). The suffix -bok means 'book': lärobok(textbook), ordbok(dictionary)."
+ },
+ "words": [
+  {
+   "sv": "jag",
+   "en": "I",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Jag heter Anna.",
+   "sentence_en": "I am called Anna."
+  },
+  {
+   "sv": "du",
+   "en": "you",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Vad heter du?",
+   "sentence_en": "What is your name?"
+  },
+  {
+   "sv": "han",
+   "en": "he",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Han bor i Stockholm.",
+   "sentence_en": "He lives in Stockholm."
+  },
+  {
+   "sv": "hon",
+   "en": "she",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Hon arbetar som lärare.",
+   "sentence_en": "She works as a teacher."
+  },
+  {
+   "sv": "vi",
+   "en": "we",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Vi ska gå nu.",
+   "sentence_en": "We will go now."
+  },
+  {
+   "sv": "de",
+   "en": "they",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "De kommer imorgon.",
+   "sentence_en": "They come tomorrow."
+  },
+  {
+   "sv": "det",
+   "en": "it / that",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Det är bra.",
+   "sentence_en": "That is good."
+  },
+  {
+   "sv": "den",
+   "en": "it (en-word)",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Den är röd.",
+   "sentence_en": "It is red."
+  },
+  {
+   "sv": "mig",
+   "en": "me",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Kan du hjälpa mig?",
+   "sentence_en": "Can you help me?"
+  },
+  {
+   "sv": "dig",
+   "en": "you (obj)",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Jag ser dig.",
+   "sentence_en": "I see you."
+  },
+  {
+   "sv": "honom",
+   "en": "him",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Ge det till honom.",
+   "sentence_en": "Give it to him."
+  },
+  {
+   "sv": "henne",
+   "en": "her",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Jag ringde henne.",
+   "sentence_en": "I called her."
+  },
+  {
+   "sv": "oss",
+   "en": "us",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "De besökte oss.",
+   "sentence_en": "They visited us."
+  },
+  {
+   "sv": "dem",
+   "en": "them",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Vi träffade dem igår.",
+   "sentence_en": "We met them yesterday."
+  },
+  {
+   "sv": "min",
+   "en": "my",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Det är min bok.",
+   "sentence_en": "That is my book."
+  },
+  {
+   "sv": "din",
+   "en": "your",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Var är din bil?",
+   "sentence_en": "Where is your car?"
+  },
+  {
+   "sv": "hans",
+   "en": "his",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "hennes her/hers Hans dotter är liten.",
+   "sentence_en": "His daughter is small."
+  },
+  {
+   "sv": "sin",
+   "en": "his/her (refl)",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Hon tog sin väska.",
+   "sentence_en": "She took her (own) bag."
+  },
+  {
+   "sv": "vår",
+   "en": "our",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Vår skola är bra.",
+   "sentence_en": "Our school is good."
+  },
+  {
+   "sv": "deras",
+   "en": "their",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Deras barn är snälla.",
+   "sentence_en": "Their children are kind."
+  },
+  {
+   "sv": "vad",
+   "en": "what",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Vad gör du?",
+   "sentence_en": "What are you doing?"
+  },
+  {
+   "sv": "vem",
+   "en": "who",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Vem är det?",
+   "sentence_en": "Who is that?"
+  },
+  {
+   "sv": "vilken",
+   "en": "which",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Vilken film vill du se?",
+   "sentence_en": "Which movie do you want to see?"
+  },
+  {
+   "sv": "denna",
+   "en": "this",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Denna bok är intressant.",
+   "sentence_en": "This book is interesting."
+  },
+  {
+   "sv": "alla",
+   "en": "all / everyone",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Alla är välkomna.",
+   "sentence_en": "Everyone is welcome."
+  },
+  {
+   "sv": "ingen",
+   "en": "no one / none",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Ingen var hemma.",
+   "sentence_en": "No one was home."
+  },
+  {
+   "sv": "något",
+   "en": "something",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Vill du ha något?",
+   "sentence_en": "Do you want something?"
+  },
+  {
+   "sv": "varje",
+   "en": "every / each",
+   "pos": "pron",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Varje dag lär jag mig.",
+   "sentence_en": "Every day I learn."
+  },
+  {
+   "sv": "och",
+   "en": "and",
+   "pos": "conj",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Kaffe och te.",
+   "sentence_en": "Coffee and tea."
+  },
+  {
+   "sv": "eller",
+   "en": "or",
+   "pos": "conj",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Vill du ha te eller kaffe?",
+   "sentence_en": "Do you want tea or coffee?"
+  },
+  {
+   "sv": "men",
+   "en": "but",
+   "pos": "conj",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Jag vill men kan inte.",
+   "sentence_en": "I want to but I can't."
+  },
+  {
+   "sv": "att",
+   "en": "to / that",
+   "pos": "conj",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Jag vill att du kommer.",
+   "sentence_en": "I want you to come."
+  },
+  {
+   "sv": "som",
+   "en": "who / which / as",
+   "pos": "conj",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Mannen som bor här.",
+   "sentence_en": "The man who lives here."
+  },
+  {
+   "sv": "om",
+   "en": "if / about",
+   "pos": "prep",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Om du vill kan vi gå.",
+   "sentence_en": "If you want we can go."
+  },
+  {
+   "sv": "på",
+   "en": "on / at",
+   "pos": "prep",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Boken ligger på bordet.",
+   "sentence_en": "The book is on the table."
+  },
+  {
+   "sv": "i",
+   "en": "in",
+   "pos": "prep",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Jag bor i Sverige.",
+   "sentence_en": "I live in Sweden."
+  },
+  {
+   "sv": "med",
+   "en": "with",
+   "pos": "prep",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Jag åker med tåget.",
+   "sentence_en": "I go with the train."
+  },
+  {
+   "sv": "till",
+   "en": "to",
+   "pos": "prep",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Vi går till skolan.",
+   "sentence_en": "We walk to school."
+  },
+  {
+   "sv": "från",
+   "en": "from",
+   "pos": "prep",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Han kommer från Iran.",
+   "sentence_en": "He comes from Iran."
+  },
+  {
+   "sv": "för",
+   "en": "for / because",
+   "pos": "prep",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Det är för dig.",
+   "sentence_en": "It is for you."
+  },
+  {
+   "sv": "av",
+   "en": "of / by",
+   "pos": "prep",
+   "theme": "Essentials & Pronouns",
+   "sentence": "En kopp av kaffe.",
+   "sentence_en": "A cup of coffee."
+  },
+  {
+   "sv": "under",
+   "en": "under / during",
+   "pos": "prep",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Katten sitter under bordet.",
+   "sentence_en": "The cat sits under the table."
+  },
+  {
+   "sv": "över",
+   "en": "over / above",
+   "pos": "prep",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Fågeln flyger över sjön.",
+   "sentence_en": "The bird flies over the lake."
+  },
+  {
+   "sv": "mot",
+   "en": "towards / against",
+   "pos": "prep",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Vi går mot stationen.",
+   "sentence_en": "We walk towards the station."
+  },
+  {
+   "sv": "mellan",
+   "en": "between",
+   "pos": "prep",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Mellan huset och skolan.",
+   "sentence_en": "Between the house and the school."
+  },
+  {
+   "sv": "efter",
+   "en": "after",
+   "pos": "prep",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Vi äter efter jobbet.",
+   "sentence_en": "We eat after work."
+  },
+  {
+   "sv": "innan",
+   "en": "before",
+   "pos": "conj",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Innan du går, ring mig.",
+   "sentence_en": "Before you go, call me."
+  },
+  {
+   "sv": "här",
+   "en": "here",
+   "pos": "adv",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Kom här!",
+   "sentence_en": "Come here!"
+  },
+  {
+   "sv": "där",
+   "en": "there",
+   "pos": "adv",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Hon bor där.",
+   "sentence_en": "She lives there."
+  },
+  {
+   "sv": "nu",
+   "en": "now",
+   "pos": "adv",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Vi måste gå nu.",
+   "sentence_en": "We must go now."
+  },
+  {
+   "sv": "inte",
+   "en": "not",
+   "pos": "adv",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Jag förstår inte.",
+   "sentence_en": "I don't understand."
+  },
+  {
+   "sv": "ja",
+   "en": "yes",
+   "pos": "other",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Ja, tack!",
+   "sentence_en": "Yes, please!"
+  },
+  {
+   "sv": "nej",
+   "en": "no",
+   "pos": "other",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Nej, tack.",
+   "sentence_en": "No, thanks."
+  },
+  {
+   "sv": "tack",
+   "en": "thank you",
+   "pos": "other",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Tack så mycket!",
+   "sentence_en": "Thank you so much!"
+  },
+  {
+   "sv": "varsågod",
+   "en": "you're welcome",
+   "pos": "other",
+   "theme": "Essentials & Pronouns",
+   "sentence": "Varsågod, här är din mat.",
+   "sentence_en": "Here you go, here's your food."
+  },
+  {
+   "sv": "är",
+   "en": "am / is / are",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag är glad.",
+   "sentence_en": "I am happy."
+  },
+  {
+   "sv": "har",
+   "en": "have / has",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag har en hund.",
+   "sentence_en": "I have a dog."
+  },
+  {
+   "sv": "kan",
+   "en": "can / able to",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Kan du simma?",
+   "sentence_en": "Can you swim?"
+  },
+  {
+   "sv": "ska",
+   "en": "shall / will",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Vi ska resa imorgon.",
+   "sentence_en": "We will travel tomorrow."
+  },
+  {
+   "sv": "vill",
+   "en": "want",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag vill lära mig svenska.",
+   "sentence_en": "I want to learn Swedish."
+  },
+  {
+   "sv": "måste",
+   "en": "must / have to",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Du måste studera.",
+   "sentence_en": "You must study."
+  },
+  {
+   "sv": "får",
+   "en": "may / get",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Du får inte röka här.",
+   "sentence_en": "You may not smoke here."
+  },
+  {
+   "sv": "finns",
+   "en": "exist / there is",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Det finns mat i kylen.",
+   "sentence_en": "There is food in the fridge."
+  },
+  {
+   "sv": "vet",
+   "en": "know (fact)",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag vet inte.",
+   "sentence_en": "I don't know."
+  },
+  {
+   "sv": "tror",
+   "en": "believe / think",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag tror det regnar.",
+   "sentence_en": "I think it's raining."
+  },
+  {
+   "sv": "tycker",
+   "en": "think / feel",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag tycker om dig.",
+   "sentence_en": "I like you."
+  },
+  {
+   "sv": "ser",
+   "en": "see",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag ser en fågel.",
+   "sentence_en": "I see a bird."
+  },
+  {
+   "sv": "hör",
+   "en": "hear",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag hör musik.",
+   "sentence_en": "I hear music."
+  },
+  {
+   "sv": "säger",
+   "en": "say / tell",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Vad säger du?",
+   "sentence_en": "What are you saying?"
+  },
+  {
+   "sv": "gör",
+   "en": "do / make",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Vad gör du idag?",
+   "sentence_en": "What are you doing today?"
+  },
+  {
+   "sv": "går",
+   "en": "go / walk",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Vi går till skolan.",
+   "sentence_en": "We walk to school."
+  },
+  {
+   "sv": "kommer",
+   "en": "come / will",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Hon kommer snart.",
+   "sentence_en": "She's coming soon. tar take Jag tar bussen. — I take the bus. verb verb ger give Han ger mig boken. — He gives me the book."
+  },
+  {
+   "sv": "sätter",
+   "en": "put / set",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag sätter mig ner.",
+   "sentence_en": "I sit down."
+  },
+  {
+   "sv": "ligger",
+   "en": "lie (position)",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Katten ligger på soffan.",
+   "sentence_en": "The cat lies on the sofa."
+  },
+  {
+   "sv": "står",
+   "en": "stand",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Bilen står utanför.",
+   "sentence_en": "The car stands outside."
+  },
+  {
+   "sv": "sitter",
+   "en": "sit",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Vi sitter vid bordet.",
+   "sentence_en": "We sit at the table."
+  },
+  {
+   "sv": "äter",
+   "en": "eat",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Vi äter frukost klockan sju.",
+   "sentence_en": "We eat breakfast at seven."
+  },
+  {
+   "sv": "dricker",
+   "en": "drink",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag dricker kaffe varje dag.",
+   "sentence_en": "I drink coffee every day."
+  },
+  {
+   "sv": "sover",
+   "en": "sleep",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Barnet sover i sängen.",
+   "sentence_en": "The child sleeps in bed."
+  },
+  {
+   "sv": "läser",
+   "en": "read",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Hon läser en bok.",
+   "sentence_en": "She reads a book."
+  },
+  {
+   "sv": "skriver",
+   "en": "write",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag skriver ett brev.",
+   "sentence_en": "I write a letter."
+  },
+  {
+   "sv": "talar",
+   "en": "speak / talk",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Han talar svenska.",
+   "sentence_en": "He speaks Swedish."
+  },
+  {
+   "sv": "lyssnar",
+   "en": "listen",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag lyssnar på musik.",
+   "sentence_en": "I listen to music."
+  },
+  {
+   "sv": "förstår",
+   "en": "understand",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag förstår inte frågan.",
+   "sentence_en": "I don't understand the question."
+  },
+  {
+   "sv": "behöver",
+   "en": "need",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag behöver hjälp.",
+   "sentence_en": "I need help."
+  },
+  {
+   "sv": "börjar",
+   "en": "begin / start",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Skolan börjar klockan åtta.",
+   "sentence_en": "School starts at eight."
+  },
+  {
+   "sv": "slutar",
+   "en": "end / stop",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jobb slutar klockan fem.",
+   "sentence_en": "Work ends at five."
+  },
+  {
+   "sv": "köper",
+   "en": "buy",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag köper mat i affären.",
+   "sentence_en": "I buy food in the store."
+  },
+  {
+   "sv": "betalar",
+   "en": "pay",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Kan jag betala med kort?",
+   "sentence_en": "Can I pay by card?"
+  },
+  {
+   "sv": "arbetar",
+   "en": "work",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Hon arbetar som ingenjör.",
+   "sentence_en": "She works as an engineer."
+  },
+  {
+   "sv": "bor",
+   "en": "live / reside",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Vi bor i Göteborg.",
+   "sentence_en": "We live in Gothenburg."
+  },
+  {
+   "sv": "älskar",
+   "en": "love",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag älskar min familj.",
+   "sentence_en": "I love my family."
+  },
+  {
+   "sv": "öppnar",
+   "en": "open",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag öppnar dörren.",
+   "sentence_en": "I open the door."
+  },
+  {
+   "sv": "stänger",
+   "en": "close",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Stäng fönstret!",
+   "sentence_en": "Close the window!"
+  },
+  {
+   "sv": "hjälper",
+   "en": "help",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Kan du hjälpa mig?",
+   "sentence_en": "Can you help me?"
+  },
+  {
+   "sv": "frågar",
+   "en": "ask",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag frågar läraren.",
+   "sentence_en": "I ask the teacher."
+  },
+  {
+   "sv": "svarar",
+   "en": "answer",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Hon svarar på frågan.",
+   "sentence_en": "She answers the question."
+  },
+  {
+   "sv": "lär",
+   "en": "learn / teach",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag lär mig svenska.",
+   "sentence_en": "I'm learning Swedish."
+  },
+  {
+   "sv": "hittar",
+   "en": "find",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag hittar inte nyckeln.",
+   "sentence_en": "I can't find the key."
+  },
+  {
+   "sv": "väntar",
+   "en": "wait",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag väntar på bussen.",
+   "sentence_en": "I'm waiting for the bus."
+  },
+  {
+   "sv": "hoppas",
+   "en": "hope",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag hoppas det blir bra.",
+   "sentence_en": "I hope it'll be good."
+  },
+  {
+   "sv": "försöker",
+   "en": "try",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag försöker förstå.",
+   "sentence_en": "I'm trying to understand."
+  },
+  {
+   "sv": "känner",
+   "en": "feel / know",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag känner mig bra.",
+   "sentence_en": "I feel good."
+  },
+  {
+   "sv": "tänker",
+   "en": "think / plan",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag tänker åka hem.",
+   "sentence_en": "I'm thinking of going home."
+  },
+  {
+   "sv": "använder",
+   "en": "use",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Jag använder datorn.",
+   "sentence_en": "I use the computer."
+  },
+  {
+   "sv": "flyttar",
+   "en": "move",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Vi flyttar till Malmö.",
+   "sentence_en": "We're moving to Malmö."
+  },
+  {
+   "sv": "reser",
+   "en": "travel",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Vi reser till Spanien.",
+   "sentence_en": "We travel to Spain."
+  },
+  {
+   "sv": "kör",
+   "en": "drive",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Han kör bil till jobbet.",
+   "sentence_en": "He drives to work."
+  },
+  {
+   "sv": "springer",
+   "en": "run",
+   "pos": "verb",
+   "theme": "Common Verbs (Basics)",
+   "sentence": "Barnen springer i parken.",
+   "sentence_en": "The children run in the park."
+  },
+  {
+   "sv": "tid",
+   "en": "time",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Har du tid idag?",
+   "sentence_en": "Do you have time today?"
+  },
+  {
+   "sv": "dag",
+   "en": "day",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Det är en fin dag.",
+   "sentence_en": "It's a nice day."
+  },
+  {
+   "sv": "natt",
+   "en": "night",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "God natt!",
+   "sentence_en": "Good night!"
+  },
+  {
+   "sv": "morgon",
+   "en": "morning",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "God morgon!",
+   "sentence_en": "Good morning!"
+  },
+  {
+   "sv": "kväll",
+   "en": "evening",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "God kväll!",
+   "sentence_en": "Good evening!"
+  },
+  {
+   "sv": "timme",
+   "en": "hour",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Vi väntar en timme.",
+   "sentence_en": "We wait one hour."
+  },
+  {
+   "sv": "minut",
+   "en": "minute",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Fem minuter till.",
+   "sentence_en": "Five more minutes."
+  },
+  {
+   "sv": "sekund",
+   "en": "second",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Vänta en sekund!",
+   "sentence_en": "Wait a second!"
+  },
+  {
+   "sv": "vecka",
+   "en": "week",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Nästa vecka.",
+   "sentence_en": "Next week."
+  },
+  {
+   "sv": "månad",
+   "en": "month",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Vilken månad?",
+   "sentence_en": "Which month?"
+  },
+  {
+   "sv": "år",
+   "en": "year",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Förra året.",
+   "sentence_en": "Last year."
+  },
+  {
+   "sv": "idag",
+   "en": "today",
+   "pos": "adv",
+   "theme": "Time & Calendar",
+   "sentence": "Vad gör du idag?",
+   "sentence_en": "What are you doing today?"
+  },
+  {
+   "sv": "igår",
+   "en": "yesterday",
+   "pos": "adv",
+   "theme": "Time & Calendar",
+   "sentence": "Igår regnade det.",
+   "sentence_en": "Yesterday it rained."
+  },
+  {
+   "sv": "imorgon",
+   "en": "tomorrow",
+   "pos": "adv",
+   "theme": "Time & Calendar",
+   "sentence": "Vi ses imorgon.",
+   "sentence_en": "See you tomorrow."
+  },
+  {
+   "sv": "alltid",
+   "en": "always",
+   "pos": "adv",
+   "theme": "Time & Calendar",
+   "sentence": "Hon ler alltid.",
+   "sentence_en": "She always smiles."
+  },
+  {
+   "sv": "aldrig",
+   "en": "never",
+   "pos": "adv",
+   "theme": "Time & Calendar",
+   "sentence": "Jag dricker aldrig alkohol.",
+   "sentence_en": "I never drink alcohol."
+  },
+  {
+   "sv": "ofta",
+   "en": "often",
+   "pos": "adv",
+   "theme": "Time & Calendar",
+   "sentence": "Vi tränar ofta.",
+   "sentence_en": "We exercise often. ibland sometimes Ibland regnar det. — Sometimes it rains. adv adv sällan seldom / rarely Han reser sällan. — He rarely travels."
+  },
+  {
+   "sv": "redan",
+   "en": "already",
+   "pos": "adv",
+   "theme": "Time & Calendar",
+   "sentence": "Jag har redan ätit.",
+   "sentence_en": "I've already eaten."
+  },
+  {
+   "sv": "snart",
+   "en": "soon",
+   "pos": "adv",
+   "theme": "Time & Calendar",
+   "sentence": "Vi kommer snart.",
+   "sentence_en": "We're coming soon."
+  },
+  {
+   "sv": "sent",
+   "en": "late",
+   "pos": "adv",
+   "theme": "Time & Calendar",
+   "sentence": "Jag kom sent igår.",
+   "sentence_en": "I came late yesterday."
+  },
+  {
+   "sv": "tidigt",
+   "en": "early",
+   "pos": "adv",
+   "theme": "Time & Calendar",
+   "sentence": "Vi vaknar tidigt.",
+   "sentence_en": "We wake up early."
+  },
+  {
+   "sv": "sedan",
+   "en": "since / then",
+   "pos": "adv",
+   "theme": "Time & Calendar",
+   "sentence": "Sedan dess har jag bott här.",
+   "sentence_en": "Since then I've lived here."
+  },
+  {
+   "sv": "länge",
+   "en": "a long time",
+   "pos": "adv",
+   "theme": "Time & Calendar",
+   "sentence": "Vi har väntat länge.",
+   "sentence_en": "We've waited a long time."
+  },
+  {
+   "sv": "fortfarande",
+   "en": "still",
+   "pos": "adv",
+   "theme": "Time & Calendar",
+   "sentence": "Han bor fortfarande här.",
+   "sentence_en": "He still lives here."
+  },
+  {
+   "sv": "måndag",
+   "en": "Monday",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "På måndag börjar kursen.",
+   "sentence_en": "On Monday the course starts."
+  },
+  {
+   "sv": "tisdag",
+   "en": "Tuesday",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Vi ses på tisdag.",
+   "sentence_en": "See you on Tuesday."
+  },
+  {
+   "sv": "onsdag",
+   "en": "Wednesday",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Onsdag är mitt i veckan.",
+   "sentence_en": "Wednesday is mid-week."
+  },
+  {
+   "sv": "torsdag",
+   "en": "Thursday",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "I torsdags var det fest.",
+   "sentence_en": "Last Thursday there was a party."
+  },
+  {
+   "sv": "fredag",
+   "en": "Friday",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Äntligen fredag!",
+   "sentence_en": "Finally Friday!"
+  },
+  {
+   "sv": "lördag",
+   "en": "Saturday",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "På lördag ska vi handla.",
+   "sentence_en": "On Saturday we'll shop."
+  },
+  {
+   "sv": "söndag",
+   "en": "Sunday",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Söndag är vilodag.",
+   "sentence_en": "Sunday is a rest day."
+  },
+  {
+   "sv": "vår",
+   "en": "spring",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "På våren blommar träden.",
+   "sentence_en": "In spring the trees bloom."
+  },
+  {
+   "sv": "sommar",
+   "en": "summer",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Sommaren är varm.",
+   "sentence_en": "Summer is warm."
+  },
+  {
+   "sv": "höst",
+   "en": "autumn",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Löven faller på hösten.",
+   "sentence_en": "Leaves fall in autumn."
+  },
+  {
+   "sv": "vinter",
+   "en": "winter",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Vintern är kall och mörk.",
+   "sentence_en": "Winter is cold and dark."
+  },
+  {
+   "sv": "januari",
+   "en": "January",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Januari är kallast.",
+   "sentence_en": "January is coldest."
+  },
+  {
+   "sv": "februari",
+   "en": "February",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Februari är kort.",
+   "sentence_en": "February is short."
+  },
+  {
+   "sv": "mars",
+   "en": "March",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Våren börjar i mars.",
+   "sentence_en": "Spring begins in March."
+  },
+  {
+   "sv": "april",
+   "en": "April",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "April har regn.",
+   "sentence_en": "April has rain."
+  },
+  {
+   "sv": "maj",
+   "en": "May",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Maj är vacker.",
+   "sentence_en": "May is beautiful."
+  },
+  {
+   "sv": "juni",
+   "en": "June",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Midsommar är i juni.",
+   "sentence_en": "Midsummer is in June."
+  },
+  {
+   "sv": "juli",
+   "en": "July",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Juli är semestern.",
+   "sentence_en": "July is vacation."
+  },
+  {
+   "sv": "augusti",
+   "en": "August",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Augusti är varm.",
+   "sentence_en": "August is warm."
+  },
+  {
+   "sv": "september",
+   "en": "September",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Skolan börjar i september.",
+   "sentence_en": "School starts in September."
+  },
+  {
+   "sv": "oktober",
+   "en": "October",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Oktober har höstlov.",
+   "sentence_en": "October has autumn break."
+  },
+  {
+   "sv": "november",
+   "en": "November",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "November är mörk.",
+   "sentence_en": "November is dark."
+  },
+  {
+   "sv": "december",
+   "en": "December",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Jul är i december.",
+   "sentence_en": "Christmas is in December."
+  },
+  {
+   "sv": "klockan",
+   "en": "the time / o'clock",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Klockan är tre.",
+   "sentence_en": "It's three o'clock."
+  },
+  {
+   "sv": "helg",
+   "en": "weekend",
+   "pos": "noun",
+   "theme": "Time & Calendar",
+   "sentence": "Vad gör du på helgen?",
+   "sentence_en": "What do you do on weekends?"
+  },
+  {
+   "sv": "familj",
+   "en": "family",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Min familj bor i Sverige.",
+   "sentence_en": "My family lives in Sweden."
+  },
+  {
+   "sv": "mamma",
+   "en": "mom",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Min mamma lagar mat.",
+   "sentence_en": "My mom cooks food."
+  },
+  {
+   "sv": "pappa",
+   "en": "dad",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Pappa kör bil.",
+   "sentence_en": "Dad drives the car."
+  },
+  {
+   "sv": "barn",
+   "en": "child/children",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Barnen leker ute.",
+   "sentence_en": "The children play outside."
+  },
+  {
+   "sv": "son",
+   "en": "son",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Min son är fem år.",
+   "sentence_en": "My son is five years old."
+  },
+  {
+   "sv": "dotter",
+   "en": "daughter",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Dottern går i skolan.",
+   "sentence_en": "The daughter goes to school."
+  },
+  {
+   "sv": "bror",
+   "en": "brother",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Min bror bor i Lund.",
+   "sentence_en": "My brother lives in Lund."
+  },
+  {
+   "sv": "syster",
+   "en": "sister",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Systern studerar medicin.",
+   "sentence_en": "The sister studies medicine."
+  },
+  {
+   "sv": "man",
+   "en": "husband / man",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Min man arbetar hemifrån.",
+   "sentence_en": "My husband works from home."
+  },
+  {
+   "sv": "fru",
+   "en": "wife / Mrs",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Hans fru heter Maria.",
+   "sentence_en": "His wife is called Maria."
+  },
+  {
+   "sv": "förälder",
+   "en": "parent",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Föräldrarna är stolta.",
+   "sentence_en": "The parents are proud."
+  },
+  {
+   "sv": "morförälder",
+   "en": "grandparent",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Morföräldrarna bor på landet.",
+   "sentence_en": "Grandparents live in the country."
+  },
+  {
+   "sv": "kusin",
+   "en": "cousin",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Min kusin kommer på besök.",
+   "sentence_en": "My cousin is visiting."
+  },
+  {
+   "sv": "kompis",
+   "en": "friend (informal)",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Vi är bästa kompisar.",
+   "sentence_en": "We are best friends."
+  },
+  {
+   "sv": "vän",
+   "en": "friend",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Hon är min vän.",
+   "sentence_en": "She is my friend."
+  },
+  {
+   "sv": "granne",
+   "en": "neighbor",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Grannen är trevlig.",
+   "sentence_en": "The neighbor is nice."
+  },
+  {
+   "sv": "flicka",
+   "en": "girl",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "pojke boy Flickan leker i parken.",
+   "sentence_en": "The girl plays in the park."
+  },
+  {
+   "sv": "kvinna",
+   "en": "woman",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Kvinnan jobbar på banken.",
+   "sentence_en": "The woman works at the bank."
+  },
+  {
+   "sv": "man",
+   "en": "man",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Mannen väntar vid dörren.",
+   "sentence_en": "The man waits at the door."
+  },
+  {
+   "sv": "bebis",
+   "en": "baby",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Bebisen sover mycket.",
+   "sentence_en": "The baby sleeps a lot."
+  },
+  {
+   "sv": "tonåring",
+   "en": "teenager",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Tonåringen spelar gitarr.",
+   "sentence_en": "The teenager plays guitar."
+  },
+  {
+   "sv": "vuxen",
+   "en": "adult",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Vuxna dricker kaffe.",
+   "sentence_en": "Adults drink coffee."
+  },
+  {
+   "sv": "pensionär",
+   "en": "retiree",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Pensionären går promenader.",
+   "sentence_en": "The retiree takes walks."
+  },
+  {
+   "sv": "person",
+   "en": "person",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Den personen är trevlig.",
+   "sentence_en": "That person is nice."
+  },
+  {
+   "sv": "människa",
+   "en": "human being",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Alla människor är lika.",
+   "sentence_en": "All humans are equal."
+  },
+  {
+   "sv": "folk",
+   "en": "people / folk",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Mycket folk i affären.",
+   "sentence_en": "Many people in the store."
+  },
+  {
+   "sv": "chef",
+   "en": "boss / manager",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Min chef är snäll.",
+   "sentence_en": "My boss is kind."
+  },
+  {
+   "sv": "kollega",
+   "en": "colleague",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Jag äter lunch med kollegor.",
+   "sentence_en": "I eat lunch with colleagues."
+  },
+  {
+   "sv": "lärare",
+   "en": "teacher",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Läraren förklarar grammatik.",
+   "sentence_en": "The teacher explains grammar."
+  },
+  {
+   "sv": "elev",
+   "en": "student / pupil",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Eleverna gör läxan.",
+   "sentence_en": "The students do homework."
+  },
+  {
+   "sv": "läkare",
+   "en": "doctor",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Läkaren undersökte mig.",
+   "sentence_en": "The doctor examined me."
+  },
+  {
+   "sv": "sjuksköterska",
+   "en": "nurse",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Sjuksköterskan tog blodtrycket.",
+   "sentence_en": "The nurse took blood pressure."
+  },
+  {
+   "sv": "polis",
+   "en": "police",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Polisen hjälpte oss.",
+   "sentence_en": "The police helped us."
+  },
+  {
+   "sv": "kund",
+   "en": "customer",
+   "pos": "noun",
+   "theme": "Family & People",
+   "sentence": "Kunden betalade kontant.",
+   "sentence_en": "The customer paid cash."
+  },
+  {
+   "sv": "hus",
+   "en": "house",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Vi bor i ett rött hus.",
+   "sentence_en": "We live in a red house."
+  },
+  {
+   "sv": "lägenhet",
+   "en": "apartment",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Lägenheten har tre rum.",
+   "sentence_en": "The apartment has three rooms."
+  },
+  {
+   "sv": "rum",
+   "en": "room",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Mitt rum är litet.",
+   "sentence_en": "My room is small."
+  },
+  {
+   "sv": "kök",
+   "en": "kitchen",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Vi lagar mat i köket.",
+   "sentence_en": "We cook in the kitchen."
+  },
+  {
+   "sv": "badrum",
+   "en": "bathroom",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Badrummet är på andra våningen.",
+   "sentence_en": "The bathroom is on the second floor."
+  },
+  {
+   "sv": "sovrum",
+   "en": "bedroom",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Sovrummet har stor säng.",
+   "sentence_en": "The bedroom has a big bed."
+  },
+  {
+   "sv": "vardagsrum",
+   "en": "living room",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Vi tittar på TV i vardagsrummet.",
+   "sentence_en": "We watch TV in the living room."
+  },
+  {
+   "sv": "hall",
+   "en": "hallway",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Skorna står i hallen.",
+   "sentence_en": "The shoes are in the hallway."
+  },
+  {
+   "sv": "balkong",
+   "en": "balcony",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Vi sitter på balkongen.",
+   "sentence_en": "We sit on the balcony."
+  },
+  {
+   "sv": "trädgård",
+   "en": "garden",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Trädgården har blommor.",
+   "sentence_en": "The garden has flowers."
+  },
+  {
+   "sv": "dörr",
+   "en": "door",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Stäng dörren!",
+   "sentence_en": "Close the door!"
+  },
+  {
+   "sv": "fönster",
+   "en": "window",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Öppna fönstret.",
+   "sentence_en": "Open the window."
+  },
+  {
+   "sv": "golv",
+   "en": "floor",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Golvet är rent.",
+   "sentence_en": "The floor is clean."
+  },
+  {
+   "sv": "tak",
+   "en": "roof / ceiling",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Taket läcker.",
+   "sentence_en": "The roof leaks."
+  },
+  {
+   "sv": "vägg",
+   "en": "wall",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Tavlan hänger på väggen.",
+   "sentence_en": "The painting hangs on the wall."
+  },
+  {
+   "sv": "trappa",
+   "en": "stairs",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Vi går uppför trappan.",
+   "sentence_en": "We walk up the stairs."
+  },
+  {
+   "sv": "hiss",
+   "en": "elevator",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Ta hissen till tredje våningen.",
+   "sentence_en": "Take the elevator to the third floor."
+  },
+  {
+   "sv": "bord",
+   "en": "table",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Maten står på bordet.",
+   "sentence_en": "The food is on the table."
+  },
+  {
+   "sv": "stol",
+   "en": "chair",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Sitt ner på stolen.",
+   "sentence_en": "Sit down on the chair."
+  },
+  {
+   "sv": "soffa",
+   "en": "sofa",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Soffan är bekväm.",
+   "sentence_en": "The sofa is comfortable."
+  },
+  {
+   "sv": "säng",
+   "en": "bed",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Jag bäddade sängen.",
+   "sentence_en": "I made the bed."
+  },
+  {
+   "sv": "hylla",
+   "en": "shelf",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Böckerna står på hyllan.",
+   "sentence_en": "The books are on the shelf."
+  },
+  {
+   "sv": "skåp",
+   "en": "cupboard",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Glas finns i skåpet.",
+   "sentence_en": "Glasses are in the cupboard."
+  },
+  {
+   "sv": "lampa",
+   "en": "lamp",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Tänd lampan!",
+   "sentence_en": "Turn on the lamp!"
+  },
+  {
+   "sv": "spegel",
+   "en": "mirror",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Jag ser mig i spegeln.",
+   "sentence_en": "I see myself in the mirror."
+  },
+  {
+   "sv": "matta",
+   "en": "carpet / rug",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Den röda mattan är fin.",
+   "sentence_en": "The red carpet is nice."
+  },
+  {
+   "sv": "gardin",
+   "en": "curtain",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Dra för gardinen.",
+   "sentence_en": "Draw the curtain."
+  },
+  {
+   "sv": "nyckel",
+   "en": "key",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Har du nyckeln?",
+   "sentence_en": "Do you have the key?"
+  },
+  {
+   "sv": "kylskåp",
+   "en": "refrigerator",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Mjölken är i kylskåpet.",
+   "sentence_en": "The milk is in the fridge."
+  },
+  {
+   "sv": "spis",
+   "en": "stove",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Stäng av spisen!",
+   "sentence_en": "Turn off the stove!"
+  },
+  {
+   "sv": "ugn",
+   "en": "oven",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Kakan gräddas i ugnen.",
+   "sentence_en": "The cake bakes in the oven."
+  },
+  {
+   "sv": "diskmaskin",
+   "en": "dishwasher",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Sätt på diskmaskinen.",
+   "sentence_en": "Start the dishwasher."
+  },
+  {
+   "sv": "tvättmaskin",
+   "en": "washing machine",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Tvättmaskinen är trasig.",
+   "sentence_en": "The washing machine is broken."
+  },
+  {
+   "sv": "dammsugare",
+   "en": "vacuum cleaner",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Jag dammsuger varje vecka.",
+   "sentence_en": "I vacuum every week."
+  },
+  {
+   "sv": "tallrik",
+   "en": "plate",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Lägg maten på tallriken.",
+   "sentence_en": "Put the food on the plate."
+  },
+  {
+   "sv": "glas",
+   "en": "glass",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Ett glas vatten, tack.",
+   "sentence_en": "A glass of water, please."
+  },
+  {
+   "sv": "kopp",
+   "en": "cup",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "En kopp kaffe.",
+   "sentence_en": "A cup of coffee. sked spoon Ge mig en sked. — Give me a spoon. noun noun gaffel fork Gaffeln ligger till vänster. — The fork is on the left."
+  },
+  {
+   "sv": "kniv",
+   "en": "knife",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Kniven är vass.",
+   "sentence_en": "The knife is sharp."
+  },
+  {
+   "sv": "handduk",
+   "en": "towel",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Handduken hänger i badrummet.",
+   "sentence_en": "The towel hangs in the bathroom."
+  },
+  {
+   "sv": "kudde",
+   "en": "pillow",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Jag behöver en extra kudde.",
+   "sentence_en": "I need an extra pillow."
+  },
+  {
+   "sv": "filt",
+   "en": "blanket",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Det är kallt, ta en filt.",
+   "sentence_en": "It's cold, take a blanket."
+  },
+  {
+   "sv": "tvål",
+   "en": "soap",
+   "pos": "noun",
+   "theme": "Home & Furniture",
+   "sentence": "Tvätta händerna med tvål.",
+   "sentence_en": "Wash your hands with soap."
+  },
+  {
+   "sv": "mat",
+   "en": "food",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Maten var god.",
+   "sentence_en": "The food was good."
+  },
+  {
+   "sv": "frukost",
+   "en": "breakfast",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Jag äter frukost klockan sju.",
+   "sentence_en": "I eat breakfast at seven."
+  },
+  {
+   "sv": "lunch",
+   "en": "lunch",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Vi äter lunch på jobbet.",
+   "sentence_en": "We eat lunch at work."
+  },
+  {
+   "sv": "middag",
+   "en": "dinner",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Middagen är klar!",
+   "sentence_en": "Dinner is ready!"
+  },
+  {
+   "sv": "kaffe",
+   "en": "coffee",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Vill du ha kaffe?",
+   "sentence_en": "Do you want coffee?"
+  },
+  {
+   "sv": "te",
+   "en": "tea",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "En kopp te, tack.",
+   "sentence_en": "A cup of tea, please."
+  },
+  {
+   "sv": "vatten",
+   "en": "water",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Jag dricker vatten.",
+   "sentence_en": "I drink water."
+  },
+  {
+   "sv": "mjölk",
+   "en": "milk",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Mjölken är slut.",
+   "sentence_en": "The milk is finished."
+  },
+  {
+   "sv": "juice",
+   "en": "juice",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Apelsinjuice till frukost.",
+   "sentence_en": "Orange juice for breakfast."
+  },
+  {
+   "sv": "öl",
+   "en": "beer",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Ett glas öl, tack.",
+   "sentence_en": "A glass of beer, please."
+  },
+  {
+   "sv": "vin",
+   "en": "wine",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Vi dricker rödvin.",
+   "sentence_en": "We drink red wine."
+  },
+  {
+   "sv": "bröd",
+   "en": "bread",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Jag köper bröd i bageriet.",
+   "sentence_en": "I buy bread at the bakery."
+  },
+  {
+   "sv": "smör",
+   "en": "butter",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Smör på brödet.",
+   "sentence_en": "Butter on the bread."
+  },
+  {
+   "sv": "ost",
+   "en": "cheese",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Svensk ost är gott.",
+   "sentence_en": "Swedish cheese is good."
+  },
+  {
+   "sv": "ägg",
+   "en": "egg",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Jag kokar ägg till frukost.",
+   "sentence_en": "I boil eggs for breakfast."
+  },
+  {
+   "sv": "kött",
+   "en": "meat",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Vi äter inte kött.",
+   "sentence_en": "We don't eat meat."
+  },
+  {
+   "sv": "kyckling",
+   "en": "chicken",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Grillad kyckling till middag.",
+   "sentence_en": "Grilled chicken for dinner. fisk fish Lax är en populär fisk. — Salmon is a popular fish. noun noun grönsak vegetable Ät dina grönsaker! — Eat your vegetables!"
+  },
+  {
+   "sv": "frukt",
+   "en": "fruit",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Frukt är nyttigt.",
+   "sentence_en": "Fruit is healthy."
+  },
+  {
+   "sv": "potatis",
+   "en": "potato",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Kokt potatis till middagen.",
+   "sentence_en": "Boiled potatoes for dinner."
+  },
+  {
+   "sv": "ris",
+   "en": "rice",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Vi äter ris med kyckling.",
+   "sentence_en": "We eat rice with chicken."
+  },
+  {
+   "sv": "pasta",
+   "en": "pasta",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Barnen älskar pasta.",
+   "sentence_en": "The children love pasta."
+  },
+  {
+   "sv": "soppa",
+   "en": "soup",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Varm soppa en kall dag.",
+   "sentence_en": "Warm soup on a cold day."
+  },
+  {
+   "sv": "sallad",
+   "en": "salad",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "En grön sallad.",
+   "sentence_en": "A green salad."
+  },
+  {
+   "sv": "socker",
+   "en": "sugar",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Socker i kaffet?",
+   "sentence_en": "Sugar in the coffee?"
+  },
+  {
+   "sv": "salt",
+   "en": "salt",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Lite salt, tack.",
+   "sentence_en": "A little salt, please."
+  },
+  {
+   "sv": "peppar",
+   "en": "pepper",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Salt och peppar.",
+   "sentence_en": "Salt and pepper."
+  },
+  {
+   "sv": "glass",
+   "en": "ice cream",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Barnen vill ha glass.",
+   "sentence_en": "The children want ice cream."
+  },
+  {
+   "sv": "kaka",
+   "en": "cake / cookie",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "En bit kaka?",
+   "sentence_en": "A piece of cake?"
+  },
+  {
+   "sv": "godis",
+   "en": "candy / sweets",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Lördagsgodis!",
+   "sentence_en": "Saturday candy!"
+  },
+  {
+   "sv": "recept",
+   "en": "recipe",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Har du ett bra recept?",
+   "sentence_en": "Do you have a good recipe?"
+  },
+  {
+   "sv": "restaurang",
+   "en": "restaurant",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Vi äter ute på restaurang.",
+   "sentence_en": "We eat out at a restaurant."
+  },
+  {
+   "sv": "meny",
+   "en": "menu",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Kan jag se menyn?",
+   "sentence_en": "Can I see the menu?"
+  },
+  {
+   "sv": "notan",
+   "en": "the bill",
+   "pos": "noun",
+   "theme": "Food & Drink",
+   "sentence": "Kan vi få notan?",
+   "sentence_en": "Can we get the bill?"
+  },
+  {
+   "sv": "hungrig",
+   "en": "hungry",
+   "pos": "adj",
+   "theme": "Food & Drink",
+   "sentence": "Jag är hungrig.",
+   "sentence_en": "I'm hungry."
+  },
+  {
+   "sv": "törstig",
+   "en": "thirsty",
+   "pos": "adj",
+   "theme": "Food & Drink",
+   "sentence": "Barnet är törstigt.",
+   "sentence_en": "The child is thirsty."
+  },
+  {
+   "sv": "mätt",
+   "en": "full (eaten)",
+   "pos": "adj",
+   "theme": "Food & Drink",
+   "sentence": "Jag är mätt, tack.",
+   "sentence_en": "I'm full, thanks."
+  },
+  {
+   "sv": "god",
+   "en": "good (taste)",
+   "pos": "adj",
+   "theme": "Food & Drink",
+   "sentence": "Maten var jättegod!",
+   "sentence_en": "The food was really good!"
+  },
+  {
+   "sv": "laga",
+   "en": "cook / fix",
+   "pos": "verb",
+   "theme": "Food & Drink",
+   "sentence": "Jag lagar middag.",
+   "sentence_en": "I'm cooking dinner."
+  },
+  {
+   "sv": "baka",
+   "en": "bake",
+   "pos": "verb",
+   "theme": "Food & Drink",
+   "sentence": "Vi bakar bullar.",
+   "sentence_en": "We bake buns."
+  },
+  {
+   "sv": "koka",
+   "en": "boil",
+   "pos": "verb",
+   "theme": "Food & Drink",
+   "sentence": "Koka vatten till teet.",
+   "sentence_en": "Boil water for the tea."
+  },
+  {
+   "sv": "steka",
+   "en": "fry",
+   "pos": "verb",
+   "theme": "Food & Drink",
+   "sentence": "Stek fisken i pannan.",
+   "sentence_en": "Fry the fish in the pan."
+  },
+  {
+   "sv": "smaka",
+   "en": "taste",
+   "pos": "verb",
+   "theme": "Food & Drink",
+   "sentence": "Smaka på soppan!",
+   "sentence_en": "Taste the soup!"
+  },
+  {
+   "sv": "kropp",
+   "en": "body",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Kroppen behöver vila.",
+   "sentence_en": "The body needs rest."
+  },
+  {
+   "sv": "huvud",
+   "en": "head",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Jag har ont i huvudet.",
+   "sentence_en": "I have a headache."
+  },
+  {
+   "sv": "öga",
+   "en": "eye",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Hon har blå ögon.",
+   "sentence_en": "She has blue eyes."
+  },
+  {
+   "sv": "öra",
+   "en": "ear",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Jag hör dåligt på vänster öra.",
+   "sentence_en": "I hear poorly in my left ear."
+  },
+  {
+   "sv": "näsa",
+   "en": "nose",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Min näsa är täppt.",
+   "sentence_en": "My nose is blocked."
+  },
+  {
+   "sv": "mun",
+   "en": "mouth",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Öppna munnen!",
+   "sentence_en": "Open your mouth!"
+  },
+  {
+   "sv": "tand",
+   "en": "tooth",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Jag borstar tänderna.",
+   "sentence_en": "I brush my teeth."
+  },
+  {
+   "sv": "hals",
+   "en": "throat / neck",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Jag har ont i halsen.",
+   "sentence_en": "I have a sore throat."
+  },
+  {
+   "sv": "axel",
+   "en": "shoulder",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Min axel gör ont.",
+   "sentence_en": "My shoulder hurts."
+  },
+  {
+   "sv": "arm",
+   "en": "arm",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Han bröt armen.",
+   "sentence_en": "He broke his arm."
+  },
+  {
+   "sv": "hand",
+   "en": "hand",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Tvätta händerna!",
+   "sentence_en": "Wash your hands!"
+  },
+  {
+   "sv": "finger",
+   "en": "finger",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Jag skar mig i fingret.",
+   "sentence_en": "I cut my finger."
+  },
+  {
+   "sv": "mage",
+   "en": "stomach",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Jag har ont i magen.",
+   "sentence_en": "I have a stomachache."
+  },
+  {
+   "sv": "rygg",
+   "en": "back",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Min rygg gör ont.",
+   "sentence_en": "My back hurts."
+  },
+  {
+   "sv": "ben",
+   "en": "leg / bone",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Jag har ont i benet.",
+   "sentence_en": "My leg hurts."
+  },
+  {
+   "sv": "fot",
+   "en": "foot",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Vi går till fots.",
+   "sentence_en": "We go on foot."
+  },
+  {
+   "sv": "knä",
+   "en": "knee",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Knäet är svullet.",
+   "sentence_en": "The knee is swollen. hjärta heart Hjärtat slår fort. — The heart beats fast. noun noun blod blood Jag behöver lämna blodprov. — I need to give a blood sample."
+  },
+  {
+   "sv": "hud",
+   "en": "skin",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Huden är torr.",
+   "sentence_en": "The skin is dry."
+  },
+  {
+   "sv": "hår",
+   "en": "hair",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Hon har långt hår.",
+   "sentence_en": "She has long hair."
+  },
+  {
+   "sv": "sjuk",
+   "en": "sick / ill",
+   "pos": "adj",
+   "theme": "Body & Health",
+   "sentence": "Jag är sjuk idag.",
+   "sentence_en": "I'm sick today."
+  },
+  {
+   "sv": "frisk",
+   "en": "healthy",
+   "pos": "adj",
+   "theme": "Body & Health",
+   "sentence": "Nu är jag frisk igen.",
+   "sentence_en": "Now I'm healthy again."
+  },
+  {
+   "sv": "trött",
+   "en": "tired",
+   "pos": "adj",
+   "theme": "Body & Health",
+   "sentence": "Jag är jättetrött.",
+   "sentence_en": "I'm really tired."
+  },
+  {
+   "sv": "feber",
+   "en": "fever",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Barnet har feber.",
+   "sentence_en": "The child has a fever."
+  },
+  {
+   "sv": "förkylning",
+   "en": "cold (illness)",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Jag har förkylning.",
+   "sentence_en": "I have a cold."
+  },
+  {
+   "sv": "hosta",
+   "en": "cough",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Hon har en svår hosta.",
+   "sentence_en": "She has a bad cough."
+  },
+  {
+   "sv": "huvudvärk",
+   "en": "headache",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Jag har huvudvärk.",
+   "sentence_en": "I have a headache."
+  },
+  {
+   "sv": "allergi",
+   "en": "allergy",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Jag har allergi mot nötter.",
+   "sentence_en": "I'm allergic to nuts."
+  },
+  {
+   "sv": "medicin",
+   "en": "medicine",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Ta din medicin!",
+   "sentence_en": "Take your medicine!"
+  },
+  {
+   "sv": "läkare",
+   "en": "doctor",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Jag måste gå till läkaren.",
+   "sentence_en": "I must go to the doctor."
+  },
+  {
+   "sv": "sjukhus",
+   "en": "hospital",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Han ligger på sjukhus.",
+   "sentence_en": "He is in the hospital."
+  },
+  {
+   "sv": "apotek",
+   "en": "pharmacy",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Apoteket stänger klockan sex.",
+   "sentence_en": "The pharmacy closes at six."
+  },
+  {
+   "sv": "tandläkare",
+   "en": "dentist",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Jag har tid hos tandläkaren.",
+   "sentence_en": "I have an appointment with the dentist."
+  },
+  {
+   "sv": "recept",
+   "en": "prescription",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Läkaren skrev ett recept.",
+   "sentence_en": "The doctor wrote a prescription."
+  },
+  {
+   "sv": "smärta",
+   "en": "pain",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Smärtan gick över.",
+   "sentence_en": "The pain went away."
+  },
+  {
+   "sv": "undersökning",
+   "en": "examination",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Resultaten från undersökningen.",
+   "sentence_en": "The results from the examination. motion exercise Motion är bra för hälsan. — Exercise is good for health."
+  },
+  {
+   "sv": "hälsa",
+   "en": "health / greet",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Hälsan är viktigast.",
+   "sentence_en": "Health is most important."
+  },
+  {
+   "sv": "vila",
+   "en": "rest",
+   "pos": "noun",
+   "theme": "Body & Health",
+   "sentence": "Du behöver vila.",
+   "sentence_en": "You need rest."
+  },
+  {
+   "sv": "väder",
+   "en": "weather",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Vädret är fint idag.",
+   "sentence_en": "The weather is nice today."
+  },
+  {
+   "sv": "sol",
+   "en": "sun",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Solen skiner.",
+   "sentence_en": "The sun is shining."
+  },
+  {
+   "sv": "regn",
+   "en": "rain",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Det regnar ute.",
+   "sentence_en": "It's raining outside."
+  },
+  {
+   "sv": "snö",
+   "en": "snow",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Snön faller tyst.",
+   "sentence_en": "The snow falls silently."
+  },
+  {
+   "sv": "vind",
+   "en": "wind",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Det blåser stark vind.",
+   "sentence_en": "A strong wind is blowing."
+  },
+  {
+   "sv": "moln",
+   "en": "cloud",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Himlen är full av moln.",
+   "sentence_en": "The sky is full of clouds."
+  },
+  {
+   "sv": "storm",
+   "en": "storm",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "En stor storm kommer.",
+   "sentence_en": "A big storm is coming."
+  },
+  {
+   "sv": "dimma",
+   "en": "fog",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Det är dimma på morgonen.",
+   "sentence_en": "There's fog in the morning."
+  },
+  {
+   "sv": "is",
+   "en": "ice",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Isen är hal.",
+   "sentence_en": "The ice is slippery."
+  },
+  {
+   "sv": "grad",
+   "en": "degree",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Det är tio grader ute.",
+   "sentence_en": "It's ten degrees outside."
+  },
+  {
+   "sv": "varmt",
+   "en": "warm",
+   "pos": "adj",
+   "theme": "Nature & Weather",
+   "sentence": "Det är varmt idag.",
+   "sentence_en": "It's warm today."
+  },
+  {
+   "sv": "kallt",
+   "en": "cold",
+   "pos": "adj",
+   "theme": "Nature & Weather",
+   "sentence": "Det är kallt ute.",
+   "sentence_en": "It's cold outside."
+  },
+  {
+   "sv": "himmel",
+   "en": "sky / heaven",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Himlen är blå.",
+   "sentence_en": "The sky is blue."
+  },
+  {
+   "sv": "träd",
+   "en": "tree",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Trädet är gammalt.",
+   "sentence_en": "The tree is old."
+  },
+  {
+   "sv": "blomma",
+   "en": "flower",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Blommorna är vackra.",
+   "sentence_en": "The flowers are beautiful."
+  },
+  {
+   "sv": "gräs",
+   "en": "grass",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Gräset är grönt.",
+   "sentence_en": "The grass is green."
+  },
+  {
+   "sv": "skog",
+   "en": "forest",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Vi går i skogen.",
+   "sentence_en": "We walk in the forest. sjö lake Vi badar i sjön. — We swim in the lake. noun noun hav sea / ocean Havet är stort. — The sea is big."
+  },
+  {
+   "sv": "berg",
+   "en": "mountain",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Bergen är höga.",
+   "sentence_en": "The mountains are high."
+  },
+  {
+   "sv": "älv",
+   "en": "river",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Älven rinner genom staden.",
+   "sentence_en": "The river runs through the city."
+  },
+  {
+   "sv": "strand",
+   "en": "beach",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Vi går till stranden.",
+   "sentence_en": "We go to the beach."
+  },
+  {
+   "sv": "ö",
+   "en": "island",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Sverige har många öar.",
+   "sentence_en": "Sweden has many islands."
+  },
+  {
+   "sv": "djur",
+   "en": "animal",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Barnen älskar djur.",
+   "sentence_en": "The children love animals."
+  },
+  {
+   "sv": "hund",
+   "en": "dog",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Hunden springer i parken.",
+   "sentence_en": "The dog runs in the park."
+  },
+  {
+   "sv": "katt",
+   "en": "cat",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Katten sover på soffan.",
+   "sentence_en": "The cat sleeps on the sofa."
+  },
+  {
+   "sv": "fågel",
+   "en": "bird",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Fågeln sjunger.",
+   "sentence_en": "The bird sings."
+  },
+  {
+   "sv": "fisk",
+   "en": "fish",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Fiskar simmar i sjön.",
+   "sentence_en": "Fish swim in the lake."
+  },
+  {
+   "sv": "häst",
+   "en": "horse",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Hästen galopperar.",
+   "sentence_en": "The horse gallops."
+  },
+  {
+   "sv": "ko",
+   "en": "cow",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Kon äter gräs.",
+   "sentence_en": "The cow eats grass."
+  },
+  {
+   "sv": "natur",
+   "en": "nature",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Naturen i Sverige är vacker.",
+   "sentence_en": "Nature in Sweden is beautiful."
+  },
+  {
+   "sv": "miljö",
+   "en": "environment",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Vi måste skydda miljön.",
+   "sentence_en": "We must protect the environment."
+  },
+  {
+   "sv": "luft",
+   "en": "air",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Luften är frisk.",
+   "sentence_en": "The air is fresh."
+  },
+  {
+   "sv": "jord",
+   "en": "earth / soil",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Plantera i jorden.",
+   "sentence_en": "Plant in the soil."
+  },
+  {
+   "sv": "eld",
+   "en": "fire",
+   "pos": "noun",
+   "theme": "Nature & Weather",
+   "sentence": "Vi tände en eld.",
+   "sentence_en": "We lit a fire."
+  },
+  {
+   "sv": "stad",
+   "en": "city / town",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Stockholm är en stor stad.",
+   "sentence_en": "Stockholm is a big city."
+  },
+  {
+   "sv": "gata",
+   "en": "street",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Vi bor på Kungsgatan.",
+   "sentence_en": "We live on Kungsgatan."
+  },
+  {
+   "sv": "väg",
+   "en": "road",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Vägen är lång.",
+   "sentence_en": "The road is long."
+  },
+  {
+   "sv": "bro",
+   "en": "bridge",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Bron går över älven.",
+   "sentence_en": "The bridge goes over the river."
+  },
+  {
+   "sv": "park",
+   "en": "park",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Vi promenerar i parken.",
+   "sentence_en": "We walk in the park."
+  },
+  {
+   "sv": "torg",
+   "en": "square / plaza",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Vi träffas på torget.",
+   "sentence_en": "We meet at the square."
+  },
+  {
+   "sv": "centrum",
+   "en": "center / downtown",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Affären ligger i centrum.",
+   "sentence_en": "The shop is in the center."
+  },
+  {
+   "sv": "affär",
+   "en": "shop / store",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Affären öppnar klockan nio.",
+   "sentence_en": "The store opens at nine."
+  },
+  {
+   "sv": "bank",
+   "en": "bank",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Jag går till banken.",
+   "sentence_en": "I go to the bank."
+  },
+  {
+   "sv": "bibliotek",
+   "en": "library",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Biblioteket har böcker.",
+   "sentence_en": "The library has books."
+  },
+  {
+   "sv": "skola",
+   "en": "school",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Barnen går i skolan.",
+   "sentence_en": "The children go to school."
+  },
+  {
+   "sv": "kyrka",
+   "en": "church",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Kyrkan är gammal.",
+   "sentence_en": "The church is old."
+  },
+  {
+   "sv": "kontor",
+   "en": "office",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Mitt kontor är på tredje våningen.",
+   "sentence_en": "My office is on the third floor."
+  },
+  {
+   "sv": "hotell",
+   "en": "hotel",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Vi bor på hotell.",
+   "sentence_en": "We stay at a hotel."
+  },
+  {
+   "sv": "flygplats",
+   "en": "airport",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Flyget går från Arlanda.",
+   "sentence_en": "The flight departs from Arlanda."
+  },
+  {
+   "sv": "station",
+   "en": "station",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Tåget avgår från stationen.",
+   "sentence_en": "The train departs from the station."
+  },
+  {
+   "sv": "hållplats",
+   "en": "bus stop",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Vänta vid hållplatsen.",
+   "sentence_en": "Wait at the bus stop."
+  },
+  {
+   "sv": "bil",
+   "en": "car",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Vi åker bil till jobbet.",
+   "sentence_en": "We drive to work."
+  },
+  {
+   "sv": "buss",
+   "en": "bus",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Bussen kommer om fem minuter.",
+   "sentence_en": "The bus comes in five minutes."
+  },
+  {
+   "sv": "tåg",
+   "en": "train",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Tåget är försenat.",
+   "sentence_en": "The train is delayed."
+  },
+  {
+   "sv": "tunnelbana",
+   "en": "subway / metro",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Ta tunnelbanan till Slussen.",
+   "sentence_en": "Take the subway to Slussen."
+  },
+  {
+   "sv": "spårvagn",
+   "en": "tram",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Spårvagnen går genom stan.",
+   "sentence_en": "The tram goes through town."
+  },
+  {
+   "sv": "cykel",
+   "en": "bicycle",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Jag cyklar till jobbet.",
+   "sentence_en": "I cycle to work."
+  },
+  {
+   "sv": "taxi",
+   "en": "taxi",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Vi tar en taxi hem.",
+   "sentence_en": "We take a taxi home."
+  },
+  {
+   "sv": "flygplan",
+   "en": "airplane",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Flygplanet landar snart.",
+   "sentence_en": "The airplane lands soon."
+  },
+  {
+   "sv": "båt",
+   "en": "boat",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Vi åker båt till ön.",
+   "sentence_en": "We take a boat to the island."
+  },
+  {
+   "sv": "biljett",
+   "en": "ticket",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Köp en biljett i appen.",
+   "sentence_en": "Buy a ticket in the app."
+  },
+  {
+   "sv": "körkort",
+   "en": "driver's license",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Har du körkort?",
+   "sentence_en": "Do you have a driver's license?"
+  },
+  {
+   "sv": "karta",
+   "en": "map",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Titta på kartan.",
+   "sentence_en": "Look at the map."
+  },
+  {
+   "sv": "trafik",
+   "en": "traffic",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Det är mycket trafik.",
+   "sentence_en": "There's a lot of traffic."
+  },
+  {
+   "sv": "parkering",
+   "en": "parking",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Parkeringen är full.",
+   "sentence_en": "The parking lot is full."
+  },
+  {
+   "sv": "bensin",
+   "en": "gasoline / petrol",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Vi behöver tanka bensin.",
+   "sentence_en": "We need to fill up gas."
+  },
+  {
+   "sv": "hastighet",
+   "en": "speed",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Kör inte för fort!",
+   "sentence_en": "Don't drive too fast!"
+  },
+  {
+   "sv": "riktning",
+   "en": "direction",
+   "pos": "noun",
+   "theme": "City & Transport",
+   "sentence": "Vilken riktning?",
+   "sentence_en": "Which direction?"
+  },
+  {
+   "sv": "höger",
+   "en": "right",
+   "pos": "adj",
+   "theme": "City & Transport",
+   "sentence": "Sväng höger.",
+   "sentence_en": "Turn right."
+  },
+  {
+   "sv": "vänster",
+   "en": "left",
+   "pos": "adj",
+   "theme": "City & Transport",
+   "sentence": "Sväng vänster.",
+   "sentence_en": "Turn left."
+  },
+  {
+   "sv": "rakt",
+   "en": "straight",
+   "pos": "adv",
+   "theme": "City & Transport",
+   "sentence": "Gå rakt fram.",
+   "sentence_en": "Go straight ahead."
+  },
+  {
+   "sv": "glad",
+   "en": "happy",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Jag är glad idag!",
+   "sentence_en": "I'm happy today!"
+  },
+  {
+   "sv": "ledsen",
+   "en": "sad",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Varför är du ledsen?",
+   "sentence_en": "Why are you sad?"
+  },
+  {
+   "sv": "arg",
+   "en": "angry",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Chefen blev arg.",
+   "sentence_en": "The boss got angry."
+  },
+  {
+   "sv": "rädd",
+   "en": "scared / afraid",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Barnet är rädd för mörkret.",
+   "sentence_en": "The child is afraid of the dark."
+  },
+  {
+   "sv": "trött",
+   "en": "tired",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Jag är så trött.",
+   "sentence_en": "I'm so tired."
+  },
+  {
+   "sv": "stressad",
+   "en": "stressed",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Hon är stressad på jobbet.",
+   "sentence_en": "She's stressed at work."
+  },
+  {
+   "sv": "nervös",
+   "en": "nervous",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Jag är nervös inför provet.",
+   "sentence_en": "I'm nervous about the test."
+  },
+  {
+   "sv": "orolig",
+   "en": "worried",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Mamma är orolig.",
+   "sentence_en": "Mom is worried."
+  },
+  {
+   "sv": "nöjd",
+   "en": "satisfied / pleased",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Jag är nöjd med resultatet.",
+   "sentence_en": "I'm satisfied with the result."
+  },
+  {
+   "sv": "stolt",
+   "en": "proud",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Vi är stolta över dig.",
+   "sentence_en": "We are proud of you."
+  },
+  {
+   "sv": "besviken",
+   "en": "disappointed",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Han blev besviken.",
+   "sentence_en": "He was disappointed."
+  },
+  {
+   "sv": "förvånad",
+   "en": "surprised",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Jag blev förvånad.",
+   "sentence_en": "I was surprised."
+  },
+  {
+   "sv": "ensam",
+   "en": "alone / lonely",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Hon känner sig ensam.",
+   "sentence_en": "She feels lonely."
+  },
+  {
+   "sv": "lugn",
+   "en": "calm / quiet",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Var lugn, det löser sig.",
+   "sentence_en": "Be calm, it'll work out."
+  },
+  {
+   "sv": "lycklig",
+   "en": "happy (deep)",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Vi är lyckliga tillsammans.",
+   "sentence_en": "We are happy together."
+  },
+  {
+   "sv": "kärlek",
+   "en": "love",
+   "pos": "noun",
+   "theme": "Feelings & Personality",
+   "sentence": "Kärlek är viktigt.",
+   "sentence_en": "Love is important."
+  },
+  {
+   "sv": "glädje",
+   "en": "joy",
+   "pos": "noun",
+   "theme": "Feelings & Personality",
+   "sentence": "Stor glädje!",
+   "sentence_en": "Great joy! sorg grief / sorrow Han bär stor sorg. — He carries great grief. noun noun rädsla fear Rädsla är naturligt. — Fear is natural."
+  },
+  {
+   "sv": "ilska",
+   "en": "anger",
+   "pos": "noun",
+   "theme": "Feelings & Personality",
+   "sentence": "Ilskan gick över.",
+   "sentence_en": "The anger passed."
+  },
+  {
+   "sv": "hopp",
+   "en": "hope",
+   "pos": "noun",
+   "theme": "Feelings & Personality",
+   "sentence": "Det finns hopp.",
+   "sentence_en": "There is hope."
+  },
+  {
+   "sv": "längtan",
+   "en": "longing / yearning",
+   "pos": "noun",
+   "theme": "Feelings & Personality",
+   "sentence": "En längtan efter hemmet.",
+   "sentence_en": "A longing for home."
+  },
+  {
+   "sv": "snäll",
+   "en": "kind / nice",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Du är jättesnäll.",
+   "sentence_en": "You're really kind."
+  },
+  {
+   "sv": "trevlig",
+   "en": "nice / pleasant",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "En trevlig kväll!",
+   "sentence_en": "A nice evening!"
+  },
+  {
+   "sv": "rolig",
+   "en": "funny / fun",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Filmen var rolig.",
+   "sentence_en": "The movie was funny."
+  },
+  {
+   "sv": "tråkig",
+   "en": "boring",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Mötet var tråkigt.",
+   "sentence_en": "The meeting was boring."
+  },
+  {
+   "sv": "intressant",
+   "en": "interesting",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Boken är intressant.",
+   "sentence_en": "The book is interesting."
+  },
+  {
+   "sv": "modig",
+   "en": "brave / courageous",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Hon var modig.",
+   "sentence_en": "She was brave."
+  },
+  {
+   "sv": "tålmodig",
+   "en": "patient",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Var tålmodig!",
+   "sentence_en": "Be patient!"
+  },
+  {
+   "sv": "lat",
+   "en": "lazy",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Katten är lat.",
+   "sentence_en": "The cat is lazy."
+  },
+  {
+   "sv": "nyfiken",
+   "en": "curious",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Barn är nyfikna.",
+   "sentence_en": "Children are curious."
+  },
+  {
+   "sv": "ärlig",
+   "en": "honest",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Han är alltid ärlig.",
+   "sentence_en": "He is always honest."
+  },
+  {
+   "sv": "generös",
+   "en": "generous",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Hon är mycket generös.",
+   "sentence_en": "She is very generous."
+  },
+  {
+   "sv": "blyg",
+   "en": "shy",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Pojken är blyg.",
+   "sentence_en": "The boy is shy."
+  },
+  {
+   "sv": "självsäker",
+   "en": "confident",
+   "pos": "adj",
+   "theme": "Feelings & Personality",
+   "sentence": "Hon är självsäker.",
+   "sentence_en": "She is confident."
+  },
+  {
+   "sv": "arbete",
+   "en": "work / job",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Jag trivs på mitt arbete.",
+   "sentence_en": "I enjoy my work."
+  },
+  {
+   "sv": "jobb",
+   "en": "job (informal)",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Jag söker nytt jobb.",
+   "sentence_en": "I'm looking for a new job."
+  },
+  {
+   "sv": "yrke",
+   "en": "profession / occupation",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Vilket yrke har du?",
+   "sentence_en": "What's your profession?"
+  },
+  {
+   "sv": "lön",
+   "en": "salary / wage",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Lönen kommer den 25:e.",
+   "sentence_en": "Salary comes on the 25th."
+  },
+  {
+   "sv": "chef",
+   "en": "boss / manager",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Min chef är trevlig.",
+   "sentence_en": "My boss is nice."
+  },
+  {
+   "sv": "kollega",
+   "en": "colleague",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Mina kollegor är hjälpsamma.",
+   "sentence_en": "My colleagues are helpful."
+  },
+  {
+   "sv": "möte",
+   "en": "meeting",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Vi har möte klockan tio.",
+   "sentence_en": "We have a meeting at ten."
+  },
+  {
+   "sv": "kontor",
+   "en": "office",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Jag jobbar på kontor.",
+   "sentence_en": "I work in an office."
+  },
+  {
+   "sv": "projekt",
+   "en": "project",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Projektet är klart.",
+   "sentence_en": "The project is done."
+  },
+  {
+   "sv": "ansökan",
+   "en": "application",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Jag skickar min ansökan.",
+   "sentence_en": "I'm sending my application."
+  },
+  {
+   "sv": "CV",
+   "en": "resume / CV",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Uppdatera ditt CV.",
+   "sentence_en": "Update your CV."
+  },
+  {
+   "sv": "intervju",
+   "en": "interview",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Jag har en intervju imorgon.",
+   "sentence_en": "I have an interview tomorrow."
+  },
+  {
+   "sv": "erfarenhet",
+   "en": "experience",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Jag har fem års erfarenhet.",
+   "sentence_en": "I have five years' experience."
+  },
+  {
+   "sv": "utbildning",
+   "en": "education",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Vilken utbildning har du?",
+   "sentence_en": "What education do you have?"
+  },
+  {
+   "sv": "anställd",
+   "en": "employee",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Företaget har 50 anställda.",
+   "sentence_en": "The company has 50 employees."
+  },
+  {
+   "sv": "arbetsgivare",
+   "en": "employer",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Min arbetsgivare är Nordea.",
+   "sentence_en": "My employer is Nordea."
+  },
+  {
+   "sv": "heltid",
+   "en": "full-time",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "deltid part-time Jag jobbar heltid.",
+   "sentence_en": "I work full-time."
+  },
+  {
+   "sv": "semester",
+   "en": "vacation",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Vi har semester i juli.",
+   "sentence_en": "We have vacation in July."
+  },
+  {
+   "sv": "pension",
+   "en": "pension / retirement",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Han gick i pension.",
+   "sentence_en": "He retired."
+  },
+  {
+   "sv": "schema",
+   "en": "schedule",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Mitt schema ändras varje vecka.",
+   "sentence_en": "My schedule changes every week."
+  },
+  {
+   "sv": "deadline",
+   "en": "deadline",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Deadline är på fredag.",
+   "sentence_en": "The deadline is on Friday."
+  },
+  {
+   "sv": "uppgift",
+   "en": "task / assignment",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Jag har många uppgifter idag.",
+   "sentence_en": "I have many tasks today."
+  },
+  {
+   "sv": "ansvar",
+   "en": "responsibility",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Det är mitt ansvar.",
+   "sentence_en": "It's my responsibility."
+  },
+  {
+   "sv": "beslut",
+   "en": "decision",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Vi måste ta ett beslut.",
+   "sentence_en": "We must make a decision."
+  },
+  {
+   "sv": "förslag",
+   "en": "suggestion",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Jag har ett förslag.",
+   "sentence_en": "I have a suggestion."
+  },
+  {
+   "sv": "samarbete",
+   "en": "cooperation",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Samarbetet fungerar bra.",
+   "sentence_en": "The cooperation works well."
+  },
+  {
+   "sv": "kund",
+   "en": "customer / client",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Kunden vill ha en offert.",
+   "sentence_en": "The customer wants a quote."
+  },
+  {
+   "sv": "företag",
+   "en": "company",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Företaget växer snabbt.",
+   "sentence_en": "The company grows quickly."
+  },
+  {
+   "sv": "avtal",
+   "en": "contract / agreement",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Skriv under avtalet.",
+   "sentence_en": "Sign the contract."
+  },
+  {
+   "sv": "dator",
+   "en": "computer",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Min dator är långsam.",
+   "sentence_en": "My computer is slow."
+  },
+  {
+   "sv": "e-post",
+   "en": "email",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Skicka ett e-post.",
+   "sentence_en": "Send an email."
+  },
+  {
+   "sv": "budget",
+   "en": "budget",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Budgeten är klar.",
+   "sentence_en": "The budget is ready."
+  },
+  {
+   "sv": "rapport",
+   "en": "report",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Rapporten är färdig.",
+   "sentence_en": "The report is finished."
+  },
+  {
+   "sv": "presentation",
+   "en": "presentation",
+   "pos": "noun",
+   "theme": "Work & Career",
+   "sentence": "Jag håller en presentation.",
+   "sentence_en": "I'm giving a presentation."
+  },
+  {
+   "sv": "samhälle",
+   "en": "society",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Vi lever i ett öppet samhälle.",
+   "sentence_en": "We live in an open society."
+  },
+  {
+   "sv": "land",
+   "en": "country",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Sverige är ett bra land.",
+   "sentence_en": "Sweden is a good country."
+  },
+  {
+   "sv": "regering",
+   "en": "government",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Regeringen beslutade idag.",
+   "sentence_en": "The government decided today."
+  },
+  {
+   "sv": "politik",
+   "en": "politics",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Jag intresserar mig för politik.",
+   "sentence_en": "I'm interested in politics."
+  },
+  {
+   "sv": "demokrati",
+   "en": "democracy",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Sverige är en demokrati.",
+   "sentence_en": "Sweden is a democracy."
+  },
+  {
+   "sv": "val",
+   "en": "election / choice",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Valet är i september.",
+   "sentence_en": "The election is in September."
+  },
+  {
+   "sv": "lag",
+   "en": "law",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Lagen gäller alla.",
+   "sentence_en": "The law applies to everyone."
+  },
+  {
+   "sv": "rättighet",
+   "en": "right (legal)",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Alla har samma rättigheter.",
+   "sentence_en": "Everyone has the same rights."
+  },
+  {
+   "sv": "frihet",
+   "en": "freedom",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Yttrandefrihet är viktig.",
+   "sentence_en": "Freedom of speech is important."
+  },
+  {
+   "sv": "rättvisa",
+   "en": "justice",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Vi kämpar för rättvisa.",
+   "sentence_en": "We fight for justice."
+  },
+  {
+   "sv": "skatt",
+   "en": "tax",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Skatten i Sverige är hög.",
+   "sentence_en": "Tax in Sweden is high."
+  },
+  {
+   "sv": "kommun",
+   "en": "municipality",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Kommunen ansvarar för skolan.",
+   "sentence_en": "The municipality is responsible for schools."
+  },
+  {
+   "sv": "myndighet",
+   "en": "authority / agency",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Skatteverket är en myndighet.",
+   "sentence_en": "The Tax Agency is an authority."
+  },
+  {
+   "sv": "medborgare",
+   "en": "citizen",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Hon är svensk medborgare.",
+   "sentence_en": "She is a Swedish citizen."
+  },
+  {
+   "sv": "invandring",
+   "en": "immigration",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Invandringen har ökat.",
+   "sentence_en": "Immigration has increased."
+  },
+  {
+   "sv": "integration",
+   "en": "integration",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Integration tar tid.",
+   "sentence_en": "Integration takes time."
+  },
+  {
+   "sv": "kultur",
+   "en": "culture",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Svensk kultur är intressant.",
+   "sentence_en": "Swedish culture is interesting."
+  },
+  {
+   "sv": "tradition",
+   "en": "tradition",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Midsommar är en tradition.",
+   "sentence_en": "Midsummer is a tradition."
+  },
+  {
+   "sv": "historia",
+   "en": "history",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Sveriges historia är lång.",
+   "sentence_en": "Sweden's history is long."
+  },
+  {
+   "sv": "nyheter",
+   "en": "news",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Jag läser nyheterna varje dag.",
+   "sentence_en": "I read the news every day."
+  },
+  {
+   "sv": "tidning",
+   "en": "newspaper",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Dagens tidning.",
+   "sentence_en": "Today's newspaper."
+  },
+  {
+   "sv": "kunskap",
+   "en": "knowledge",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Kunskap är makt.",
+   "sentence_en": "Knowledge is power."
+  },
+  {
+   "sv": "vetenskap",
+   "en": "science",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Vetenskap och teknik.",
+   "sentence_en": "Science and technology."
+  },
+  {
+   "sv": "forskning",
+   "en": "research",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Forskningen visar att...",
+   "sentence_en": "Research shows that..."
+  },
+  {
+   "sv": "universitet",
+   "en": "university",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Jag studerar vid universitetet.",
+   "sentence_en": "I study at the university."
+  },
+  {
+   "sv": "problem",
+   "en": "problem",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Det finns stora problem.",
+   "sentence_en": "There are big problems."
+  },
+  {
+   "sv": "lösning",
+   "en": "solution",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Vi hittade en lösning.",
+   "sentence_en": "We found a solution."
+  },
+  {
+   "sv": "fråga",
+   "en": "question / issue",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Det är en viktig fråga.",
+   "sentence_en": "It's an important question."
+  },
+  {
+   "sv": "svar",
+   "en": "answer",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Jag har inget svar.",
+   "sentence_en": "I have no answer."
+  },
+  {
+   "sv": "information",
+   "en": "information",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Jag behöver mer information.",
+   "sentence_en": "I need more information."
+  },
+  {
+   "sv": "ekonomi",
+   "en": "economy / finances",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Ekonomin växer.",
+   "sentence_en": "The economy is growing."
+  },
+  {
+   "sv": "försäkring",
+   "en": "insurance",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Har du hemförsäkring?",
+   "sentence_en": "Do you have home insurance?"
+  },
+  {
+   "sv": "bidrag",
+   "en": "benefit / grant",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Man kan söka bidrag.",
+   "sentence_en": "You can apply for benefits."
+  },
+  {
+   "sv": "sjukvård",
+   "en": "healthcare",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Sjukvården är skattefinansierad.",
+   "sentence_en": "Healthcare is tax-funded."
+  },
+  {
+   "sv": "miljö",
+   "en": "environment",
+   "pos": "noun",
+   "theme": "Society & Politics",
+   "sentence": "Vi skyddar miljön.",
+   "sentence_en": "We protect the environment."
+  },
+  {
+   "sv": "stor",
+   "en": "big / large",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Huset är stort.",
+   "sentence_en": "The house is big."
+  },
+  {
+   "sv": "liten",
+   "en": "small / little",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "En liten katt.",
+   "sentence_en": "A small cat."
+  },
+  {
+   "sv": "ny",
+   "en": "new",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Jag har en ny bil.",
+   "sentence_en": "I have a new car."
+  },
+  {
+   "sv": "gammal",
+   "en": "old",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Kyrkan är gammal.",
+   "sentence_en": "The church is old."
+  },
+  {
+   "sv": "ung",
+   "en": "young",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Hon är ung och stark.",
+   "sentence_en": "She is young and strong."
+  },
+  {
+   "sv": "lång",
+   "en": "long / tall",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Han är lång.",
+   "sentence_en": "He is tall."
+  },
+  {
+   "sv": "kort",
+   "en": "short",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Sommaren var kort.",
+   "sentence_en": "Summer was short."
+  },
+  {
+   "sv": "bred",
+   "en": "wide / broad",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Vägen är bred.",
+   "sentence_en": "The road is wide."
+  },
+  {
+   "sv": "smal",
+   "en": "narrow / slim",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Gatan är smal.",
+   "sentence_en": "The street is narrow."
+  },
+  {
+   "sv": "hög",
+   "en": "high / tall",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Berget är högt.",
+   "sentence_en": "The mountain is high."
+  },
+  {
+   "sv": "låg",
+   "en": "low",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Priset är lågt.",
+   "sentence_en": "The price is low."
+  },
+  {
+   "sv": "djup",
+   "en": "deep",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Sjön är djup.",
+   "sentence_en": "The lake is deep."
+  },
+  {
+   "sv": "tung",
+   "en": "heavy",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Väskan är tung.",
+   "sentence_en": "The bag is heavy."
+  },
+  {
+   "sv": "lätt",
+   "en": "light / easy",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Uppgiften var lätt.",
+   "sentence_en": "The task was easy."
+  },
+  {
+   "sv": "snabb",
+   "en": "fast / quick",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Bilen är snabb.",
+   "sentence_en": "The car is fast."
+  },
+  {
+   "sv": "långsam",
+   "en": "slow",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Sköldpaddan är långsam.",
+   "sentence_en": "The turtle is slow."
+  },
+  {
+   "sv": "varm",
+   "en": "warm / hot",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Soppan är varm.",
+   "sentence_en": "The soup is hot. kall cold Vattnet är kallt. — The water is cold. adj adj vacker beautiful En vacker solnedgång. — A beautiful sunset."
+  },
+  {
+   "sv": "ful",
+   "en": "ugly",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Byggnaden är ful.",
+   "sentence_en": "The building is ugly."
+  },
+  {
+   "sv": "ren",
+   "en": "clean / pure",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Rummet är rent.",
+   "sentence_en": "The room is clean."
+  },
+  {
+   "sv": "smutsig",
+   "en": "dirty",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Kläderna är smutsiga.",
+   "sentence_en": "The clothes are dirty."
+  },
+  {
+   "sv": "stark",
+   "en": "strong",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Kaffet är starkt.",
+   "sentence_en": "The coffee is strong."
+  },
+  {
+   "sv": "svag",
+   "en": "weak",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Signalen är svag.",
+   "sentence_en": "The signal is weak."
+  },
+  {
+   "sv": "ljus",
+   "en": "light / bright",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Rummet är ljust.",
+   "sentence_en": "The room is bright."
+  },
+  {
+   "sv": "mörk",
+   "en": "dark",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Det är mörkt ute.",
+   "sentence_en": "It's dark outside."
+  },
+  {
+   "sv": "öppen",
+   "en": "open",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Dörren är öppen.",
+   "sentence_en": "The door is open."
+  },
+  {
+   "sv": "stängd",
+   "en": "closed",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Butiken är stängd.",
+   "sentence_en": "The shop is closed."
+  },
+  {
+   "sv": "full",
+   "en": "full",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Glaset är fullt.",
+   "sentence_en": "The glass is full."
+  },
+  {
+   "sv": "tom",
+   "en": "empty",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Rummet är tomt.",
+   "sentence_en": "The room is empty."
+  },
+  {
+   "sv": "hel",
+   "en": "whole / intact",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Hela familjen kom.",
+   "sentence_en": "The whole family came."
+  },
+  {
+   "sv": "fri",
+   "en": "free",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Inträdet är fritt.",
+   "sentence_en": "Admission is free."
+  },
+  {
+   "sv": "viktig",
+   "en": "important",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Det är viktigt.",
+   "sentence_en": "It's important."
+  },
+  {
+   "sv": "enkel",
+   "en": "simple / easy",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "En enkel fråga.",
+   "sentence_en": "A simple question."
+  },
+  {
+   "sv": "svår",
+   "en": "difficult / hard",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Provet var svårt.",
+   "sentence_en": "The test was difficult."
+  },
+  {
+   "sv": "möjlig",
+   "en": "possible",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Är det möjligt?",
+   "sentence_en": "Is it possible?"
+  },
+  {
+   "sv": "omöjlig",
+   "en": "impossible",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Det är omöjligt!",
+   "sentence_en": "It's impossible!"
+  },
+  {
+   "sv": "säker",
+   "en": "sure / safe",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Jag är säker.",
+   "sentence_en": "I'm sure."
+  },
+  {
+   "sv": "farlig",
+   "en": "dangerous",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Det är farligt.",
+   "sentence_en": "It's dangerous."
+  },
+  {
+   "sv": "bra",
+   "en": "good / well",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Maten var bra.",
+   "sentence_en": "The food was good."
+  },
+  {
+   "sv": "dålig",
+   "en": "bad",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Vädret är dåligt.",
+   "sentence_en": "The weather is bad."
+  },
+  {
+   "sv": "bättre",
+   "en": "better",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Det blir bättre.",
+   "sentence_en": "It's getting better."
+  },
+  {
+   "sv": "bäst",
+   "en": "best",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Du är bäst!",
+   "sentence_en": "You're the best!"
+  },
+  {
+   "sv": "sämst",
+   "en": "worst",
+   "pos": "adj",
+   "theme": "Adjectives (Describing)",
+   "sentence": "Det var sämst.",
+   "sentence_en": "That was the worst."
+  },
+  {
+   "sv": "mycket",
+   "en": "very / much",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Tack så mycket!",
+   "sentence_en": "Thank you very much!"
+  },
+  {
+   "sv": "lite",
+   "en": "a little / few",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Lite socker, tack.",
+   "sentence_en": "A little sugar, please."
+  },
+  {
+   "sv": "mer",
+   "en": "more",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Vill du ha mer?",
+   "sentence_en": "Do you want more?"
+  },
+  {
+   "sv": "mest",
+   "en": "most",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Det mest populära.",
+   "sentence_en": "The most popular."
+  },
+  {
+   "sv": "ganska",
+   "en": "quite / fairly",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Det var ganska bra.",
+   "sentence_en": "It was quite good."
+  },
+  {
+   "sv": "väldigt",
+   "en": "very / really",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Det var väldigt kallt.",
+   "sentence_en": "It was very cold."
+  },
+  {
+   "sv": "jätte-",
+   "en": "super / really",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Jättebra!",
+   "sentence_en": "Really good!"
+  },
+  {
+   "sv": "helt",
+   "en": "completely / totally",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Det är helt okej.",
+   "sentence_en": "It's totally okay."
+  },
+  {
+   "sv": "nästan",
+   "en": "almost / nearly",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Vi är nästan framme.",
+   "sentence_en": "We're almost there."
+  },
+  {
+   "sv": "bara",
+   "en": "only / just",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Jag vill bara sova.",
+   "sentence_en": "I just want to sleep."
+  },
+  {
+   "sv": "också",
+   "en": "also / too",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Jag vill också komma.",
+   "sentence_en": "I want to come too."
+  },
+  {
+   "sv": "kanske",
+   "en": "maybe / perhaps",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Kanske imorgon.",
+   "sentence_en": "Maybe tomorrow."
+  },
+  {
+   "sv": "verkligen",
+   "en": "really / truly",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Är det verkligen sant?",
+   "sentence_en": "Is it really true?"
+  },
+  {
+   "sv": "faktiskt",
+   "en": "actually",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Jag vet faktiskt inte.",
+   "sentence_en": "I actually don't know."
+  },
+  {
+   "sv": "ungefär",
+   "en": "approximately",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Det tar ungefär en timme.",
+   "sentence_en": "It takes about an hour."
+  },
+  {
+   "sv": "precis",
+   "en": "exactly / just",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Precis så!",
+   "sentence_en": "Exactly!"
+  },
+  {
+   "sv": "genast",
+   "en": "immediately",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Kom genast!",
+   "sentence_en": "Come immediately! plötsligt suddenly Plötsligt regnade det. — Suddenly it rained. adv adv tillsammans together Vi gör det tillsammans. — We do it together."
+  },
+  {
+   "sv": "hemma",
+   "en": "at home",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Jag är hemma idag.",
+   "sentence_en": "I'm at home today."
+  },
+  {
+   "sv": "borta",
+   "en": "away / gone",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Han är borta.",
+   "sentence_en": "He is away."
+  },
+  {
+   "sv": "ute",
+   "en": "outside / out",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Barnen leker ute.",
+   "sentence_en": "The children play outside."
+  },
+  {
+   "sv": "inne",
+   "en": "inside / in",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Kom in! Vi är inne.",
+   "sentence_en": "Come in! We're inside."
+  },
+  {
+   "sv": "upp",
+   "en": "up",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Gå upp!",
+   "sentence_en": "Get up!"
+  },
+  {
+   "sv": "ner",
+   "en": "down",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Sätt dig ner.",
+   "sentence_en": "Sit down."
+  },
+  {
+   "sv": "dessutom",
+   "en": "moreover / besides",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Dessutom regnar det.",
+   "sentence_en": "Moreover, it's raining."
+  },
+  {
+   "sv": "däremot",
+   "en": "on the other hand",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Däremot är hon snäll.",
+   "sentence_en": "On the other hand, she's kind."
+  },
+  {
+   "sv": "alltså",
+   "en": "so / therefore",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Det är alltså klart.",
+   "sentence_en": "So it's settled then."
+  },
+  {
+   "sv": "istället",
+   "en": "instead",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Vi stannar hemma istället.",
+   "sentence_en": "We stay home instead."
+  },
+  {
+   "sv": "till exempel",
+   "en": "for example",
+   "pos": "expr",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Till exempel kaffe.",
+   "sentence_en": "For example, coffee."
+  },
+  {
+   "sv": "det vill säga",
+   "en": "that is to say",
+   "pos": "expr",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Det vill säga imorgon.",
+   "sentence_en": "That is, tomorrow."
+  },
+  {
+   "sv": "förresten",
+   "en": "by the way",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Förresten, var bor du?",
+   "sentence_en": "By the way, where do you live?"
+  },
+  {
+   "sv": "naturligtvis",
+   "en": "of course",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Naturligtvis hjälper jag dig.",
+   "sentence_en": "Of course I'll help you."
+  },
+  {
+   "sv": "tyvärr",
+   "en": "unfortunately",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Tyvärr kan jag inte komma.",
+   "sentence_en": "Unfortunately, I can't come."
+  },
+  {
+   "sv": "lyckligtvis",
+   "en": "fortunately",
+   "pos": "adv",
+   "theme": "Adverbs & Connectors",
+   "sentence": "Lyckligtvis gick allt bra.",
+   "sentence_en": "Fortunately, all went well."
+  },
+  {
+   "sv": "noll",
+   "en": "zero",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Noll grader ute.",
+   "sentence_en": "Zero degrees outside."
+  },
+  {
+   "sv": "en/ett",
+   "en": "one",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "En kaffe, tack.",
+   "sentence_en": "One coffee, please."
+  },
+  {
+   "sv": "två",
+   "en": "two",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Vi har två barn.",
+   "sentence_en": "We have two children."
+  },
+  {
+   "sv": "tre",
+   "en": "three",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Tre dagar kvar.",
+   "sentence_en": "Three days left."
+  },
+  {
+   "sv": "fyra",
+   "en": "four",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Fyra årstider.",
+   "sentence_en": "Four seasons."
+  },
+  {
+   "sv": "fem",
+   "en": "five",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Fem minuter till.",
+   "sentence_en": "Five more minutes."
+  },
+  {
+   "sv": "sex",
+   "en": "six",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Klockan sex.",
+   "sentence_en": "At six o'clock."
+  },
+  {
+   "sv": "sju",
+   "en": "seven",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Sju dagar i veckan.",
+   "sentence_en": "Seven days a week."
+  },
+  {
+   "sv": "åtta",
+   "en": "eight",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Jag börjar klockan åtta.",
+   "sentence_en": "I start at eight."
+  },
+  {
+   "sv": "nio",
+   "en": "nine",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Nio av tio.",
+   "sentence_en": "Nine out of ten."
+  },
+  {
+   "sv": "tio",
+   "en": "ten",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Vänta i tio minuter.",
+   "sentence_en": "Wait for ten minutes."
+  },
+  {
+   "sv": "elva",
+   "en": "eleven",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Klockan elva.",
+   "sentence_en": "At eleven o'clock."
+  },
+  {
+   "sv": "tolv",
+   "en": "twelve",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Tolv månader.",
+   "sentence_en": "Twelve months."
+  },
+  {
+   "sv": "tjugo",
+   "en": "twenty",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Tjugo kronor.",
+   "sentence_en": "Twenty kronor."
+  },
+  {
+   "sv": "trettio",
+   "en": "thirty",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Hon är trettio år.",
+   "sentence_en": "She is thirty years old."
+  },
+  {
+   "sv": "fyrtio",
+   "en": "forty",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Fyrtio minuter.",
+   "sentence_en": "Forty minutes."
+  },
+  {
+   "sv": "femtio",
+   "en": "fifty",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Femtio procent.",
+   "sentence_en": "Fifty percent. hundra hundred Hundra meter till. — Hundred meters left. num num tusen thousand Tusen tack! — A thousand thanks!"
+  },
+  {
+   "sv": "miljon",
+   "en": "million",
+   "pos": "num",
+   "theme": "Numbers & Measurements",
+   "sentence": "Tio miljoner invånare.",
+   "sentence_en": "Ten million inhabitants."
+  },
+  {
+   "sv": "första",
+   "en": "first",
+   "pos": "adj",
+   "theme": "Numbers & Measurements",
+   "sentence": "Den första dagen.",
+   "sentence_en": "The first day."
+  },
+  {
+   "sv": "andra",
+   "en": "second / other",
+   "pos": "adj",
+   "theme": "Numbers & Measurements",
+   "sentence": "Andra gången.",
+   "sentence_en": "The second time."
+  },
+  {
+   "sv": "halv",
+   "en": "half",
+   "pos": "adj",
+   "theme": "Numbers & Measurements",
+   "sentence": "Halv åtta.",
+   "sentence_en": "Half past seven."
+  },
+  {
+   "sv": "dubbel",
+   "en": "double",
+   "pos": "adj",
+   "theme": "Numbers & Measurements",
+   "sentence": "Dubbelt så stor.",
+   "sentence_en": "Twice as big."
+  },
+  {
+   "sv": "procent",
+   "en": "percent",
+   "pos": "noun",
+   "theme": "Numbers & Measurements",
+   "sentence": "Femtio procent rabatt.",
+   "sentence_en": "Fifty percent off."
+  },
+  {
+   "sv": "meter",
+   "en": "meter",
+   "pos": "noun",
+   "theme": "Numbers & Measurements",
+   "sentence": "Tio meter lång.",
+   "sentence_en": "Ten meters long."
+  },
+  {
+   "sv": "kilometer",
+   "en": "kilometer",
+   "pos": "noun",
+   "theme": "Numbers & Measurements",
+   "sentence": "Fem kilometer härifrån.",
+   "sentence_en": "Five kilometers from here."
+  },
+  {
+   "sv": "kilo",
+   "en": "kilo",
+   "pos": "noun",
+   "theme": "Numbers & Measurements",
+   "sentence": "Två kilo potatis.",
+   "sentence_en": "Two kilos of potatoes."
+  },
+  {
+   "sv": "gram",
+   "en": "gram",
+   "pos": "noun",
+   "theme": "Numbers & Measurements",
+   "sentence": "Hundra gram ost.",
+   "sentence_en": "Hundred grams of cheese."
+  },
+  {
+   "sv": "liter",
+   "en": "liter",
+   "pos": "noun",
+   "theme": "Numbers & Measurements",
+   "sentence": "En liter mjölk.",
+   "sentence_en": "One liter of milk."
+  },
+  {
+   "sv": "krona",
+   "en": "crown / SEK",
+   "pos": "noun",
+   "theme": "Numbers & Measurements",
+   "sentence": "Det kostar hundra kronor.",
+   "sentence_en": "It costs a hundred kronor."
+  },
+  {
+   "sv": "pris",
+   "en": "price",
+   "pos": "noun",
+   "theme": "Numbers & Measurements",
+   "sentence": "Vad är priset?",
+   "sentence_en": "What is the price?"
+  },
+  {
+   "sv": "pengar",
+   "en": "money",
+   "pos": "noun",
+   "theme": "Numbers & Measurements",
+   "sentence": "Jag har inga pengar.",
+   "sentence_en": "I have no money."
+  },
+  {
+   "sv": "billig",
+   "en": "cheap",
+   "pos": "adj",
+   "theme": "Numbers & Measurements",
+   "sentence": "Den var billig.",
+   "sentence_en": "It was cheap."
+  },
+  {
+   "sv": "dyr",
+   "en": "expensive",
+   "pos": "adj",
+   "theme": "Numbers & Measurements",
+   "sentence": "Stockholm är dyrt.",
+   "sentence_en": "Stockholm is expensive."
+  },
+  {
+   "sv": "gratis",
+   "en": "free (no cost)",
+   "pos": "adj",
+   "theme": "Numbers & Measurements",
+   "sentence": "Inträdet är gratis.",
+   "sentence_en": "Admission is free."
+  },
+  {
+   "sv": "storlek",
+   "en": "size",
+   "pos": "noun",
+   "theme": "Numbers & Measurements",
+   "sentence": "Vilken storlek?",
+   "sentence_en": "What size?"
+  },
+  {
+   "sv": "vikt",
+   "en": "weight",
+   "pos": "noun",
+   "theme": "Numbers & Measurements",
+   "sentence": "Vad är vikten?",
+   "sentence_en": "What is the weight?"
+  },
+  {
+   "sv": "färg",
+   "en": "color",
+   "pos": "noun",
+   "theme": "Colors & Shopping",
+   "sentence": "Vilken färg vill du ha?",
+   "sentence_en": "What color do you want?"
+  },
+  {
+   "sv": "röd",
+   "en": "red",
+   "pos": "adj",
+   "theme": "Colors & Shopping",
+   "sentence": "En röd ros.",
+   "sentence_en": "A red rose."
+  },
+  {
+   "sv": "blå",
+   "en": "blue",
+   "pos": "adj",
+   "theme": "Colors & Shopping",
+   "sentence": "Himlen är blå.",
+   "sentence_en": "The sky is blue."
+  },
+  {
+   "sv": "grön",
+   "en": "green",
+   "pos": "adj",
+   "theme": "Colors & Shopping",
+   "sentence": "Gräset är grönt.",
+   "sentence_en": "The grass is green."
+  },
+  {
+   "sv": "gul",
+   "en": "yellow",
+   "pos": "adj",
+   "theme": "Colors & Shopping",
+   "sentence": "Solen är gul.",
+   "sentence_en": "The sun is yellow."
+  },
+  {
+   "sv": "vit",
+   "en": "white",
+   "pos": "adj",
+   "theme": "Colors & Shopping",
+   "sentence": "Snön är vit.",
+   "sentence_en": "The snow is white."
+  },
+  {
+   "sv": "svart",
+   "en": "black",
+   "pos": "adj",
+   "theme": "Colors & Shopping",
+   "sentence": "En svart katt.",
+   "sentence_en": "A black cat."
+  },
+  {
+   "sv": "brun",
+   "en": "brown",
+   "pos": "adj",
+   "theme": "Colors & Shopping",
+   "sentence": "Hunden är brun.",
+   "sentence_en": "The dog is brown."
+  },
+  {
+   "sv": "grå",
+   "en": "grey",
+   "pos": "adj",
+   "theme": "Colors & Shopping",
+   "sentence": "Himlen är grå idag.",
+   "sentence_en": "The sky is grey today."
+  },
+  {
+   "sv": "rosa",
+   "en": "pink",
+   "pos": "adj",
+   "theme": "Colors & Shopping",
+   "sentence": "Rosa blommor.",
+   "sentence_en": "Pink flowers."
+  },
+  {
+   "sv": "orange",
+   "en": "orange",
+   "pos": "adj",
+   "theme": "Colors & Shopping",
+   "sentence": "Orange juice.",
+   "sentence_en": "Orange juice."
+  },
+  {
+   "sv": "lila",
+   "en": "purple",
+   "pos": "adj",
+   "theme": "Colors & Shopping",
+   "sentence": "En lila klänning.",
+   "sentence_en": "A purple dress."
+  },
+  {
+   "sv": "kläder",
+   "en": "clothes",
+   "pos": "noun",
+   "theme": "Colors & Shopping",
+   "sentence": "Jag köper nya kläder.",
+   "sentence_en": "I'm buying new clothes."
+  },
+  {
+   "sv": "tröja",
+   "en": "sweater",
+   "pos": "noun",
+   "theme": "Colors & Shopping",
+   "sentence": "Ta på en tröja.",
+   "sentence_en": "Put on a sweater."
+  },
+  {
+   "sv": "byxor",
+   "en": "trousers / pants",
+   "pos": "noun",
+   "theme": "Colors & Shopping",
+   "sentence": "Blå byxor.",
+   "sentence_en": "Blue trousers."
+  },
+  {
+   "sv": "jacka",
+   "en": "jacket",
+   "pos": "noun",
+   "theme": "Colors & Shopping",
+   "sentence": "Jackan är varm.",
+   "sentence_en": "The jacket is warm."
+  },
+  {
+   "sv": "klänning",
+   "en": "dress",
+   "pos": "noun",
+   "theme": "Colors & Shopping",
+   "sentence": "En fin klänning.",
+   "sentence_en": "A nice dress. skjorta shirt En vit skjorta. — A white shirt. noun noun skor shoes Nya skor! — New shoes!"
+  },
+  {
+   "sv": "mössa",
+   "en": "hat / beanie",
+   "pos": "noun",
+   "theme": "Colors & Shopping",
+   "sentence": "Ta på dig mössan!",
+   "sentence_en": "Put on your hat!"
+  },
+  {
+   "sv": "handskar",
+   "en": "gloves",
+   "pos": "noun",
+   "theme": "Colors & Shopping",
+   "sentence": "Du behöver handskar idag.",
+   "sentence_en": "You need gloves today."
+  },
+  {
+   "sv": "väska",
+   "en": "bag",
+   "pos": "noun",
+   "theme": "Colors & Shopping",
+   "sentence": "Min väska är tung.",
+   "sentence_en": "My bag is heavy."
+  },
+  {
+   "sv": "paraply",
+   "en": "umbrella",
+   "pos": "noun",
+   "theme": "Colors & Shopping",
+   "sentence": "Ta med paraplyet.",
+   "sentence_en": "Bring the umbrella."
+  },
+  {
+   "sv": "glasögon",
+   "en": "glasses",
+   "pos": "noun",
+   "theme": "Colors & Shopping",
+   "sentence": "Var är mina glasögon?",
+   "sentence_en": "Where are my glasses?"
+  },
+  {
+   "sv": "affär",
+   "en": "shop / store",
+   "pos": "noun",
+   "theme": "Colors & Shopping",
+   "sentence": "Vi går till affären.",
+   "sentence_en": "We go to the store."
+  },
+  {
+   "sv": "handla",
+   "en": "shop / buy",
+   "pos": "verb",
+   "theme": "Colors & Shopping",
+   "sentence": "Jag ska handla mat.",
+   "sentence_en": "I'm going to buy food."
+  },
+  {
+   "sv": "köpa",
+   "en": "buy",
+   "pos": "verb",
+   "theme": "Colors & Shopping",
+   "sentence": "Jag köpte en ny bok.",
+   "sentence_en": "I bought a new book."
+  },
+  {
+   "sv": "sälja",
+   "en": "sell",
+   "pos": "verb",
+   "theme": "Colors & Shopping",
+   "sentence": "De säljer huset.",
+   "sentence_en": "They're selling the house."
+  },
+  {
+   "sv": "betala",
+   "en": "pay",
+   "pos": "verb",
+   "theme": "Colors & Shopping",
+   "sentence": "Kan jag betala med kort?",
+   "sentence_en": "Can I pay by card?"
+  },
+  {
+   "sv": "kosta",
+   "en": "cost",
+   "pos": "verb",
+   "theme": "Colors & Shopping",
+   "sentence": "Hur mycket kostar det?",
+   "sentence_en": "How much does it cost?"
+  },
+  {
+   "sv": "kvitto",
+   "en": "receipt",
+   "pos": "noun",
+   "theme": "Colors & Shopping",
+   "sentence": "Kan jag få kvittot?",
+   "sentence_en": "Can I get the receipt?"
+  },
+  {
+   "sv": "rabatt",
+   "en": "discount",
+   "pos": "noun",
+   "theme": "Colors & Shopping",
+   "sentence": "Det är rabatt idag.",
+   "sentence_en": "There's a discount today."
+  },
+  {
+   "sv": "rea",
+   "en": "sale",
+   "pos": "noun",
+   "theme": "Colors & Shopping",
+   "sentence": "Det är rea!",
+   "sentence_en": "There's a sale!"
+  },
+  {
+   "sv": "storlek",
+   "en": "size",
+   "pos": "noun",
+   "theme": "Colors & Shopping",
+   "sentence": "Finns den i storlek M?",
+   "sentence_en": "Is it available in size M?"
+  },
+  {
+   "sv": "passa",
+   "en": "fit / suit",
+   "pos": "verb",
+   "theme": "Colors & Shopping",
+   "sentence": "Passar den mig?",
+   "sentence_en": "Does it fit me?"
+  },
+  {
+   "sv": "prova",
+   "en": "try on",
+   "pos": "verb",
+   "theme": "Colors & Shopping",
+   "sentence": "Kan jag prova den?",
+   "sentence_en": "Can I try it on?"
+  },
+  {
+   "sv": "springa",
+   "en": "run",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Jag springer varje morgon.",
+   "sentence_en": "I run every morning."
+  },
+  {
+   "sv": "gå",
+   "en": "walk / go",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Vi går till parken.",
+   "sentence_en": "We walk to the park."
+  },
+  {
+   "sv": "stå",
+   "en": "stand",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Stå stilla!",
+   "sentence_en": "Stand still!"
+  },
+  {
+   "sv": "sitta",
+   "en": "sit",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Sitt ner!",
+   "sentence_en": "Sit down!"
+  },
+  {
+   "sv": "ligga",
+   "en": "lie (down)",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Jag ligger i sängen.",
+   "sentence_en": "I'm lying in bed."
+  },
+  {
+   "sv": "hoppa",
+   "en": "jump",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Barnen hoppar i sängen.",
+   "sentence_en": "The children jump on the bed."
+  },
+  {
+   "sv": "simma",
+   "en": "swim",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Vi simmar i sjön.",
+   "sentence_en": "We swim in the lake."
+  },
+  {
+   "sv": "klättra",
+   "en": "climb",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "De klättrar i träd.",
+   "sentence_en": "They climb trees."
+  },
+  {
+   "sv": "dansa",
+   "en": "dance",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Ska vi dansa?",
+   "sentence_en": "Shall we dance?"
+  },
+  {
+   "sv": "åka",
+   "en": "go / ride / travel",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Vi åker till Malmö.",
+   "sentence_en": "We're going to Malmö."
+  },
+  {
+   "sv": "flyga",
+   "en": "fly",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Vi flyger till London.",
+   "sentence_en": "We fly to London."
+  },
+  {
+   "sv": "stanna",
+   "en": "stay / stop",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Vi stannar i tre dagar.",
+   "sentence_en": "We stay for three days."
+  },
+  {
+   "sv": "lämna",
+   "en": "leave",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Vi lämnar huset.",
+   "sentence_en": "We're leaving the house."
+  },
+  {
+   "sv": "komma",
+   "en": "come",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Kom hit!",
+   "sentence_en": "Come here!"
+  },
+  {
+   "sv": "bära",
+   "en": "carry / wear",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Han bär en väska.",
+   "sentence_en": "He carries a bag."
+  },
+  {
+   "sv": "lyfta",
+   "en": "lift",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Lyft lådan!",
+   "sentence_en": "Lift the box!"
+  },
+  {
+   "sv": "kasta",
+   "en": "throw",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Kasta bollen!",
+   "sentence_en": "Throw the ball! fånga catch Hunden fångar bollen. — The dog catches the ball. verb verb dra pull Dra i dörren. — Pull the door."
+  },
+  {
+   "sv": "trycka",
+   "en": "push / press",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Tryck på knappen.",
+   "sentence_en": "Press the button."
+  },
+  {
+   "sv": "öppna",
+   "en": "open",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Öppna dörren.",
+   "sentence_en": "Open the door."
+  },
+  {
+   "sv": "stänga",
+   "en": "close / shut",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Stäng fönstret.",
+   "sentence_en": "Close the window."
+  },
+  {
+   "sv": "slå",
+   "en": "hit / beat",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Slå inte!",
+   "sentence_en": "Don't hit!"
+  },
+  {
+   "sv": "vakna",
+   "en": "wake up",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Jag vaknar klockan sex.",
+   "sentence_en": "I wake up at six."
+  },
+  {
+   "sv": "somna",
+   "en": "fall asleep",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Barnet somnade fort.",
+   "sentence_en": "The child fell asleep fast."
+  },
+  {
+   "sv": "le",
+   "en": "smile",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Hon ler mot mig.",
+   "sentence_en": "She smiles at me."
+  },
+  {
+   "sv": "gråta",
+   "en": "cry",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Bebisen gråter.",
+   "sentence_en": "The baby is crying."
+  },
+  {
+   "sv": "skratta",
+   "en": "laugh",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Vi skrattade mycket.",
+   "sentence_en": "We laughed a lot."
+  },
+  {
+   "sv": "ropa",
+   "en": "shout / call",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Ropa inte!",
+   "sentence_en": "Don't shout!"
+  },
+  {
+   "sv": "viska",
+   "en": "whisper",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Hon viskar.",
+   "sentence_en": "She whispers."
+  },
+  {
+   "sv": "sjunga",
+   "en": "sing",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Fågeln sjunger.",
+   "sentence_en": "The bird sings."
+  },
+  {
+   "sv": "spela",
+   "en": "play (game/music)",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Han spelar gitarr.",
+   "sentence_en": "He plays guitar."
+  },
+  {
+   "sv": "leka",
+   "en": "play (children)",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Barnen leker ute.",
+   "sentence_en": "The children play outside."
+  },
+  {
+   "sv": "rita",
+   "en": "draw",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Barnet ritar en sol.",
+   "sentence_en": "The child draws a sun."
+  },
+  {
+   "sv": "bygga",
+   "en": "build",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Vi bygger ett hus.",
+   "sentence_en": "We're building a house."
+  },
+  {
+   "sv": "städa",
+   "en": "clean",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Jag städar lägenheten.",
+   "sentence_en": "I'm cleaning the apartment."
+  },
+  {
+   "sv": "tvätta",
+   "en": "wash",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Tvätta händerna!",
+   "sentence_en": "Wash your hands!"
+  },
+  {
+   "sv": "laga",
+   "en": "cook / fix",
+   "pos": "verb",
+   "theme": "Actions & Movement",
+   "sentence": "Jag lagar mat.",
+   "sentence_en": "I'm cooking food."
+  },
+  {
+   "sv": "prata",
+   "en": "talk / chat",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Vi pratar svenska.",
+   "sentence_en": "We speak Swedish."
+  },
+  {
+   "sv": "berätta",
+   "en": "tell / narrate",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Berätta mer!",
+   "sentence_en": "Tell me more!"
+  },
+  {
+   "sv": "förklara",
+   "en": "explain",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Kan du förklara?",
+   "sentence_en": "Can you explain?"
+  },
+  {
+   "sv": "fråga",
+   "en": "ask",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Jag vill fråga en sak.",
+   "sentence_en": "I want to ask something."
+  },
+  {
+   "sv": "svara",
+   "en": "answer",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Svara på frågan!",
+   "sentence_en": "Answer the question!"
+  },
+  {
+   "sv": "diskutera",
+   "en": "discuss",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Vi diskuterar problemet.",
+   "sentence_en": "We discuss the problem."
+  },
+  {
+   "sv": "mena",
+   "en": "mean",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Vad menar du?",
+   "sentence_en": "What do you mean?"
+  },
+  {
+   "sv": "översätta",
+   "en": "translate",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Kan du översätta det?",
+   "sentence_en": "Can you translate that?"
+  },
+  {
+   "sv": "uttala",
+   "en": "pronounce",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Hur uttalar man det?",
+   "sentence_en": "How do you pronounce it?"
+  },
+  {
+   "sv": "stava",
+   "en": "spell",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Kan du stava det?",
+   "sentence_en": "Can you spell it?"
+  },
+  {
+   "sv": "böja",
+   "en": "inflect / conjugate",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Hur böjer man verbet?",
+   "sentence_en": "How do you conjugate the verb?"
+  },
+  {
+   "sv": "ord",
+   "en": "word",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Vad betyder det ordet?",
+   "sentence_en": "What does that word mean?"
+  },
+  {
+   "sv": "mening",
+   "en": "sentence / meaning",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Skriv en mening.",
+   "sentence_en": "Write a sentence."
+  },
+  {
+   "sv": "språk",
+   "en": "language",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Vilket språk talar du?",
+   "sentence_en": "What language do you speak?"
+  },
+  {
+   "sv": "svenska",
+   "en": "Swedish",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Jag lär mig svenska.",
+   "sentence_en": "I'm learning Swedish."
+  },
+  {
+   "sv": "engelska",
+   "en": "English",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Jag talar engelska.",
+   "sentence_en": "I speak English."
+  },
+  {
+   "sv": "bok",
+   "en": "book",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Jag läser en bok.",
+   "sentence_en": "I'm reading a book. tidning newspaper Jag läser tidningen. — I'm reading the newspaper. noun noun brev letter Jag skrev ett brev. — I wrote a letter."
+  },
+  {
+   "sv": "meddelande",
+   "en": "message",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Jag fick ett meddelande.",
+   "sentence_en": "I got a message."
+  },
+  {
+   "sv": "telefon",
+   "en": "telephone",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Telefonen ringer.",
+   "sentence_en": "The phone is ringing."
+  },
+  {
+   "sv": "mobil",
+   "en": "mobile phone",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Var är min mobil?",
+   "sentence_en": "Where's my mobile?"
+  },
+  {
+   "sv": "internet",
+   "en": "internet",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Jag söker på internet.",
+   "sentence_en": "I search on the internet."
+  },
+  {
+   "sv": "dator",
+   "en": "computer",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Jag jobbar vid datorn.",
+   "sentence_en": "I work at the computer."
+  },
+  {
+   "sv": "program",
+   "en": "program / show",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Vilket program tittar du på?",
+   "sentence_en": "What show are you watching?"
+  },
+  {
+   "sv": "film",
+   "en": "movie / film",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Ska vi se en film?",
+   "sentence_en": "Shall we watch a movie?"
+  },
+  {
+   "sv": "musik",
+   "en": "music",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Jag lyssnar på musik.",
+   "sentence_en": "I listen to music."
+  },
+  {
+   "sv": "radio",
+   "en": "radio",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Sätt på radion.",
+   "sentence_en": "Turn on the radio."
+  },
+  {
+   "sv": "TV",
+   "en": "TV / television",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Vi tittar på TV.",
+   "sentence_en": "We watch TV."
+  },
+  {
+   "sv": "foto",
+   "en": "photo",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Kan jag ta ett foto?",
+   "sentence_en": "Can I take a photo?"
+  },
+  {
+   "sv": "kamera",
+   "en": "camera",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Jag glömde kameran.",
+   "sentence_en": "I forgot the camera."
+  },
+  {
+   "sv": "sida",
+   "en": "page / website",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Öppna sidan.",
+   "sentence_en": "Open the page."
+  },
+  {
+   "sv": "app",
+   "en": "app",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Ladda ner appen.",
+   "sentence_en": "Download the app."
+  },
+  {
+   "sv": "lösenord",
+   "en": "password",
+   "pos": "noun",
+   "theme": "Communication & Media",
+   "sentence": "Jag glömde mitt lösenord.",
+   "sentence_en": "I forgot my password."
+  },
+  {
+   "sv": "skicka",
+   "en": "send",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Skicka ett mejl.",
+   "sentence_en": "Send an email."
+  },
+  {
+   "sv": "ringa",
+   "en": "call / ring",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Jag ringer dig imorgon.",
+   "sentence_en": "I'll call you tomorrow."
+  },
+  {
+   "sv": "söka",
+   "en": "search / apply",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Sök på Google.",
+   "sentence_en": "Search on Google."
+  },
+  {
+   "sv": "ladda",
+   "en": "charge / download",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Ladda ner filen.",
+   "sentence_en": "Download the file."
+  },
+  {
+   "sv": "dela",
+   "en": "share",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Dela bilden med mig.",
+   "sentence_en": "Share the image with me."
+  },
+  {
+   "sv": "spara",
+   "en": "save",
+   "pos": "verb",
+   "theme": "Communication & Media",
+   "sentence": "Spara dokumentet.",
+   "sentence_en": "Save the document."
+  },
+  {
+   "sv": "bestämma",
+   "en": "decide",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag kan inte bestämma mig.",
+   "sentence_en": "I can't decide."
+  },
+  {
+   "sv": "välja",
+   "en": "choose",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Välj en färg.",
+   "sentence_en": "Choose a color."
+  },
+  {
+   "sv": "planera",
+   "en": "plan",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Vi planerar en resa.",
+   "sentence_en": "We're planning a trip."
+  },
+  {
+   "sv": "organisera",
+   "en": "organize",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Vi organiserar en fest.",
+   "sentence_en": "We're organizing a party."
+  },
+  {
+   "sv": "utveckla",
+   "en": "develop",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Vi utvecklar en ny app.",
+   "sentence_en": "We're developing a new app."
+  },
+  {
+   "sv": "förbättra",
+   "en": "improve",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag vill förbättra min svenska.",
+   "sentence_en": "I want to improve my Swedish."
+  },
+  {
+   "sv": "förändra",
+   "en": "change / transform",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Världen förändras.",
+   "sentence_en": "The world is changing."
+  },
+  {
+   "sv": "byta",
+   "en": "change / swap",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag byter jobb.",
+   "sentence_en": "I'm changing jobs."
+  },
+  {
+   "sv": "fixa",
+   "en": "fix / arrange",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag ska fixa det.",
+   "sentence_en": "I'll fix it."
+  },
+  {
+   "sv": "bryta",
+   "en": "break",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Glaset gick sönder.",
+   "sentence_en": "The glass broke."
+  },
+  {
+   "sv": "skydda",
+   "en": "protect",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Vi skyddar naturen.",
+   "sentence_en": "We protect nature."
+  },
+  {
+   "sv": "glömma",
+   "en": "forget",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag glömde nyckeln.",
+   "sentence_en": "I forgot the key."
+  },
+  {
+   "sv": "minnas",
+   "en": "remember",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag minns inte.",
+   "sentence_en": "I don't remember."
+  },
+  {
+   "sv": "drömma",
+   "en": "dream",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag drömde om dig.",
+   "sentence_en": "I dreamed about you."
+  },
+  {
+   "sv": "hända",
+   "en": "happen",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Vad hände?",
+   "sentence_en": "What happened?"
+  },
+  {
+   "sv": "lyckas",
+   "en": "succeed",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Hon lyckades med provet.",
+   "sentence_en": "She passed the test."
+  },
+  {
+   "sv": "misslyckas",
+   "en": "fail",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "hålla med agree Jag misslyckades.",
+   "sentence_en": "I failed."
+  },
+  {
+   "sv": "bry sig",
+   "en": "care",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag bryr mig om dig.",
+   "sentence_en": "I care about you."
+  },
+  {
+   "sv": "lova",
+   "en": "promise",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag lovar!",
+   "sentence_en": "I promise!"
+  },
+  {
+   "sv": "önska",
+   "en": "wish",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag önskar dig lycka.",
+   "sentence_en": "I wish you luck."
+  },
+  {
+   "sv": "fira",
+   "en": "celebrate",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Vi firar midsommar.",
+   "sentence_en": "We celebrate Midsummer."
+  },
+  {
+   "sv": "bjuda",
+   "en": "invite / offer",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag bjuder på kaffe.",
+   "sentence_en": "I'll treat you to coffee."
+  },
+  {
+   "sv": "tacka",
+   "en": "thank",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag vill tacka dig.",
+   "sentence_en": "I want to thank you."
+  },
+  {
+   "sv": "hälsa",
+   "en": "greet / send regards",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Hälsa din mamma!",
+   "sentence_en": "Say hi to your mom!"
+  },
+  {
+   "sv": "sakna",
+   "en": "miss (someone)",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag saknar dig.",
+   "sentence_en": "I miss you."
+  },
+  {
+   "sv": "klaga",
+   "en": "complain",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Han klagar alltid.",
+   "sentence_en": "He always complains."
+  },
+  {
+   "sv": "skynda",
+   "en": "hurry",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Skynda dig!",
+   "sentence_en": "Hurry up!"
+  },
+  {
+   "sv": "orka",
+   "en": "have energy for",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag orkar inte.",
+   "sentence_en": "I don't have the energy."
+  },
+  {
+   "sv": "slappna av",
+   "en": "relax",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Slappna av lite!",
+   "sentence_en": "Relax a bit!"
+  },
+  {
+   "sv": "träna",
+   "en": "exercise / train",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag tränar tre gånger i veckan.",
+   "sentence_en": "I exercise three times a week."
+  },
+  {
+   "sv": "promenera",
+   "en": "take a walk",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Vi promenerar i skogen.",
+   "sentence_en": "We walk in the forest."
+  },
+  {
+   "sv": "ringa",
+   "en": "call / phone",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Ring mig ikväll.",
+   "sentence_en": "Call me tonight."
+  },
+  {
+   "sv": "leta",
+   "en": "look for / search",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag letar efter jobbet.",
+   "sentence_en": "I'm looking for the job."
+  },
+  {
+   "sv": "upptäcka",
+   "en": "discover",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Vi upptäckte en ny restaurang.",
+   "sentence_en": "We discovered a new restaurant."
+  },
+  {
+   "sv": "påverka",
+   "en": "influence / affect",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Det påverkar alla.",
+   "sentence_en": "It affects everyone."
+  },
+  {
+   "sv": "kräva",
+   "en": "demand / require",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jobbet kräver erfarenhet.",
+   "sentence_en": "The job requires experience. erbjuda offer De erbjöd mig jobbet! — They offered me the job! verb verb rekommendera recommend Jag rekommenderar den filmen. — I recommend that movie."
+  },
+  {
+   "sv": "boka",
+   "en": "book / reserve",
+   "pos": "verb",
+   "theme": "More Useful Verbs",
+   "sentence": "Jag bokade ett bord.",
+   "sentence_en": "I booked a table."
+  },
+  {
+   "sv": "dröm",
+   "en": "dream",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Jag hade en konstig dröm.",
+   "sentence_en": "I had a strange dream."
+  },
+  {
+   "sv": "minne",
+   "en": "memory",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Ett fint minne.",
+   "sentence_en": "A nice memory."
+  },
+  {
+   "sv": "lycka",
+   "en": "happiness / luck",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Lycka till!",
+   "sentence_en": "Good luck!"
+  },
+  {
+   "sv": "kärlek",
+   "en": "love",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Kärlek gör livet bättre.",
+   "sentence_en": "Love makes life better."
+  },
+  {
+   "sv": "vänskap",
+   "en": "friendship",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Vänskapen är viktig.",
+   "sentence_en": "Friendship is important."
+  },
+  {
+   "sv": "liv",
+   "en": "life",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Livet är kort.",
+   "sentence_en": "Life is short."
+  },
+  {
+   "sv": "död",
+   "en": "death",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Alla är rädda för döden.",
+   "sentence_en": "Everyone fears death."
+  },
+  {
+   "sv": "orsak",
+   "en": "reason / cause",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Vad är orsaken?",
+   "sentence_en": "What's the reason?"
+  },
+  {
+   "sv": "resultat",
+   "en": "result",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Resultatet blev bra.",
+   "sentence_en": "The result was good."
+  },
+  {
+   "sv": "skillnad",
+   "en": "difference",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Stor skillnad.",
+   "sentence_en": "Big difference."
+  },
+  {
+   "sv": "möjlighet",
+   "en": "opportunity / possibility",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "En bra möjlighet.",
+   "sentence_en": "A good opportunity."
+  },
+  {
+   "sv": "exempel",
+   "en": "example",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Till exempel.",
+   "sentence_en": "For example."
+  },
+  {
+   "sv": "lista",
+   "en": "list",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Skriv en lista.",
+   "sentence_en": "Write a list."
+  },
+  {
+   "sv": "grupp",
+   "en": "group",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Vi arbetar i grupp.",
+   "sentence_en": "We work in groups."
+  },
+  {
+   "sv": "del",
+   "en": "part",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "En stor del av jobbet.",
+   "sentence_en": "A large part of the job."
+  },
+  {
+   "sv": "plats",
+   "en": "place / seat",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Finns det plats?",
+   "sentence_en": "Is there room?"
+  },
+  {
+   "sv": "sida",
+   "en": "side / page",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "form shape / form På andra sidan.",
+   "sentence_en": "On the other side."
+  },
+  {
+   "sv": "nivå",
+   "en": "level",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "På samma nivå.",
+   "sentence_en": "At the same level."
+  },
+  {
+   "sv": "område",
+   "en": "area / region",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "I det här området.",
+   "sentence_en": "In this area."
+  },
+  {
+   "sv": "väg",
+   "en": "way / road",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Vilken väg ska vi ta?",
+   "sentence_en": "Which way shall we go?"
+  },
+  {
+   "sv": "steg",
+   "en": "step",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Ett steg i taget.",
+   "sentence_en": "One step at a time."
+  },
+  {
+   "sv": "resa",
+   "en": "trip / journey",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "En lång resa.",
+   "sentence_en": "A long journey."
+  },
+  {
+   "sv": "besök",
+   "en": "visit",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Vi fick besök.",
+   "sentence_en": "We had visitors."
+  },
+  {
+   "sv": "fest",
+   "en": "party",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Vi har fest ikväll!",
+   "sentence_en": "We have a party tonight!"
+  },
+  {
+   "sv": "sport",
+   "en": "sport",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Vilken sport tycker du om?",
+   "sentence_en": "What sport do you like?"
+  },
+  {
+   "sv": "spel",
+   "en": "game",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Vi spelar ett spel.",
+   "sentence_en": "We play a game."
+  },
+  {
+   "sv": "lek",
+   "en": "play / game (child)",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Lek med mig!",
+   "sentence_en": "Play with me!"
+  },
+  {
+   "sv": "gåva",
+   "en": "gift / present",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "En fin gåva.",
+   "sentence_en": "A nice gift."
+  },
+  {
+   "sv": "present",
+   "en": "present / gift",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Grattis, här är din present!",
+   "sentence_en": "Congratulations, here's your gift!"
+  },
+  {
+   "sv": "innehåll",
+   "en": "content / contents",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Innehållet i boken.",
+   "sentence_en": "The contents of the book."
+  },
+  {
+   "sv": "material",
+   "en": "material",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Vi behöver mer material.",
+   "sentence_en": "We need more material."
+  },
+  {
+   "sv": "teknik",
+   "en": "technology / technique",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Modern teknik.",
+   "sentence_en": "Modern technology."
+  },
+  {
+   "sv": "system",
+   "en": "system",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "IT-systemet fungerar inte.",
+   "sentence_en": "The IT system isn't working."
+  },
+  {
+   "sv": "process",
+   "en": "process",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "En lång process.",
+   "sentence_en": "A long process."
+  },
+  {
+   "sv": "period",
+   "en": "period",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Under den perioden.",
+   "sentence_en": "During that period."
+  },
+  {
+   "sv": "situation",
+   "en": "situation",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "En svår situation.",
+   "sentence_en": "A difficult situation."
+  },
+  {
+   "sv": "händelse",
+   "en": "event / incident",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "En märklig händelse.",
+   "sentence_en": "A strange event."
+  },
+  {
+   "sv": "förändring",
+   "en": "change",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Stora förändringar.",
+   "sentence_en": "Big changes."
+  },
+  {
+   "sv": "utveckling",
+   "en": "development",
+   "pos": "noun",
+   "theme": "More Useful Nouns",
+   "sentence": "Snabb utveckling.",
+   "sentence_en": "Rapid development."
+  },
+  {
+   "sv": "vanlig",
+   "en": "common / usual",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Det är vanligt i Sverige.",
+   "sentence_en": "It's common in Sweden."
+  },
+  {
+   "sv": "ovanlig",
+   "en": "unusual",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "En ovanlig fågel.",
+   "sentence_en": "An unusual bird."
+  },
+  {
+   "sv": "speciell",
+   "en": "special",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "En speciell dag.",
+   "sentence_en": "A special day."
+  },
+  {
+   "sv": "lagom",
+   "en": "just right (Swedish!)",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Temperaturen är lagom.",
+   "sentence_en": "The temperature is just right."
+  },
+  {
+   "sv": "mysig",
+   "en": "cozy",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Rummet är mysigt.",
+   "sentence_en": "The room is cozy."
+  },
+  {
+   "sv": "härlig",
+   "en": "lovely / wonderful",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "En härlig dag!",
+   "sentence_en": "A lovely day!"
+  },
+  {
+   "sv": "underbar",
+   "en": "wonderful",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "En underbar upplevelse!",
+   "sentence_en": "A wonderful experience!"
+  },
+  {
+   "sv": "fantastisk",
+   "en": "fantastic",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Fantastiskt jobbat!",
+   "sentence_en": "Fantastic work!"
+  },
+  {
+   "sv": "perfekt",
+   "en": "perfect",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Det var perfekt!",
+   "sentence_en": "That was perfect!"
+  },
+  {
+   "sv": "intressant",
+   "en": "interesting",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Intressant idé.",
+   "sentence_en": "Interesting idea."
+  },
+  {
+   "sv": "spännande",
+   "en": "exciting",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "En spännande film.",
+   "sentence_en": "An exciting movie."
+  },
+  {
+   "sv": "trevlig",
+   "en": "nice / pleasant",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Trevligt att träffas!",
+   "sentence_en": "Nice to meet you!"
+  },
+  {
+   "sv": "rolig",
+   "en": "funny / fun",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Det var roligt!",
+   "sentence_en": "That was fun!"
+  },
+  {
+   "sv": "hemsk",
+   "en": "terrible / awful",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Ett hemskt väder.",
+   "sentence_en": "Terrible weather."
+  },
+  {
+   "sv": "otrolig",
+   "en": "incredible",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Otroligt vackert!",
+   "sentence_en": "Incredibly beautiful!"
+  },
+  {
+   "sv": "nödvändig",
+   "en": "necessary",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Det är nödvändigt.",
+   "sentence_en": "It's necessary."
+  },
+  {
+   "sv": "användbar",
+   "en": "useful",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "En användbar app.",
+   "sentence_en": "A useful app. typisk typical Typiskt svenskt. — Typically Swedish. adj adj modern modern En modern stad. — A modern city."
+  },
+  {
+   "sv": "traditionell",
+   "en": "traditional",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Traditionell mat.",
+   "sentence_en": "Traditional food."
+  },
+  {
+   "sv": "privat",
+   "en": "private",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Det är privat.",
+   "sentence_en": "It's private."
+  },
+  {
+   "sv": "offentlig",
+   "en": "public",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Offentlig information.",
+   "sentence_en": "Public information."
+  },
+  {
+   "sv": "ekonomisk",
+   "en": "economic / financial",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Ekonomisk kris.",
+   "sentence_en": "Financial crisis."
+  },
+  {
+   "sv": "politisk",
+   "en": "political",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Politisk debatt.",
+   "sentence_en": "Political debate."
+  },
+  {
+   "sv": "social",
+   "en": "social",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Sociala medier.",
+   "sentence_en": "Social media."
+  },
+  {
+   "sv": "personlig",
+   "en": "personal",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Personlig åsikt.",
+   "sentence_en": "Personal opinion."
+  },
+  {
+   "sv": "praktisk",
+   "en": "practical",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Praktisk lösning.",
+   "sentence_en": "Practical solution."
+  },
+  {
+   "sv": "effektiv",
+   "en": "effective / efficient",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "En effektiv metod.",
+   "sentence_en": "An effective method."
+  },
+  {
+   "sv": "kreativ",
+   "en": "creative",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Mycket kreativ.",
+   "sentence_en": "Very creative."
+  },
+  {
+   "sv": "flexibel",
+   "en": "flexible",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Var flexibel.",
+   "sentence_en": "Be flexible."
+  },
+  {
+   "sv": "pålitlig",
+   "en": "reliable",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Han är pålitlig.",
+   "sentence_en": "He is reliable."
+  },
+  {
+   "sv": "ansvarsfull",
+   "en": "responsible",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Hon är ansvarsfull.",
+   "sentence_en": "She is responsible."
+  },
+  {
+   "sv": "noggrann",
+   "en": "careful / thorough",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Var noggrann.",
+   "sentence_en": "Be careful."
+  },
+  {
+   "sv": "färdig",
+   "en": "ready / finished",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Maten är färdig.",
+   "sentence_en": "The food is ready."
+  },
+  {
+   "sv": "upptagen",
+   "en": "busy / occupied",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Jag är upptagen.",
+   "sentence_en": "I'm busy."
+  },
+  {
+   "sv": "ledig",
+   "en": "free / off work",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Jag är ledig imorgon.",
+   "sentence_en": "I'm off tomorrow."
+  },
+  {
+   "sv": "försenad",
+   "en": "delayed / late",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Tåget är försenat.",
+   "sentence_en": "The train is delayed."
+  },
+  {
+   "sv": "trasig",
+   "en": "broken",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Mobilen är trasig.",
+   "sentence_en": "The phone is broken."
+  },
+  {
+   "sv": "hel",
+   "en": "whole / intact",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Hela veckan.",
+   "sentence_en": "The whole week."
+  },
+  {
+   "sv": "sista",
+   "en": "last / final",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Sista chansen.",
+   "sentence_en": "Last chance."
+  },
+  {
+   "sv": "nästa",
+   "en": "next",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Nästa vecka.",
+   "sentence_en": "Next week."
+  },
+  {
+   "sv": "förra",
+   "en": "previous / last",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Förra året.",
+   "sentence_en": "Last year."
+  },
+  {
+   "sv": "egen",
+   "en": "own",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Min egen lägenhet.",
+   "sentence_en": "My own apartment."
+  },
+  {
+   "sv": "samma",
+   "en": "same",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Vi har samma åsikt.",
+   "sentence_en": "We have the same opinion."
+  },
+  {
+   "sv": "annat",
+   "en": "other / different",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Något annat.",
+   "sentence_en": "Something else."
+  },
+  {
+   "sv": "varje",
+   "en": "every / each",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Varje dag.",
+   "sentence_en": "Every day."
+  },
+  {
+   "sv": "flera",
+   "en": "several / more",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Flera personer.",
+   "sentence_en": "Several people."
+  },
+  {
+   "sv": "olika",
+   "en": "different / various",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Olika åsikter.",
+   "sentence_en": "Different opinions."
+  },
+  {
+   "sv": "viktig",
+   "en": "important",
+   "pos": "adj",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Mycket viktig fråga.",
+   "sentence_en": "Very important question."
+  },
+  {
+   "sv": "helt",
+   "en": "completely / whole",
+   "pos": "adv",
+   "theme": "More Adjectives & Descriptors",
+   "sentence": "Helt rätt!",
+   "sentence_en": "Completely right!"
+  },
+  {
+   "sv": "förlåt",
+   "en": "sorry / excuse me",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Förlåt, jag förstår inte.",
+   "sentence_en": "Sorry, I don't understand."
+  },
+  {
+   "sv": "ursäkta",
+   "en": "excuse me",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Ursäkta, var ligger banken?",
+   "sentence_en": "Excuse me, where is the bank?"
+  },
+  {
+   "sv": "grattis",
+   "en": "congratulations",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Grattis på födelsedagen!",
+   "sentence_en": "Happy birthday!"
+  },
+  {
+   "sv": "välkommen",
+   "en": "welcome",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Välkommen till Sverige!",
+   "sentence_en": "Welcome to Sweden!"
+  },
+  {
+   "sv": "lycka till",
+   "en": "good luck",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Lycka till på provet!",
+   "sentence_en": "Good luck on the test!"
+  },
+  {
+   "sv": "skål",
+   "en": "cheers",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Skål!",
+   "sentence_en": "Cheers!"
+  },
+  {
+   "sv": "hej",
+   "en": "hello / hi",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Hej, hur mår du?",
+   "sentence_en": "Hi, how are you?"
+  },
+  {
+   "sv": "hej då",
+   "en": "goodbye",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Hej då, vi ses!",
+   "sentence_en": "Bye, see you!"
+  },
+  {
+   "sv": "god morgon",
+   "en": "good morning",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "God morgon allihopa!",
+   "sentence_en": "Good morning everyone!"
+  },
+  {
+   "sv": "god natt",
+   "en": "good night",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "God natt, sov gott!",
+   "sentence_en": "Good night, sleep well!"
+  },
+  {
+   "sv": "hur mår du",
+   "en": "how are you",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Hur mår du idag?",
+   "sentence_en": "How are you today?"
+  },
+  {
+   "sv": "jag mår bra",
+   "en": "I'm fine",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Jag mår bra, tack!",
+   "sentence_en": "I'm fine, thanks!"
+  },
+  {
+   "sv": "det gör inget",
+   "en": "it doesn't matter",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Det gör inget, oroa dig inte.",
+   "sentence_en": "It doesn't matter, don't worry."
+  },
+  {
+   "sv": "ingen aning",
+   "en": "no idea",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Jag har ingen aning.",
+   "sentence_en": "I have no idea."
+  },
+  {
+   "sv": "det beror på",
+   "en": "it depends",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Det beror på vädret.",
+   "sentence_en": "It depends on the weather."
+  },
+  {
+   "sv": "vad betyder",
+   "en": "what does...mean",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Vad betyder det ordet?",
+   "sentence_en": "What does that word mean?"
+  },
+  {
+   "sv": "hur säger man",
+   "en": "how do you say",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "kan du upprepa can you repeat Hur säger man 'thanks' på svenska?",
+   "sentence_en": "How do you say 'thanks' in Swedish?"
+  },
+  {
+   "sv": "prata langsammare",
+   "en": "speak slower",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Kan du prata långsammare?",
+   "sentence_en": "Can you speak slower?"
+  },
+  {
+   "sv": "jag förstår",
+   "en": "I understand",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Nu förstår jag!",
+   "sentence_en": "Now I understand!"
+  },
+  {
+   "sv": "det stämmer",
+   "en": "that's correct",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Ja, det stämmer.",
+   "sentence_en": "Yes, that's correct."
+  },
+  {
+   "sv": "absolut",
+   "en": "absolutely",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Absolut, det går bra.",
+   "sentence_en": "Absolutely, that's fine."
+  },
+  {
+   "sv": "såklart",
+   "en": "of course",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Såklart du kan komma!",
+   "sentence_en": "Of course you can come!"
+  },
+  {
+   "sv": "kul",
+   "en": "fun / cool",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Vad kul!",
+   "sentence_en": "How fun!"
+  },
+  {
+   "sv": "synd",
+   "en": "shame / pity",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Vad synd!",
+   "sentence_en": "What a shame!"
+  },
+  {
+   "sv": "vad bra",
+   "en": "great / good",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Vad bra att du kom!",
+   "sentence_en": "How great that you came!"
+  },
+  {
+   "sv": "det räcker",
+   "en": "that's enough",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Tack, det räcker.",
+   "sentence_en": "Thanks, that's enough."
+  },
+  {
+   "sv": "jag håller med",
+   "en": "I agree",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Jag håller med helt.",
+   "sentence_en": "I completely agree."
+  },
+  {
+   "sv": "det spelar ingen roll",
+   "en": "it doesn't matter",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Det spelar ingen roll.",
+   "sentence_en": "It doesn't matter."
+  },
+  {
+   "sv": "ta det lugnt",
+   "en": "take it easy",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Ta det lugnt!",
+   "sentence_en": "Take it easy!"
+  },
+  {
+   "sv": "ha det bra",
+   "en": "have a good time",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Ha det bra!",
+   "sentence_en": "Take care!"
+  },
+  {
+   "sv": "vi ses",
+   "en": "see you",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Vi ses imorgon!",
+   "sentence_en": "See you tomorrow!"
+  },
+  {
+   "sv": "i alla fall",
+   "en": "in any case",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "I alla fall gick det bra.",
+   "sentence_en": "In any case it went well."
+  },
+  {
+   "sv": "å ena sidan",
+   "en": "on one hand",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Å ena sidan är det dyrt.",
+   "sentence_en": "On one hand it's expensive."
+  },
+  {
+   "sv": "å andra sidan",
+   "en": "on the other hand",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Å andra sidan är det bra kvalitet.",
+   "sentence_en": "On the other hand it's good quality."
+  },
+  {
+   "sv": "för det första",
+   "en": "firstly",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "För det första behöver vi planera.",
+   "sentence_en": "Firstly, we need to plan."
+  },
+  {
+   "sv": "för det andra",
+   "en": "secondly",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "För det andra kostar det pengar.",
+   "sentence_en": "Secondly, it costs money. med andra ord in other words expr Med andra ord, vi måste vänta. — In other words, we must wait."
+  },
+  {
+   "sv": "sammanfattningsvis",
+   "en": "in summary",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Sammanfattningsvis gick allt bra.",
+   "sentence_en": "In summary, all went well."
+  },
+  {
+   "sv": "enligt mig",
+   "en": "in my opinion",
+   "pos": "expr",
+   "theme": "Expressions & Phrases",
+   "sentence": "Enligt mig är det rätt.",
+   "sentence_en": "In my opinion it's right."
+  },
+  {
+   "sv": "programmerare",
+   "en": "programmer",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Jag jobbar som programmerare.",
+   "sentence_en": "I work as a programmer."
+  },
+  {
+   "sv": "ingenjör",
+   "en": "engineer",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Hon är civilingenjör.",
+   "sentence_en": "She is an engineer."
+  },
+  {
+   "sv": "kod",
+   "en": "code",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Jag skriver kod.",
+   "sentence_en": "I write code."
+  },
+  {
+   "sv": "programmera",
+   "en": "program / code",
+   "pos": "verb",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Jag programmerar i Python.",
+   "sentence_en": "I program in Python."
+  },
+  {
+   "sv": "databas",
+   "en": "database",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Information lagras i databasen.",
+   "sentence_en": "Information is stored in the database."
+  },
+  {
+   "sv": "server",
+   "en": "server",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Servern är nere.",
+   "sentence_en": "The server is down."
+  },
+  {
+   "sv": "nätverk",
+   "en": "network",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Wi-Fi-nätverket fungerar inte.",
+   "sentence_en": "The Wi-Fi network isn't working."
+  },
+  {
+   "sv": "fil",
+   "en": "file",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Öppna filen.",
+   "sentence_en": "Open the file."
+  },
+  {
+   "sv": "mapp",
+   "en": "folder",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Skapa en ny mapp.",
+   "sentence_en": "Create a new folder."
+  },
+  {
+   "sv": "skärm",
+   "en": "screen",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Stor skärm.",
+   "sentence_en": "Big screen."
+  },
+  {
+   "sv": "tangentbord",
+   "en": "keyboard",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Svenskt tangentbord har å, ä, ö.",
+   "sentence_en": "A Swedish keyboard has å, ä, ö."
+  },
+  {
+   "sv": "mus",
+   "en": "mouse",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Klicka med musen.",
+   "sentence_en": "Click with the mouse."
+  },
+  {
+   "sv": "skrivare",
+   "en": "printer",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Skrivaren skriver ut.",
+   "sentence_en": "The printer is printing."
+  },
+  {
+   "sv": "uppdatering",
+   "en": "update",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "En ny uppdatering.",
+   "sentence_en": "A new update."
+  },
+  {
+   "sv": "bugg",
+   "en": "bug",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Det finns en bugg i koden.",
+   "sentence_en": "There's a bug in the code."
+  },
+  {
+   "sv": "version",
+   "en": "version",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Senaste versionen.",
+   "sentence_en": "The latest version."
+  },
+  {
+   "sv": "inloggning",
+   "en": "login",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Skriv in din inloggning.",
+   "sentence_en": "Enter your login."
+  },
+  {
+   "sv": "lösenord",
+   "en": "password",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Byt lösenord.",
+   "sentence_en": "Change password."
+  },
+  {
+   "sv": "mejl",
+   "en": "email",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Kolla mejlen.",
+   "sentence_en": "Check the email."
+  },
+  {
+   "sv": "länk",
+   "en": "link",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Klicka på länken.",
+   "sentence_en": "Click the link."
+  },
+  {
+   "sv": "hemsida",
+   "en": "website",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Besök vår hemsida.",
+   "sentence_en": "Visit our website."
+  },
+  {
+   "sv": "sökning",
+   "en": "search",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Ingen sökresultat.",
+   "sentence_en": "No search results."
+  },
+  {
+   "sv": "installation",
+   "en": "installation",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Installationen är klar.",
+   "sentence_en": "Installation is complete."
+  },
+  {
+   "sv": "backup",
+   "en": "backup",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Gör en backup.",
+   "sentence_en": "Make a backup."
+  },
+  {
+   "sv": "data",
+   "en": "data",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Vi analyserar data.",
+   "sentence_en": "We analyze data."
+  },
+  {
+   "sv": "algoritm",
+   "en": "algorithm",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "En effektiv algoritm.",
+   "sentence_en": "An efficient algorithm."
+  },
+  {
+   "sv": "funktion",
+   "en": "function",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "En ny funktion i appen.",
+   "sentence_en": "A new feature in the app."
+  },
+  {
+   "sv": "utvecklare",
+   "en": "developer",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Vi söker en utvecklare.",
+   "sentence_en": "We're looking for a developer."
+  },
+  {
+   "sv": "test",
+   "en": "test",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Vi kör tester.",
+   "sentence_en": "We're running tests."
+  },
+  {
+   "sv": "deploy",
+   "en": "deploy / release",
+   "pos": "verb",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Vi deployar imorgon.",
+   "sentence_en": "We deploy tomorrow."
+  },
+  {
+   "sv": "molnet",
+   "en": "the cloud",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Vi lagrar allt i molnet.",
+   "sentence_en": "We store everything in the cloud."
+  },
+  {
+   "sv": "AI",
+   "en": "AI / artificial intelligence",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "AI förändrar världen.",
+   "sentence_en": "AI is changing the world."
+  },
+  {
+   "sv": "säkerhet",
+   "en": "security",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "IT-säkerhet är viktigt.",
+   "sentence_en": "IT security is important."
+  },
+  {
+   "sv": "användarupplevelse",
+   "en": "user experience",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Bra användarupplevelse.",
+   "sentence_en": "Good user experience."
+  },
+  {
+   "sv": "gränssnitt",
+   "en": "interface",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Användargränssnitt.",
+   "sentence_en": "User interface."
+  },
+  {
+   "sv": "integration",
+   "en": "integration",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Systemintegration.",
+   "sentence_en": "System integration."
+  },
+  {
+   "sv": "konfiguration",
+   "en": "configuration",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "dokumentation documentation Ändra konfigurationen.",
+   "sentence_en": "Change the configuration."
+  },
+  {
+   "sv": "fel",
+   "en": "error / bug",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Det finns ett fel.",
+   "sentence_en": "There's an error."
+  },
+  {
+   "sv": "lösning",
+   "en": "solution / fix",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Jag hittade en lösning.",
+   "sentence_en": "I found a solution."
+  },
+  {
+   "sv": "projekt",
+   "en": "project",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Vi startar ett nytt projekt.",
+   "sentence_en": "We're starting a new project."
+  },
+  {
+   "sv": "sprint",
+   "en": "sprint",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Vi planerar nästa sprint.",
+   "sentence_en": "We're planning the next sprint."
+  },
+  {
+   "sv": "leverans",
+   "en": "delivery / release",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Leverans på fredag.",
+   "sentence_en": "Delivery on Friday."
+  },
+  {
+   "sv": "krav",
+   "en": "requirement",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Vad är kraven?",
+   "sentence_en": "What are the requirements?"
+  },
+  {
+   "sv": "specifikation",
+   "en": "specification",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Läs specifikationen.",
+   "sentence_en": "Read the specification."
+  },
+  {
+   "sv": "demo",
+   "en": "demo",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Vi visar en demo.",
+   "sentence_en": "We're showing a demo."
+  },
+  {
+   "sv": "miljö",
+   "en": "environment",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Testmiljön är redo.",
+   "sentence_en": "The test environment is ready."
+  },
+  {
+   "sv": "prestanda",
+   "en": "performance",
+   "pos": "noun",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Bra prestanda.",
+   "sentence_en": "Good performance."
+  },
+  {
+   "sv": "tillgänglig",
+   "en": "available / accessible",
+   "pos": "adj",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Systemet är tillgängligt.",
+   "sentence_en": "The system is available."
+  },
+  {
+   "sv": "automatisk",
+   "en": "automatic",
+   "pos": "adj",
+   "theme": "Tech & IT (For Software Engineers)",
+   "sentence": "Automatisk uppdatering.",
+   "sentence_en": "Automatic update."
+  },
+  {
+   "sv": "utbildning",
+   "en": "education",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Utbildning är viktigt.",
+   "sentence_en": "Education is important."
+  },
+  {
+   "sv": "kurs",
+   "en": "course",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Jag går en kurs.",
+   "sentence_en": "I'm taking a course."
+  },
+  {
+   "sv": "lektion",
+   "en": "lesson",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Lektionen börjar klockan nio.",
+   "sentence_en": "The lesson starts at nine."
+  },
+  {
+   "sv": "lärare",
+   "en": "teacher",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Läraren är snäll.",
+   "sentence_en": "The teacher is kind."
+  },
+  {
+   "sv": "elev",
+   "en": "student / pupil",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Eleverna studerar.",
+   "sentence_en": "The students are studying."
+  },
+  {
+   "sv": "student",
+   "en": "university student",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Hon är student.",
+   "sentence_en": "She is a student."
+  },
+  {
+   "sv": "betyg",
+   "en": "grade / certificate",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Jag fick bra betyg.",
+   "sentence_en": "I got good grades."
+  },
+  {
+   "sv": "prov",
+   "en": "test / exam",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Vi har prov imorgon.",
+   "sentence_en": "We have a test tomorrow."
+  },
+  {
+   "sv": "läxa",
+   "en": "homework",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Har du gjort läxan?",
+   "sentence_en": "Have you done the homework?"
+  },
+  {
+   "sv": "övning",
+   "en": "exercise / practice",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Övning ger färdighet.",
+   "sentence_en": "Practice makes perfect."
+  },
+  {
+   "sv": "grammatik",
+   "en": "grammar",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Svensk grammatik.",
+   "sentence_en": "Swedish grammar."
+  },
+  {
+   "sv": "ord",
+   "en": "word",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Jag lär mig nya ord.",
+   "sentence_en": "I'm learning new words."
+  },
+  {
+   "sv": "mening",
+   "en": "sentence / meaning",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Skriv en mening.",
+   "sentence_en": "Write a sentence."
+  },
+  {
+   "sv": "text",
+   "en": "text",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Läs texten.",
+   "sentence_en": "Read the text."
+  },
+  {
+   "sv": "bok",
+   "en": "book",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Jag läser en bok.",
+   "sentence_en": "I'm reading a book."
+  },
+  {
+   "sv": "bibliotek",
+   "en": "library",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Biblioteket har många böcker.",
+   "sentence_en": "The library has many books."
+  },
+  {
+   "sv": "penna",
+   "en": "pen",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "anteckning note Har du en penna?",
+   "sentence_en": "Do you have a pen?"
+  },
+  {
+   "sv": "kunskap",
+   "en": "knowledge",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Kunskap är makt.",
+   "sentence_en": "Knowledge is power."
+  },
+  {
+   "sv": "erfarenhet",
+   "en": "experience",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Lång erfarenhet.",
+   "sentence_en": "Long experience."
+  },
+  {
+   "sv": "forskare",
+   "en": "researcher",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Hon är forskare.",
+   "sentence_en": "She is a researcher."
+  },
+  {
+   "sv": "föreläsning",
+   "en": "lecture",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "En intressant föreläsning.",
+   "sentence_en": "An interesting lecture."
+  },
+  {
+   "sv": "grupp",
+   "en": "group",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Vi jobbar i grupp.",
+   "sentence_en": "We work in groups."
+  },
+  {
+   "sv": "diskussion",
+   "en": "discussion",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Bra diskussion!",
+   "sentence_en": "Good discussion!"
+  },
+  {
+   "sv": "redovisning",
+   "en": "presentation",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Min redovisning är på fredag.",
+   "sentence_en": "My presentation is on Friday."
+  },
+  {
+   "sv": "framsteg",
+   "en": "progress",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Du gör framsteg!",
+   "sentence_en": "You're making progress!"
+  },
+  {
+   "sv": "nivå",
+   "en": "level",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Vilken nivå är du på?",
+   "sentence_en": "What level are you at?"
+  },
+  {
+   "sv": "uppgift",
+   "en": "task / assignment",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Gör uppgiften.",
+   "sentence_en": "Do the assignment."
+  },
+  {
+   "sv": "resultat",
+   "en": "result",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Bra resultat!",
+   "sentence_en": "Good result!"
+  },
+  {
+   "sv": "studera",
+   "en": "to study",
+   "pos": "verb",
+   "theme": "Education & Learning",
+   "sentence": "Jag studerar svenska.",
+   "sentence_en": "I study Swedish."
+  },
+  {
+   "sv": "lära sig",
+   "en": "to learn",
+   "pos": "verb",
+   "theme": "Education & Learning",
+   "sentence": "Jag lär mig varje dag.",
+   "sentence_en": "I learn every day."
+  },
+  {
+   "sv": "förstå",
+   "en": "to understand",
+   "pos": "verb",
+   "theme": "Education & Learning",
+   "sentence": "Jag förstår inte.",
+   "sentence_en": "I don't understand."
+  },
+  {
+   "sv": "förklara",
+   "en": "to explain",
+   "pos": "verb",
+   "theme": "Education & Learning",
+   "sentence": "Kan du förklara?",
+   "sentence_en": "Can you explain?"
+  },
+  {
+   "sv": "öva",
+   "en": "to practice",
+   "pos": "verb",
+   "theme": "Education & Learning",
+   "sentence": "Jag övar varje dag.",
+   "sentence_en": "I practice every day."
+  },
+  {
+   "sv": "repetera",
+   "en": "to review / repeat",
+   "pos": "verb",
+   "theme": "Education & Learning",
+   "sentence": "Vi repeterar.",
+   "sentence_en": "We're reviewing."
+  },
+  {
+   "sv": "svara",
+   "en": "to answer",
+   "pos": "verb",
+   "theme": "Education & Learning",
+   "sentence": "Svara på frågan.",
+   "sentence_en": "Answer the question."
+  },
+  {
+   "sv": "fråga",
+   "en": "to ask / question",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Får jag fråga något?",
+   "sentence_en": "May I ask something?"
+  },
+  {
+   "sv": "klara",
+   "en": "to pass / manage",
+   "pos": "verb",
+   "theme": "Education & Learning",
+   "sentence": "Jag klarade provet!",
+   "sentence_en": "I passed the test!"
+  },
+  {
+   "sv": "misslyckas",
+   "en": "to fail",
+   "pos": "verb",
+   "theme": "Education & Learning",
+   "sentence": "Ge inte upp om du misslyckas.",
+   "sentence_en": "Don't give up if you fail."
+  },
+  {
+   "sv": "förbättra",
+   "en": "to improve",
+   "pos": "verb",
+   "theme": "Education & Learning",
+   "sentence": "Jag vill förbättra min svenska.",
+   "sentence_en": "I want to improve my Swedish."
+  },
+  {
+   "sv": "korrigera",
+   "en": "to correct",
+   "pos": "verb",
+   "theme": "Education & Learning",
+   "sentence": "Korrigera mitt uttal.",
+   "sentence_en": "Correct my pronunciation."
+  },
+  {
+   "sv": "uttal",
+   "en": "pronunciation",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Mitt uttal behöver övas.",
+   "sentence_en": "My pronunciation needs practice."
+  },
+  {
+   "sv": "modersmål",
+   "en": "mother tongue",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Mitt modersmål är hindi.",
+   "sentence_en": "My mother tongue is Hindi."
+  },
+  {
+   "sv": "flerspråkig",
+   "en": "multilingual",
+   "pos": "adj",
+   "theme": "Education & Learning",
+   "sentence": "Hon är flerspråkig.",
+   "sentence_en": "She is multilingual."
+  },
+  {
+   "sv": "skriftlig",
+   "en": "written",
+   "pos": "adj",
+   "theme": "Education & Learning",
+   "sentence": "Skriftligt prov.",
+   "sentence_en": "Written test."
+  },
+  {
+   "sv": "muntlig",
+   "en": "oral",
+   "pos": "adj",
+   "theme": "Education & Learning",
+   "sentence": "Muntlig presentation.",
+   "sentence_en": "Oral presentation."
+  },
+  {
+   "sv": "lärobok",
+   "en": "textbook",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Öppna läroboken.",
+   "sentence_en": "Open the textbook."
+  },
+  {
+   "sv": "ordbok",
+   "en": "dictionary",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Slå upp i ordboken.",
+   "sentence_en": "Look it up in the dictionary."
+  },
+  {
+   "sv": "schema",
+   "en": "schedule / timetable",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Kolla schemat.",
+   "sentence_en": "Check the schedule."
+  },
+  {
+   "sv": "termin",
+   "en": "semester / term",
+   "pos": "noun",
+   "theme": "Education & Learning",
+   "sentence": "Nästa termin.",
+   "sentence_en": "Next term."
+  }
+ ]
+}

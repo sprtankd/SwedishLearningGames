@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚡ Flashcards — Blixtkort</title>
+<script src="swedish-data.js"></script>
+<script src="audio-map.js"></script>
+<script src="shared.js"></script>
+<style>
+  .setup{max-width:680px;margin:20px auto}
+  .setup label{display:block;font-size:.8rem;color:var(--dim);text-transform:uppercase;letter-spacing:1px;margin:16px 0 6px}
+  select{width:100%;padding:12px 14px;border-radius:12px;background:rgba(20,32,60,.85);color:var(--ink);
+    border:1px solid var(--line);font-size:1rem;font-family:inherit}
+  .modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:6px}
+  .mode{padding:14px;border-radius:14px;border:1px solid var(--line);background:rgba(30,45,85,.4);cursor:pointer;
+    text-align:center;transition:.18s;font-size:.95rem}
+  .mode:hover{border-color:var(--blue)}
+  .mode.sel{border-color:var(--green);background:rgba(63,220,151,.12);box-shadow:0 0 16px rgba(63,220,151,.18)}
+  .mode .big{font-size:1.5rem;display:block;margin-bottom:4px}
+  .tip{margin-top:16px;font-size:.9rem;color:var(--dim);font-style:italic}
+  #stage{display:none;max-width:680px;margin:8px auto;padding:0 16px}
+  .sessbar{display:flex;align-items:center;gap:12px;margin:8px 0 18px}
+  .sessbar .bar{flex:1;height:10px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+  .sessbar .bar i{display:block;height:100%;background:linear-gradient(90deg,#3fdc97,#38bdf8);transition:width .4s;border-radius:99px}
+  .flip3d{perspective:1400px;cursor:pointer}
+  .cardface{position:relative;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.4,.1,.2,1);min-height:340px}
+  .flip3d.flipped .cardface{transform:rotateY(180deg)}
+  .side{position:absolute;inset:0;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;
+    justify-content:center;gap:10px;padding:30px;text-align:center;border-radius:20px}
+  .side.back{transform:rotateY(180deg)}
+  .word{font-size:clamp(2.2rem,7vw,3.4rem);font-weight:800;color:#fff;text-shadow:0 0 30px rgba(56,189,248,.45)}
+  .meaning{font-size:clamp(1.6rem,5vw,2.3rem);font-weight:700;color:var(--gold)}
+  .poschip{font-size:.75rem;letter-spacing:2px;text-transform:uppercase;color:#0f1424;font-weight:800;
+    background:linear-gradient(90deg,#7ef0c2,#38bdf8);padding:4px 12px;border-radius:99px}
+  .sent{font-size:1.05rem;color:var(--ink);line-height:1.6;max-width:480px}
+  .sent .en{color:var(--dim);font-size:.92rem;display:block;margin-top:4px}
+  .hintflip{color:var(--dim);font-size:.8rem;letter-spacing:1px;margin-top:10px}
+  .answers{display:flex;gap:14px;justify-content:center;margin-top:20px}
+  .answers .btn{flex:1;max-width:220px;font-size:1.05rem;padding:15px}
+  .btn.no{background:linear-gradient(135deg,#7f1d2d,#b91c3c)}
+  .btn.yes{background:linear-gradient(135deg,#065f46,#10b981)}
+  .boxinfo{text-align:center;color:var(--dim);font-size:.8rem;margin-top:14px}
+  .done{text-align:center;padding:50px 20px}
+  .done .big{font-size:3.4rem}
+  .done h2{color:var(--gold);font-size:2rem;margin:10px 0}
+</style>
+</head>
+<body>
+<script>auroraBackground(); gameHeader("⚡ Flashcards — Blixtkort", "Spaced repetition · flip, recall, master");</script>
+
+<div class="setup card fadein" id="setup" style="margin:20px auto;max-width:680px">
+  <label>Theme</label>
+  <select id="theme"></select>
+  <label>Session mode</label>
+  <div class="modes">
+    <div class="mode sel" data-m="due"><span class="big">🔁</span><b>Review due</b><br><small id="duecount"></small></div>
+    <div class="mode" data-m="new"><span class="big">🌱</span><b>New words</b><br><small>unseen first</small></div>
+    <div class="mode" data-m="random"><span class="big">🎲</span><b>Free shuffle</b><br><small>anything goes</small></div>
+  </div>
+  <div class="tip" id="themetip"></div>
+  <div style="text-align:center;margin-top:22px">
+    <button class="btn gold" id="start" style="font-size:1.1rem;padding:14px 44px">Start session ▸</button>
+  </div>
+</div>
+
+<div id="stage">
+  <div class="sessbar"><span id="prog">1/20</span><div class="bar"><i id="bar"></i></div><span id="sessxp">+0 XP</span></div>
+  <div class="flip3d" id="flip">
+    <div class="cardface" id="cardface">
+      <div class="side card front" id="front"></div>
+      <div class="side card back" id="back"></div>
+    </div>
+  </div>
+  <div class="answers" id="answers" style="visibility:hidden">
+    <button class="btn no" id="againBtn">✗ Again</button>
+    <button class="btn yes" id="gotBtn">✓ Got it</button>
+  </div>
+  <div class="boxinfo" id="boxinfo"></div>
+</div>
+
+<script>
+"use strict";
+const W = SWEDISH_DATA.words;
+const SESSION = 20;
+let pool = [], idx = 0, sxp = 0, flipped = false, cur = null;
+
+const sel = $("#theme");
+sel.innerHTML = `<option value="">🌍 All themes (${W.length} words)</option>` +
+  SWEDISH_DATA.themes.map(t => {
+    const n = W.filter(w => w.theme === t).length;
+    return `<option value="${esc(t)}">${esc(t)} (${n})</option>`;
+  }).join("");
+sel.onchange = updateSetup;
+$$(".mode").forEach(m => m.onclick = () => {
+  $$(".mode").forEach(x => x.classList.remove("sel"));
+  m.classList.add("sel"); Sfx.click();
+});
+
+function themeWords() {
+  return sel.value ? W.filter(w => w.theme === sel.value) : W;
+}
+function updateSetup() {
+  const tw = themeWords();
+  const due = tw.filter(w => { const s = Store.srsGet(w.sv); return s.n > 0 && s.d <= Date.now(); }).length;
+  $("#duecount").textContent = due + " waiting";
+  $("#themetip").textContent = sel.value && SWEDISH_DATA.tips[sel.value]
+    ? "💡 " + SWEDISH_DATA.tips[sel.value] : "";
+}
+updateSetup();
+
+$("#start").onclick = () => {
+  const mode = $(".mode.sel").dataset.m;
+  let tw = themeWords();
+  if (mode === "due") {
+    const due = tw.filter(w => { const s = Store.srsGet(w.sv); return s.n > 0 && s.d <= Date.now(); });
+    pool = due.length >= 5 ? sample(due, SESSION) : sample(due.concat(sample(tw, SESSION)), SESSION);
+  } else if (mode === "new") {
+    const fresh = tw.filter(w => Store.srsGet(w.sv).n === 0);
+    pool = sample(fresh.length ? fresh : tw, SESSION);
+  } else pool = sample(tw, SESSION);
+  if (!pool.length) return;
+  idx = 0; sxp = 0;
+  $("#setup").style.display = "none";
+  $("#stage").style.display = "block";
+  show();
+};
+
+function show() {
+  cur = pool[idx];
+  flipped = false;
+  $("#flip").classList.remove("flipped");
+  $("#answers").style.visibility = "hidden";
+  $("#prog").textContent = (idx + 1) + "/" + pool.length;
+  $("#bar").style.width = (100 * idx / pool.length) + "%";
+  $("#sessxp").textContent = "+" + sxp + " XP";
+  const s = Store.srsGet(cur.sv);
+  $("#boxinfo").textContent = s.n ? `Memory box ${s.b}/5 · seen ${s.n}×` : "🌱 New word";
+  $("#front").innerHTML = `
+    <span class="poschip">${esc(cur.pos)}</span>
+    <div class="word">${esc(cur.sv)} <button class="speak" onclick="event.stopPropagation();Speech.say('${esc(cur.sv).replace(/'/g, "\\'")}')">🔊</button></div>
+    <div class="hintflip">tap card to reveal ↻</div>`;
+  $("#back").innerHTML = `
+    <div class="meaning">${esc(cur.en)}</div>
+    ${cur.sentence ? `<div class="sent">„${esc(cur.sentence)}"
+      <button class="speak" onclick="event.stopPropagation();Speech.say('${esc(cur.sentence).replace(/'/g, "\\'")}')">🔊</button>
+      <span class="en">${esc(cur.sentence_en || "")}</span></div>` : ""}
+    <div class="hintflip">${esc(cur.theme)}</div>`;
+  setTimeout(() => Speech.say(cur.sv), 350);
+}
+
+$("#flip").onclick = () => {
+  flipped = !flipped;
+  $("#flip").classList.toggle("flipped", flipped);
+  if (flipped) $("#answers").style.visibility = "visible";
+  Sfx.click();
+};
+
+function answer(ok) {
+  Store.srsAnswer(cur.sv, ok);
+  if (ok) { sxp += 5; Store.addXP(5); Sfx.ok(); }
+  else { Sfx.bad(); pool.push(cur); } // missed cards come back at the end
+  idx++;
+  if (idx >= pool.length || idx >= SESSION * 2) finish();
+  else show();
+}
+$("#againBtn").onclick = () => answer(false);
+$("#gotBtn").onclick = () => answer(true);
+
+document.addEventListener("keydown", e => {
+  if ($("#stage").style.display !== "block") return;
+  if (e.code === "Space") { e.preventDefault(); $("#flip").click(); }
+  if (flipped && (e.key === "1" || e.key === "ArrowLeft")) answer(false);
+  if (flipped && (e.key === "2" || e.key === "ArrowRight")) answer(true);
+});
+
+function finish() {
+  confetti(); Sfx.win();
+  const g = Store.game("flash"); g.sessions = (g.sessions || 0) + 1; Store.save();
+  $("#stage").innerHTML = `<div class="done card pop">
+    <div class="big">🏆</div><h2>Session klar!</h2>
+    <p style="color:var(--dim)">You earned <b style="color:var(--gold)">${sxp} XP</b> ·
+      ${Store.learnedCount()} words mastered overall</p>
+    <p style="margin-top:24px">
+      <button class="btn gold" onclick="location.reload()">New session ▸</button>
+      <a class="btn" href="index.html" style="text-decoration:none;display:inline-block">Home</a></p>
+  </div>`;
+}
+</script>
+</body>
+</html>

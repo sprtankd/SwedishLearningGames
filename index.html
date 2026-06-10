@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Svenska Spel — Learn Swedish by Playing</title>
+<script src="swedish-data.js"></script>
+<script src="grammar-data.js"></script>
+<script src="audio-map.js"></script>
+<script src="shared.js"></script>
+<style>
+  .hero{text-align:center;padding:52px 18px 16px}
+  .hero .flag{display:inline-block;width:72px;height:45px;border-radius:8px;animation:sway 4s ease-in-out infinite;
+    background:linear-gradient(180deg,transparent 40%,#FFCD00 40%,#FFCD00 62%,transparent 62%),
+      linear-gradient(90deg,transparent 28%,#FFCD00 28%,#FFCD00 42%,transparent 42%),#005CBF;
+    box-shadow:0 6px 24px rgba(0,92,191,.55),0 0 40px rgba(255,205,0,.18)}
+  @keyframes sway{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+  .hero h1{font-size:clamp(2.6rem,8vw,4.6rem);margin:6px 0 4px;letter-spacing:6px;
+    background:linear-gradient(90deg,#7ef0c2 0%,#38bdf8 35%,#c084fc 70%,#FFCD00 100%);
+    background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
+    animation:shimmer 8s linear infinite}
+  @keyframes shimmer{to{background-position:300% 0}}
+  .hero p{color:var(--dim);font-size:1.05rem;margin:4px 0 0}
+  .dash{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:26px auto 6px;max-width:880px}
+  .stat{min-width:150px;text-align:center;padding:16px 22px}
+  .stat .num{font-size:1.9rem;font-weight:800;color:var(--gold)}
+  .stat .lbl{font-size:.8rem;color:var(--dim);letter-spacing:1px;text-transform:uppercase}
+  .bar{height:8px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin-top:8px}
+  .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#3fdc97,#38bdf8);transition:width 1s ease}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;max-width:1100px;margin:30px auto;padding:0 18px}
+  a.game{display:block;text-decoration:none;color:var(--ink);position:relative;overflow:hidden;transition:.25s}
+  a.game:hover{transform:translateY(-6px) scale(1.015);border-color:var(--accent,#38bdf8);
+    box-shadow:0 14px 44px rgba(0,0,0,.5),0 0 24px color-mix(in srgb,var(--accent,#38bdf8) 35%, transparent)}
+  a.game .icon{font-size:2.5rem;filter:drop-shadow(0 4px 10px rgba(0,0,0,.4))}
+  a.game h2{margin:10px 0 2px;font-size:1.3rem;color:var(--accent,#38bdf8)}
+  a.game .sv{font-size:.82rem;color:var(--gold);font-style:italic}
+  a.game p{color:var(--dim);font-size:.92rem;line-height:1.5;margin:8px 0 0}
+  a.game .glow{position:absolute;width:220px;height:220px;border-radius:50%;right:-70px;top:-70px;
+    background:radial-gradient(circle,color-mix(in srgb,var(--accent,#38bdf8) 22%, transparent),transparent 70%);pointer-events:none}
+  .ticker{max-width:880px;margin:8px auto 30px;padding:0 18px}
+  .ticker .card{padding:14px 20px;font-size:.95rem}
+  .ticker b{color:var(--pink)}
+  footer{text-align:center;color:var(--dim);font-size:.85rem;padding:30px 16px 50px}
+  footer b{color:var(--gold)}
+</style>
+</head>
+<body>
+<div class="hero fadein">
+  <span class="flag"></span>
+  <h1>SVENSKA SPEL</h1>
+  <p>Learn Swedish by playing — <span id="wordcount">1500+</span> words · sentences · pronunciation · grammar</p>
+</div>
+
+<div class="dash">
+  <div class="card stat"><div class="num" id="d-xp">0</div><div class="lbl">⭐ Total XP</div></div>
+  <div class="card stat"><div class="num" id="d-streak">0</div><div class="lbl">🔥 Day streak</div></div>
+  <div class="card stat" style="min-width:240px">
+    <div class="num"><span id="d-learned">0</span><span style="font-size:1rem;color:var(--dim)"> / <span id="d-total">0</span></span></div>
+    <div class="lbl">📚 Words mastered</div>
+    <div class="bar"><i id="d-bar" style="width:0%"></i></div>
+  </div>
+  <div class="card stat"><div class="num" id="d-seen">0</div><div class="lbl">👀 Words practiced</div></div>
+</div>
+
+<div class="grid" id="games"></div>
+
+<div class="ticker"><div class="card" id="ff"></div></div>
+
+<footer>
+  Built from your <b>Swedish Guide</b> PDFs · 1000-word frequency list + 600 bonus words ·
+  V2 &amp; BIFF word order · K/G/SK pronunciation rules · noun &amp; verb forms<br>
+  🔊 Click any speaker icon to hear Swedish — works best in <b>Microsoft Edge</b> (natural Swedish voices).
+</footer>
+
+<script>
+auroraBackground();
+const GAMES = [
+  { href: "flashcards.html", icon: "⚡", accent: "#3fdc97", name: "Flashcards", sv: "Blixtkort",
+    desc: "Smart spaced-repetition cards. The game remembers what you struggle with and brings it back at the perfect moment." },
+  { href: "quiz.html", icon: "🎯", accent: "#38bdf8", name: "Quiz Quest", sv: "Frågesport",
+    desc: "Multiple-choice in both directions, with audio mode. Build streaks, earn multipliers, climb the levels." },
+  { href: "match.html", icon: "🧠", accent: "#c084fc", name: "Memory Match", sv: "Memory",
+    desc: "Flip cards to match Swedish with English. Beat the clock and your own best scores." },
+  { href: "wordrain.html", icon: "🌧️", accent: "#fbbf24", name: "Word Rain", sv: "Ordregn",
+    desc: "Arcade typing! Words fall from the Nordic sky — type the translation before they hit the snow." },
+  { href: "sentence.html", icon: "🧩", accent: "#f472b6", name: "Sentence Builder", sv: "Meningsbyggaren",
+    desc: "Rebuild scrambled sentences and master the V2 rule, questions, and the famous BIFF rule for bisats." },
+  { href: "pronounce.html", icon: "🗣️", accent: "#7ef0c2", name: "Sound Lab", sv: "Ljudlabbet",
+    desc: "Hard or soft? Learn the secret of K, G and SK — plus the legendary sj-sound — and sort words by ear." },
+  { href: "grammar.html", icon: "⚒️", accent: "#ff8a5c", name: "Grammar Forge", sv: "Grammatiksmedjan",
+    desc: "Forge verb tenses, noun forms (en/ett, plurals, definite) and adjective agreement until they're automatic." }
+];
+$("#games").innerHTML = GAMES.map(g => `
+  <a class="game card" href="${g.href}" style="--accent:${g.accent}">
+    <div class="glow"></div>
+    <div class="icon">${g.icon}</div>
+    <h2>${g.name}</h2>
+    <div class="sv">„${g.sv}"</div>
+    <p>${g.desc}</p>
+  </a>`).join("");
+
+const d = Store.load();
+const total = SWEDISH_DATA.words.length;
+$("#wordcount").textContent = total;
+$("#d-total").textContent = total;
+animateNum("d-xp", d.xp);
+animateNum("d-streak", d.streak.days);
+animateNum("d-learned", Store.learnedCount());
+animateNum("d-seen", Store.seenCount());
+$("#d-bar").style.width = (100 * Store.learnedCount() / total).toFixed(1) + "%";
+function animateNum(id, target) {
+  const el = $("#" + id); const t0 = performance.now();
+  (function step(t) {
+    const k = Math.min(1, (t - t0) / 900);
+    el.textContent = Math.round(target * (1 - Math.pow(1 - k, 3)));
+    if (k < 1) requestAnimationFrame(step);
+  })(t0);
+}
+// rotating false-friend warning
+let ffi = Math.floor(Math.random() * FALSE_FRIENDS.length);
+function showFF() {
+  const [w, m] = FALSE_FRIENDS[ffi % FALSE_FRIENDS.length]; ffi++;
+  $("#ff").innerHTML = `⚠️ <b>False friend:</b> <b>${w}</b> means ${esc(m)}`;
+}
+showFF(); setInterval(showFF, 7000);
+</script>
+</body>
+</html>

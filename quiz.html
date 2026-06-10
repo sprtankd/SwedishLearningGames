@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎯 Quiz Quest — Frågesport</title>
+<script src="swedish-data.js"></script>
+<script src="audio-map.js"></script>
+<script src="shared.js"></script>
+<style>
+  .setup{max-width:720px;margin:20px auto}
+  .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:8px 0 18px}
+  .opt{padding:14px;border-radius:14px;border:1px solid var(--line);background:rgba(30,45,85,.4);cursor:pointer;
+    text-align:center;transition:.18s}
+  .opt:hover{border-color:var(--blue)}
+  .opt.sel{border-color:var(--gold);background:rgba(255,205,0,.1);box-shadow:0 0 14px rgba(255,205,0,.15)}
+  .opt .big{font-size:1.4rem;display:block}
+  label{display:block;font-size:.8rem;color:var(--dim);text-transform:uppercase;letter-spacing:1px;margin:14px 0 6px}
+  select{width:100%;padding:12px;border-radius:12px;background:rgba(20,32,60,.85);color:var(--ink);border:1px solid var(--line);font-size:1rem}
+  #stage{display:none;max-width:720px;margin:8px auto;padding:0 16px}
+  .qbar{display:flex;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+  .streakchip{font-weight:800;color:#ff9d4d}
+  .qcard{text-align:center;padding:34px 24px}
+  .qword{font-size:clamp(1.9rem,6vw,3rem);font-weight:800;margin:6px 0;text-shadow:0 0 26px rgba(56,189,248,.4)}
+  .qsub{color:var(--dim);font-size:.9rem;letter-spacing:1px;text-transform:uppercase}
+  .choices{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+  @media(max-width:560px){.choices{grid-template-columns:1fr}}
+  .choice{padding:17px 14px;border-radius:14px;border:1px solid var(--line);background:rgba(35,52,95,.55);
+    color:var(--ink);font-size:1.05rem;font-weight:600;transition:.15s;cursor:pointer}
+  .choice:hover:not(:disabled){border-color:var(--blue);transform:translateY(-2px)}
+  .choice.right{background:rgba(16,185,129,.3)!important;border-color:var(--green)!important;box-shadow:0 0 18px rgba(63,220,151,.35)}
+  .choice.wrong{background:rgba(239,68,68,.25)!important;border-color:var(--red)!important}
+  .after{margin-top:18px;min-height:54px;font-size:.98rem;color:var(--dim);line-height:1.5}
+  .after b{color:var(--ink)}
+  .done{text-align:center;padding:46px 20px}
+  .done h2{color:var(--gold);font-size:2rem}
+  .medal{font-size:3.6rem}
+</style>
+</head>
+<body>
+<script>auroraBackground(); gameHeader("🎯 Quiz Quest — Frågesport", "10 questions · streaks multiply your XP");</script>
+
+<div class="setup card fadein" id="setup">
+  <label>Direction</label>
+  <div class="row" id="dirRow">
+    <div class="opt sel" data-d="sv2en"><span class="big"><b style="color:var(--gold)">SV</b> → <b style="color:var(--blue)">EN</b></span>Swedish → English</div>
+    <div class="opt" data-d="en2sv"><span class="big"><b style="color:var(--blue)">EN</b> → <b style="color:var(--gold)">SV</b></span>English → Swedish</div>
+    <div class="opt" data-d="audio"><span class="big">🔊 → <b style="color:var(--blue)">EN</b></span>Listen &amp; choose</div>
+  </div>
+  <label>Word pool</label>
+  <select id="poolSel">
+    <option value="300">⭐ Level 1 — Top 300 most common</option>
+    <option value="600">⭐⭐ Level 2 — Top 600</option>
+    <option value="1000">⭐⭐⭐ Level 3 — Top 1000</option>
+    <option value="all">💎 Level 4 — All words</option>
+    <option value="weak">🔥 My weak words (missed before)</option>
+  </select>
+  <label>Theme (optional)</label>
+  <select id="themeSel"><option value="">All themes</option></select>
+  <div style="text-align:center;margin-top:22px">
+    <button class="btn gold" id="start" style="font-size:1.1rem;padding:14px 44px">Start quiz ▸</button>
+  </div>
+</div>
+
+<div id="stage">
+  <div class="qbar">
+    <span class="chip" id="qnum">1/10</span>
+    <span class="chip streakchip" id="streak">🔥 0</span>
+    <span class="chip" id="score">0 pts</span>
+  </div>
+  <div class="qcard card" id="qcard"></div>
+  <div class="after" id="after"></div>
+</div>
+
+<script>
+"use strict";
+const W = SWEDISH_DATA.words;
+const N_Q = 10;
+let dir = "sv2en", qs = [], qi = 0, score = 0, streak = 0, best = 0, locked = false;
+
+$("#themeSel").innerHTML += SWEDISH_DATA.themes.map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join("");
+$$("#dirRow .opt").forEach(o => o.onclick = () => {
+  $$("#dirRow .opt").forEach(x => x.classList.remove("sel"));
+  o.classList.add("sel"); dir = o.dataset.d; Sfx.click();
+});
+
+function getPool() {
+  let p = W;
+  const t = $("#themeSel").value;
+  if (t) p = p.filter(w => w.theme === t);
+  const v = $("#poolSel").value;
+  if (v === "weak") {
+    const weak = p.filter(w => { const s = Store.srsGet(w.sv); return s.n > 0 && s.b <= 2; });
+    return weak.length >= 8 ? weak : p.slice(0, 300);
+  }
+  if (v !== "all") p = p.filter(w => w.rank <= +v);
+  return p;
+}
+
+$("#start").onclick = () => {
+  const pool = getPool();
+  if (pool.length < 8) return;
+  qs = sample(pool, N_Q).map(w => {
+    const wrong = sample(pool.filter(x => x.sv !== w.sv && x.en !== w.en), 3);
+    return { w, choices: shuffle([w, ...wrong]) };
+  });
+  qi = 0; score = 0; streak = 0; best = 0;
+  $("#setup").style.display = "none";
+  $("#stage").style.display = "block";
+  ask();
+};
+
+function ask() {
+  locked = false;
+  const { w, choices } = qs[qi];
+  $("#qnum").textContent = (qi + 1) + "/" + N_Q;
+  $("#streak").textContent = "🔥 " + streak;
+  $("#score").textContent = score + " pts";
+  $("#after").innerHTML = "";
+  let prompt, sub, render;
+  if (dir === "sv2en") {
+    sub = "what does this mean?";
+    prompt = `${esc(w.sv)} <button class="speak" onclick="Speech.say('${esc(w.sv).replace(/'/g, "\\'")}')">🔊</button>`;
+    render = c => esc(c.en);
+  } else if (dir === "en2sv") {
+    sub = "how do you say this in Swedish?";
+    prompt = esc(w.en);
+    render = c => esc(c.sv);
+  } else {
+    sub = "listen… what did you hear?";
+    prompt = `<button class="speak" style="font-size:3rem" onclick="Speech.say('${esc(w.sv).replace(/'/g, "\\'")}')">🔊</button>`;
+    render = c => esc(c.en);
+  }
+  $("#qcard").innerHTML = `
+    <div class="qsub">${sub}</div>
+    <div class="qword">${prompt}</div>
+    <div class="choices">${choices.map((c, i) =>
+      `<button class="choice" data-i="${i}">${render(c)}</button>`).join("")}</div>`;
+  $("#qcard").classList.remove("pop"); void $("#qcard").offsetWidth; $("#qcard").classList.add("pop");
+  if (dir === "audio") setTimeout(() => Speech.say(w.sv), 400);
+  else if (dir === "sv2en") setTimeout(() => Speech.say(w.sv), 300);
+  $$(".choice").forEach(b => b.onclick = () => pick(+b.dataset.i));
+}
+
+function pick(i) {
+  if (locked) return; locked = true;
+  const { w, choices } = qs[qi];
+  const right = choices.indexOf(w);
+  const ok = i === right;
+  $$(".choice")[right].classList.add("right");
+  if (!ok) $$(".choice")[i].classList.add("wrong");
+  $$(".choice").forEach(b => b.disabled = true);
+  Store.srsAnswer(w.sv, ok);
+  if (ok) {
+    streak++; best = Math.max(best, streak);
+    const mult = 1 + Math.min(streak - 1, 4) * 0.25;        // up to ×2
+    const pts = Math.round(10 * mult);
+    score += pts; Store.addXP(pts); Sfx.ok();
+    $("#after").innerHTML = `✅ <b>+${pts} pts</b>${streak >= 3 ? ` — 🔥 streak ×${mult.toFixed(2)}` : ""}` + ctx(w);
+  } else {
+    streak = 0; Sfx.bad();
+    $("#qcard").classList.add("shake"); setTimeout(() => $("#qcard").classList.remove("shake"), 450);
+    $("#after").innerHTML = `❌ <b>${esc(w.sv)}</b> = <b>${esc(w.en)}</b>` + ctx(w);
+  }
+  setTimeout(() => { qi++; qi < N_Q ? ask() : finish(); }, ok ? 1300 : 2600);
+}
+const ctx = w => w.sentence ? `<br>„<b>${esc(w.sentence)}</b>" — ${esc(w.sentence_en || "")}` : "";
+
+function finish() {
+  const g = Store.game("quiz");
+  g.best = Math.max(g.best || 0, score); g.rounds = (g.rounds || 0) + 1; Store.save();
+  const medal = score >= 120 ? "🥇" : score >= 90 ? "🥈" : score >= 60 ? "🥉" : "🎓";
+  if (score >= 90) { confetti(); Sfx.win(); }
+  $("#stage").innerHTML = `<div class="done card pop">
+    <div class="medal">${medal}</div>
+    <h2>${score} points!</h2>
+    <p style="color:var(--dim)">Best streak this round: 🔥 ${best} · Personal best: ${g.best} pts</p>
+    <p style="margin-top:24px">
+      <button class="btn gold" onclick="location.reload()">Play again ▸</button>
+      <a class="btn" href="index.html" style="text-decoration:none;display:inline-block">Home</a></p>
+  </div>`;
+}
+</script>
+</body>
+</html>

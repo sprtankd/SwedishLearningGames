@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🌧️ Word Rain — Ordregn</title>
+<script src="swedish-data.js"></script>
+<script src="audio-map.js"></script>
+<script src="shared.js"></script>
+<style>
+  .setup{max-width:640px;margin:20px auto;text-align:center}
+  .modes{display:flex;gap:10px;justify-content:center;margin:16px 0;flex-wrap:wrap}
+  .mode{padding:14px 20px;border-radius:14px;border:1px solid var(--line);background:rgba(30,45,85,.4);cursor:pointer;transition:.18s}
+  .mode.sel{border-color:var(--green);background:rgba(63,220,151,.12)}
+  #stage{display:none}
+  #sky{position:relative;height:min(58vh,520px);max-width:980px;margin:0 auto;overflow:hidden;
+    border-bottom:3px solid rgba(220,235,255,.5);border-radius:0 0 6px 6px}
+  .fall{position:absolute;top:-40px;padding:8px 16px;border-radius:99px;font-weight:800;font-size:1.05rem;
+    background:rgba(18,30,60,.88);border:1px solid var(--line);box-shadow:0 4px 18px rgba(0,0,0,.45);
+    white-space:nowrap;will-change:transform}
+  .fall.near{border-color:var(--red);box-shadow:0 0 18px rgba(255,107,122,.5)}
+  .fall .hint{font-size:.72rem;color:var(--dim);font-weight:400}
+  .caught{animation:burst .45s forwards!important}
+  @keyframes burst{to{transform:scale(2.2);opacity:0;filter:blur(4px)}}
+  .controls{max-width:980px;margin:14px auto;padding:0 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center}
+  #typer{flex:1;min-width:230px;max-width:460px;padding:15px 20px;font-size:1.15rem;border-radius:16px;
+    border:2px solid var(--blue);background:rgba(12,20,42,.92);color:#fff;outline:none;font-family:inherit}
+  #typer:focus{box-shadow:0 0 22px rgba(56,130,246,.4)}
+  .chr{padding:11px 16px;border-radius:12px;font-size:1.1rem;font-weight:800}
+  .hud{display:flex;gap:10px;justify-content:center;margin:10px 0;flex-wrap:wrap}
+  .lives{color:var(--red);letter-spacing:3px}
+  .done{text-align:center;padding:46px 20px;max-width:560px;margin:20px auto}
+  .done h2{color:var(--gold);font-size:2rem}
+  .misslist{font-size:.92rem;color:var(--dim);line-height:1.9;max-height:180px;overflow:auto}
+  .misslist b{color:var(--ink)}
+</style>
+</head>
+<body>
+<script>auroraBackground(); gameHeader("🌧️ Word Rain — Ordregn", "Type the translation before words land in the snow!");</script>
+
+<div class="setup card fadein" id="setup">
+  <h2 style="margin-top:0">How do you want to play?</h2>
+  <div class="modes">
+    <div class="mode sel" data-m="sv2en"><b style="color:var(--gold)">Swedish</b> falls → type <b style="color:var(--blue)">English</b></div>
+    <div class="mode" data-m="en2sv"><b style="color:var(--blue)">English</b> falls → type <b style="color:var(--gold)">Swedish</b></div>
+  </div>
+  <p style="color:var(--dim);font-size:.92rem">3 lives ❤ · any of the listed meanings counts ·<br>
+    level up every 8 catches — it gets FAST. Words you miss are shown at the end.</p>
+  <button class="btn gold" id="start" style="font-size:1.1rem;padding:14px 44px">Start the storm ▸</button>
+</div>
+
+<div id="stage">
+  <div class="hud">
+    <span class="chip" id="score">0 pts</span>
+    <span class="chip" id="level">Level 1</span>
+    <span class="chip lives" id="lives">❤❤❤</span>
+  </div>
+  <div id="sky"></div>
+  <div class="controls">
+    <input id="typer" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="type translation + Enter…">
+    <span id="swKeys" style="display:none">
+      <button class="btn chr" data-c="å">å</button>
+      <button class="btn chr" data-c="ä">ä</button>
+      <button class="btn chr" data-c="ö">ö</button>
+    </span>
+  </div>
+</div>
+
+<script>
+"use strict";
+const ALL = SWEDISH_DATA.words.filter(w => !w.sv.includes(" ") && w.sv.length <= 14 && w.pos !== "expr");
+let mode = "sv2en", falling = [], score = 0, level = 1, catches = 0, lives = 3;
+let spawnT = 0, raf = null, running = false, misses = [];
+
+$$(".mode").forEach(m => m.onclick = () => {
+  $$(".mode").forEach(x => x.classList.remove("sel")); m.classList.add("sel");
+  mode = m.dataset.m; Sfx.click();
+});
+
+const norm = s => s.toLowerCase().replace(/\(.*?\)/g, "").replace(/[^a-zåäö0-9\s]/gi, "").trim();
+function variants(w) {
+  const src = mode === "sv2en" ? w.en : w.sv;
+  return src.split(/[\/,;]| or /).map(norm).filter(Boolean);
+}
+
+$("#start").onclick = () => {
+  $("#setup").style.display = "none";
+  $("#stage").style.display = "block";
+  $("#swKeys").style.display = mode === "en2sv" ? "inline" : "none";
+  $$("#swKeys .chr").forEach(b => b.onclick = () => {
+    const t = $("#typer"); t.value += b.dataset.c; t.focus(); check();
+  });
+  $("#typer").focus();
+  running = true;
+  spawnT = performance.now() + 400;
+  raf = requestAnimationFrame(loop);
+};
+
+function pool() { return ALL.filter(w => w.rank <= 250 + level * 150); }
+
+function spawn(now) {
+  const sky = $("#sky");
+  const w = pool()[Math.floor(Math.random() * pool().length)];
+  if (falling.some(f => f.w.sv === w.sv)) return;
+  const el = document.createElement("div");
+  el.className = "fall";
+  const text = mode === "sv2en" ? w.sv : w.en;
+  el.innerHTML = esc(text);
+  sky.appendChild(el);
+  const x = 8 + Math.random() * (sky.clientWidth - el.offsetWidth - 30);
+  el.style.left = x + "px";
+  const speed = (28 + level * 7 + Math.random() * 14) / 1000; // px per ms
+  falling.push({ w, el, y: -40, speed, born: now });
+  if (mode === "sv2en") Speech.say(w.sv, 1);
+}
+
+let lastT = 0;
+function loop(now) {
+  if (!running) return;
+  const dt = lastT ? Math.min(50, now - lastT) : 16;
+  lastT = now;
+  const skyH = $("#sky").clientHeight;
+  if (now > spawnT && falling.length < 2 + Math.min(level, 4)) {
+    spawn(now);
+    spawnT = now + Math.max(900, 3200 - level * 260);
+  }
+  for (const f of [...falling]) {
+    f.y += f.speed * dt;
+    f.el.style.transform = `translateY(${f.y}px)`;
+    f.el.classList.toggle("near", f.y > skyH * .68);
+    if (f.y >= skyH - 34) miss(f);
+  }
+  raf = requestAnimationFrame(loop);
+}
+
+function miss(f) {
+  falling = falling.filter(x => x !== f);
+  f.el.remove();
+  misses.push(f.w);
+  Store.srsAnswer(f.w.sv, false);
+  lives--; Sfx.bad();
+  $("#lives").textContent = "❤".repeat(lives) || "💔";
+  if (lives <= 0) gameOver();
+}
+
+function check() {
+  const v = norm($("#typer").value);
+  if (!v) return;
+  const hit = falling.find(f => variants(f.w).includes(v));
+  if (hit) catchWord(hit);
+}
+$("#typer").addEventListener("input", check);
+$("#typer").addEventListener("keydown", e => { if (e.key === "Enter") check(); });
+
+function catchWord(f) {
+  $("#typer").value = "";
+  falling = falling.filter(x => x !== f);
+  f.el.classList.add("caught");
+  setTimeout(() => f.el.remove(), 450);
+  Store.srsAnswer(f.w.sv, true);
+  const depth = f.y / $("#sky").clientHeight;
+  const pts = Math.round(5 + level * 2 + (1 - depth) * 6); // catch early = more points
+  score += pts; catches++;
+  Sfx.ok();
+  $("#score").textContent = score + " pts";
+  if (catches % 8 === 0) {
+    level++; $("#level").textContent = "Level " + level;
+    confetti(14); Sfx.win();
+  }
+}
+
+function gameOver() {
+  running = false;
+  cancelAnimationFrame(raf);
+  Store.addXP(Math.round(score / 4));
+  const g = Store.game("rain");
+  g.best = Math.max(g.best || 0, score); Store.save();
+  const missHtml = misses.slice(-12).map(w =>
+    `<b>${esc(w.sv)}</b> = ${esc(w.en)} <button class="speak" onclick="Speech.say('${esc(w.sv).replace(/'/g, "\\'")}')">🔊</button>`
+  ).join("<br>") || "none — perfect ear!";
+  $("#stage").innerHTML = `<div class="done card pop">
+    <div style="font-size:3.4rem">⛄</div>
+    <h2>${score} points — Level ${level}</h2>
+    <p style="color:var(--dim)">Personal best: ${g.best} pts · <b style="color:var(--gold)">+${Math.round(score / 4)} XP</b></p>
+    <h3 style="color:var(--pink)">Words that got away:</h3>
+    <div class="misslist">${missHtml}</div>
+    <p style="margin-top:24px">
+      <button class="btn gold" onclick="location.reload()">Play again ▸</button>
+      <a class="btn" href="index.html" style="text-decoration:none;display:inline-block">Home</a></p>
+  </div>`;
+}
+</script>
+</body>
+</html>

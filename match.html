@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🧠 Memory Match</title>
+<script src="swedish-data.js"></script>
+<script src="audio-map.js"></script>
+<script src="shared.js"></script>
+<style>
+  .setup{max-width:640px;margin:20px auto;text-align:center}
+  select{width:100%;max-width:420px;padding:12px;border-radius:12px;background:rgba(20,32,60,.85);
+    color:var(--ink);border:1px solid var(--line);font-size:1rem;margin:8px 0}
+  .sizes{display:flex;gap:10px;justify-content:center;margin:14px 0}
+  .size{padding:12px 22px;border-radius:14px;border:1px solid var(--line);background:rgba(30,45,85,.4);cursor:pointer;transition:.18s}
+  .size.sel{border-color:var(--gold);background:rgba(255,205,0,.1)}
+  #stage{display:none;max-width:860px;margin:8px auto;padding:0 14px}
+  .hud{display:flex;gap:10px;justify-content:center;margin-bottom:16px;flex-wrap:wrap}
+  #board{display:grid;gap:10px;margin:0 auto}
+  .mcard{perspective:900px;cursor:pointer;aspect-ratio:5/4}
+  .inner{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.4,.1,.2,1)}
+  .mcard.show .inner{transform:rotateY(180deg)}
+  .face{position:absolute;inset:0;backface-visibility:hidden;border-radius:14px;display:flex;align-items:center;
+    justify-content:center;padding:8px;text-align:center;font-weight:700;font-size:clamp(.78rem,2.1vw,1.02rem)}
+  .face.fr{background:linear-gradient(135deg,#16275a,#0d3b66);border:1px solid var(--line);color:#274a8a;
+    font-size:1.6rem;text-shadow:none}
+  .face.bk{transform:rotateY(180deg);border:1px solid var(--line);overflow:hidden;line-height:1.25}
+  .face.bk.sv{background:linear-gradient(135deg,#0d4f3c,#10b981);color:#fff}
+  .face.bk.en{background:linear-gradient(135deg,#27355f,#3b82f6);color:#fff}
+  .mcard.matched .inner{transform:rotateY(180deg) scale(.96)}
+  .mcard.matched .face.bk{box-shadow:0 0 22px rgba(255,205,0,.55);border-color:var(--gold);opacity:.92}
+  .done{text-align:center;padding:46px 20px}
+  .done h2{color:var(--gold);font-size:2rem}
+</style>
+</head>
+<body>
+<script>auroraBackground(); gameHeader("🧠 Memory Match", "Pair Swedish with English — fewest flips wins");</script>
+
+<div class="setup card fadein" id="setup">
+  <h2 style="margin-top:0">Choose your board</h2>
+  <select id="themeSel"><option value="">🌍 All themes</option></select>
+  <div class="sizes">
+    <div class="size sel" data-n="6">6 pairs</div>
+    <div class="size" data-n="8">8 pairs</div>
+    <div class="size" data-n="10">10 pairs</div>
+  </div>
+  <button class="btn gold" id="start" style="font-size:1.1rem;padding:14px 44px">Deal cards ▸</button>
+</div>
+
+<div id="stage">
+  <div class="hud">
+    <span class="chip" id="moves">0 flips</span>
+    <span class="chip" id="found">0 pairs</span>
+    <span class="chip" id="timer">0:00</span>
+  </div>
+  <div id="board"></div>
+</div>
+
+<script>
+"use strict";
+const W = SWEDISH_DATA.words.filter(w => w.sv.length <= 16 && w.en.length <= 26);
+let pairs = 6, deck = [], open = [], found = 0, moves = 0, t0 = 0, tick = null, lock = false;
+
+$("#themeSel").innerHTML += SWEDISH_DATA.themes.map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join("");
+$$(".size").forEach(s => s.onclick = () => {
+  $$(".size").forEach(x => x.classList.remove("sel")); s.classList.add("sel");
+  pairs = +s.dataset.n; Sfx.click();
+});
+
+$("#start").onclick = () => {
+  const t = $("#themeSel").value;
+  let pool = t ? W.filter(w => w.theme === t) : W;
+  if (pool.length < pairs) pool = W;
+  const words = sample(pool, pairs);
+  deck = shuffle(words.flatMap((w, i) => [
+    { id: i, kind: "sv", text: w.sv, say: w.sv },
+    { id: i, kind: "en", text: w.en, say: null }
+  ]));
+  found = 0; moves = 0; open = []; lock = false;
+  $("#setup").style.display = "none";
+  $("#stage").style.display = "block";
+  const cols = pairs <= 6 ? 4 : pairs <= 8 ? 4 : 5;
+  $("#board").style.gridTemplateColumns = `repeat(${cols},1fr)`;
+  $("#board").innerHTML = deck.map((c, i) => `
+    <div class="mcard" data-i="${i}">
+      <div class="inner">
+        <div class="face fr">❄</div>
+        <div class="face bk ${c.kind}">${esc(c.text)}</div>
+      </div>
+    </div>`).join("");
+  $$(".mcard").forEach(el => el.onclick = () => flip(el));
+  t0 = Date.now();
+  clearInterval(tick);
+  tick = setInterval(() => {
+    const s = Math.floor((Date.now() - t0) / 1000);
+    $("#timer").textContent = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+  }, 500);
+};
+
+function flip(el) {
+  if (lock || el.classList.contains("show") || el.classList.contains("matched")) return;
+  const c = deck[+el.dataset.i];
+  el.classList.add("show");
+  if (c.say) Speech.say(c.say); else Sfx.click();
+  open.push(el);
+  if (open.length < 2) return;
+  moves++; $("#moves").textContent = moves + " flips";
+  const [a, b] = open.map(e => deck[+e.dataset.i]);
+  if (a.id === b.id && a.kind !== b.kind) {
+    open.forEach(e => e.classList.add("matched"));
+    open = []; found++;
+    $("#found").textContent = found + " pairs";
+    Store.srsAnswer(a.kind === "sv" ? a.text : b.text, true);
+    Sfx.ok();
+    if (found === pairs) finish();
+  } else {
+    lock = true;
+    Sfx.bad();
+    setTimeout(() => { open.forEach(e => e.classList.remove("show")); open = []; lock = false; }, 900);
+  }
+}
+
+function finish() {
+  clearInterval(tick);
+  const secs = Math.round((Date.now() - t0) / 1000);
+  const perfect = pairs; // minimum possible moves
+  const stars = moves <= perfect + 2 ? "⭐⭐⭐" : moves <= perfect + 6 ? "⭐⭐" : "⭐";
+  const xp = Math.max(10, pairs * 6 - (moves - perfect) * 2);
+  Store.addXP(xp);
+  const g = Store.game("match");
+  const key = "best" + pairs;
+  g[key] = Math.min(g[key] || 999, moves); Store.save();
+  confetti(); Sfx.win();
+  setTimeout(() => {
+    $("#stage").innerHTML = `<div class="done card pop">
+      <div style="font-size:3.4rem">${stars}</div>
+      <h2>Alla par hittade!</h2>
+      <p style="color:var(--dim)">${moves} flips · ${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, "0")}
+        · <b style="color:var(--gold)">+${xp} XP</b><br>Best for ${pairs} pairs: ${g[key]} flips</p>
+      <p style="margin-top:24px">
+        <button class="btn gold" onclick="location.reload()">Play again ▸</button>
+        <a class="btn" href="index.html" style="text-decoration:none;display:inline-block">Home</a></p>
+    </div>`;
+  }, 800);
+}
+</script>
+</body>
+</html>

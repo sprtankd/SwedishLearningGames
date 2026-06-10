@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🧩 Sentence Builder — Meningsbyggaren</title>
+<script src="swedish-data.js"></script>
+<script src="grammar-data.js"></script>
+<script src="audio-map.js"></script>
+<script src="shared.js"></script>
+<style>
+  .levels{max-width:760px;margin:20px auto;display:grid;gap:14px;padding:0 16px}
+  .lvl{display:flex;align-items:center;gap:16px;cursor:pointer;transition:.2s;border-left:5px solid var(--lc,#888)}
+  .lvl:hover{transform:translateX(6px);border-color:var(--lc)}
+  .lvl .n{font-size:1.9rem;font-weight:800;color:var(--lc);min-width:44px;text-align:center}
+  .lvl h3{margin:0;color:var(--lc)} .lvl p{margin:4px 0 0;color:var(--dim);font-size:.9rem}
+  .lvl .prog{margin-left:auto;color:var(--dim);font-size:.85rem;white-space:nowrap}
+  #stage{display:none;max-width:760px;margin:8px auto;padding:0 16px}
+  .intro{border-left:5px solid var(--lc,#38bdf8);margin-bottom:16px;font-size:.95rem;line-height:1.55;color:var(--ink)}
+  .intro b{color:var(--gold)}
+  .enline{text-align:center;color:var(--dim);font-size:1.05rem;margin:18px 0 6px}
+  .enline b{color:var(--ink)}
+  .slots{min-height:64px;display:flex;flex-wrap:wrap;gap:9px;justify-content:center;padding:14px;
+    border:2px dashed rgba(140,170,220,.3);border-radius:16px;margin:10px 0}
+  .tiles{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;padding:14px;min-height:60px}
+  .tile{padding:11px 17px;border-radius:12px;font-weight:700;font-size:1.05rem;cursor:pointer;border:1px solid var(--line);
+    background:linear-gradient(135deg,#27355f,#1e2a4d);transition:.15s;user-select:none}
+  .tile:hover{transform:translateY(-3px);border-color:var(--blue);box-shadow:0 6px 16px rgba(56,130,246,.3)}
+  .slots .tile{background:linear-gradient(135deg,#0d4f3c,#14755a);border-color:rgba(63,220,151,.4)}
+  .rowbtns{display:flex;gap:12px;justify-content:center;margin-top:14px}
+  .feedback{text-align:center;min-height:80px;margin-top:16px;font-size:1rem;line-height:1.6}
+  .feedback .rule{display:inline-block;background:rgba(63,220,151,.1);border:1px solid rgba(63,220,151,.35);
+    border-radius:12px;padding:10px 18px;color:var(--ink);max-width:560px}
+  .qbar{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+  .qbar .bar{flex:1;height:9px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+  .qbar .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--lc,#38bdf8),#fff3);transition:width .4s;border-radius:99px}
+  .done{text-align:center;padding:46px 20px}
+  .done h2{color:var(--gold);font-size:2rem}
+</style>
+</head>
+<body>
+<script>auroraBackground(); gameHeader("🧩 Sentence Builder — Meningsbyggaren", "Tap the words in the right order — master V2 & BIFF");</script>
+
+<div class="levels" id="levels"></div>
+<div id="stage">
+  <div class="qbar"><span class="chip" id="qn">1/8</span><div class="bar"><i id="bar"></i></div><span class="chip" id="lxp">+0 XP</span></div>
+  <div class="card intro" id="intro"></div>
+  <div class="enline" id="enline"></div>
+  <div class="slots" id="slots"></div>
+  <div class="tiles" id="tiles"></div>
+  <div class="rowbtns">
+    <button class="btn" id="clearBtn">↺ Reset</button>
+    <button class="btn" id="hearBtn">🔊 Hear it</button>
+    <button class="btn primary" id="checkBtn">Check ✓</button>
+  </div>
+  <div class="feedback" id="feedback"></div>
+</div>
+
+<script>
+"use strict";
+let lesson = null, items = [], qi = 0, xp = 0, fails = 0, solved = false;
+
+// free-practice level from dataset sentences
+const FREE = {
+  level: 6, name: "Free practice — random sentences", color: "#7ef0c2",
+  intro: "Random real sentences from the 1000-word guide. Remember: verb in position 2, time/place can start a sentence (then invert!), and in a bisats 'inte' goes before the verb.",
+  items: []
+};
+function freeItems() {
+  const cands = SWEDISH_DATA.words.filter(w => {
+    if (!w.sentence) return false;
+    const n = w.sentence.split(" ").length;
+    return n >= 4 && n <= 9;
+  });
+  return sample(cands, 8).map(w => ({
+    sv: w.sentence, en: w.sentence_en || "",
+    explain: `Uses „${w.sv}" (${w.en}).`
+  }));
+}
+
+const allLevels = [...SENTENCE_LESSONS, FREE];
+const doneKey = l => "lvl" + l.level;
+
+function renderLevels() {
+  const g = Store.game("sentence");
+  $("#levels").innerHTML = allLevels.map((L, i) => `
+    <div class="card lvl fadein" style="--lc:${L.color}" data-i="${i}">
+      <div class="n">${L.level <= 5 ? L.level : "∞"}</div>
+      <div><h3>${esc(L.name)}</h3><p>${esc(L.intro.slice(0, 90))}…</p></div>
+      <div class="prog">${g[doneKey(L)] ? "✅ ×" + g[doneKey(L)] : ""}</div>
+    </div>`).join("");
+  $$(".lvl").forEach(el => el.onclick = () => startLevel(allLevels[+el.dataset.i]));
+}
+renderLevels();
+
+function startLevel(L) {
+  lesson = L;
+  items = L.level === 6 ? freeItems() : shuffle(L.items).slice(0, 8);
+  qi = 0; xp = 0;
+  $("#levels").style.display = "none";
+  $("#stage").style.display = "block";
+  document.documentElement.style.setProperty("--lc", L.color);
+  $("#stage").style.setProperty("--lc", L.color);
+  $("#intro").innerHTML = "📖 " + esc(L.intro);
+  ask();
+}
+
+function tokens(sv) { return sv.split(" "); }
+
+function ask() {
+  solved = false; fails = 0;
+  const it = items[qi];
+  $("#qn").textContent = (qi + 1) + "/" + items.length;
+  $("#bar").style.width = (100 * qi / items.length) + "%";
+  $("#lxp").textContent = "+" + xp + " XP";
+  $("#enline").innerHTML = `Build: <b>“${esc(it.en)}”</b>`;
+  $("#feedback").innerHTML = "";
+  $("#slots").innerHTML = "";
+  let tk = shuffle(tokens(it.sv));
+  if (tk.join(" ") === it.sv && tk.length > 1) tk = tk.reverse();
+  $("#tiles").innerHTML = tk.map(t => `<span class="tile">${esc(t)}</span>`).join("");
+  bindTiles();
+}
+
+function bindTiles() {
+  $$("#tiles .tile").forEach(t => t.onclick = () => { $("#slots").appendChild(t); Sfx.click(); rebind(); });
+}
+function rebind() {
+  $$("#slots .tile").forEach(t => t.onclick = () => { $("#tiles").appendChild(t); Sfx.click(); bindTiles(); rebind2(); });
+  bindTiles();
+}
+function rebind2() { rebind(); }
+rebind();
+
+$("#clearBtn").onclick = () => { $$("#slots .tile").forEach(t => $("#tiles").appendChild(t)); rebind(); };
+$("#hearBtn").onclick = () => Speech.say(items[qi].sv);
+
+$("#checkBtn").onclick = () => {
+  if (solved) return next();
+  const it = items[qi];
+  const attempt = $$("#slots .tile").map(t => t.textContent).join(" ");
+  if ($$("#tiles .tile").length) {
+    $("#feedback").innerHTML = `<span style="color:var(--dim)">Place all the words first…</span>`;
+    return;
+  }
+  if (attempt === it.sv) {
+    solved = true;
+    const pts = Math.max(4, 12 - fails * 4);
+    xp += pts; Store.addXP(pts);
+    Sfx.ok(); Speech.say(it.sv);
+    $("#feedback").innerHTML = `✅ <b class="good">Perfekt!</b> +${pts} XP<br>
+      <span class="rule">💡 ${esc(it.explain)}</span>`;
+    $("#checkBtn").textContent = "Next ▸";
+    if (qi === items.length - 1) $("#checkBtn").textContent = "Finish 🏁";
+  } else {
+    fails++;
+    Sfx.bad();
+    $("#slots").classList.add("shake");
+    setTimeout(() => $("#slots").classList.remove("shake"), 450);
+    if (fails >= 2) {
+      $("#feedback").innerHTML = `❌ The answer is:<br><b>${esc(it.sv)}</b><br>
+        <span class="rule">💡 ${esc(it.explain)}</span>`;
+      Speech.say(it.sv);
+      solved = true;
+      $("#checkBtn").textContent = qi === items.length - 1 ? "Finish 🏁" : "Next ▸";
+    } else {
+      $("#feedback").innerHTML = `<span class="bad">Not quite — check where the <b>verb</b> goes. Try again!</span>`;
+    }
+  }
+};
+
+function next() {
+  qi++;
+  $("#checkBtn").textContent = "Check ✓";
+  if (qi >= items.length) return finish();
+  ask();
+}
+
+function finish() {
+  const g = Store.game("sentence");
+  g[doneKey(lesson)] = (g[doneKey(lesson)] || 0) + 1; Store.save();
+  confetti(); Sfx.win();
+  $("#stage").innerHTML = `<div class="done card pop">
+    <div style="font-size:3.4rem">🧩</div>
+    <h2>Level complete!</h2>
+    <p style="color:var(--dim)">You earned <b style="color:var(--gold)">${xp} XP</b></p>
+    <p style="margin-top:24px">
+      <button class="btn gold" onclick="location.reload()">Choose level ▸</button>
+      <a class="btn" href="index.html" style="text-decoration:none;display:inline-block">Home</a></p>
+  </div>`;
+}
+</script>
+</body>
+</html>
