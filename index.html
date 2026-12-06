@@ -88,7 +88,9 @@ const GAMES = [
   { href: "pronounce.html", icon: "🗣️", accent: "#7ef0c2", name: "Sound Lab", sv: "Ljudlabbet",
     desc: "Hard or soft? Learn the secret of K, G and SK — plus the legendary sj-sound — and sort words by ear." },
   { href: "grammar.html", icon: "⚒️", accent: "#ff8a5c", name: "Grammar Forge", sv: "Grammatiksmedjan",
-    desc: "Forge verb tenses, noun forms (en/ett, plurals, definite) and adjective agreement until they're automatic." }
+    desc: "Forge verb tenses, noun forms (en/ett, plurals, definite) and adjective agreement until they're automatic." },
+  { href: "hardwords.html", icon: "💎", accent: "#a78bfa", name: "Hard Words", sv: "Svåra ord",
+    desc: "The 1000 hardest everyday words with 7 sentence patterns each, plain-English grammar and FSRS spaced repetition." }
 ];
 $("#games").innerHTML = GAMES.map(g => `
   <a class="game card" href="${g.href}" style="--accent:${g.accent}">

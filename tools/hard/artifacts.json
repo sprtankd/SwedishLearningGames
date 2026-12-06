@@ -1,0 +1,335 @@
+[
+  {
+    "rank": 5,
+    "kelly_id": 91,
+    "lemma": "dess",
+    "pos": "pronoun",
+    "wpm": 15935.5821,
+    "flag": "artifact",
+    "reason": "Kelly lemmatisation error inflating 'dess' to rank 5 (ahead of det/en/på); real adverb 'dess' stays at rank 1821."
+  },
+  {
+    "rank": 10,
+    "kelly_id": 96,
+    "lemma": "å",
+    "pos": "prep",
+    "wpm": 12462.7289,
+    "flag": "artifact",
+    "reason": "Kelly lemmatisation error (absorbing 'på' / colloquial 'å' for och/att) giving an archaic formal preposition rank 10."
+  },
+  {
+    "rank": 24,
+    "kelly_id": 110,
+    "lemma": "unna",
+    "pos": "verb",
+    "wpm": 5559.1529,
+    "flag": "artifact",
+    "reason": "Kelly suffix/lemmatisation error from 'kunna' (rank 14, wpm 11119) giving a mid-frequency verb an impossible rank 24."
+  },
+  {
+    "rank": 100,
+    "kelly_id": 186,
+    "lemma": "te sig",
+    "pos": "verb",
+    "wpm": 1115.0866,
+    "flag": "artifact",
+    "reason": "Kelly lemmatisation error giving a formal/literary reflexive verb an impossible rank 100 (ahead of börja/dag/tro)."
+  },
+  {
+    "rank": 101,
+    "kelly_id": 187,
+    "lemma": "riva",
+    "pos": "verb",
+    "wpm": 1088.0171,
+    "flag": "artifact",
+    "reason": "Kelly suffix/lemmatisation error absorbing 'skriva' (rank 96, wpm 1141) to give 'riva' an impossible rank 101."
+  },
+  {
+    "rank": 296,
+    "kelly_id": 382,
+    "lemma": "ämna",
+    "pos": "aux verb",
+    "wpm": 307.6591,
+    "flag": "artifact",
+    "reason": "Kelly lemmatisation error (inflated by lämna/nämna; exact WPM tie with hända) putting an archaic formal verb at rank 296."
+  },
+  {
+    "rank": 320,
+    "kelly_id": 406,
+    "lemma": "åta sig",
+    "pos": "verb",
+    "wpm": 275.388,
+    "flag": "artifact",
+    "reason": "Kelly lemmatisation error (suffix shadow of 'låta') putting a formal legal verb at rank 320 (ahead of ibland/sluta/vänta)."
+  },
+  {
+    "rank": 352,
+    "kelly_id": 438,
+    "lemma": "ätt",
+    "pos": "noun-en",
+    "wpm": 249.9061,
+    "flag": "artifact",
+    "reason": "Kelly substring/lemmatisation error from 'rätt' (rank 355)/'sätt' putting archaic 'lineage, dynasty' at rank 352."
+  },
+  {
+    "rank": 588,
+    "kelly_id": 674,
+    "lemma": "hov",
+    "pos": "noun-ett",
+    "wpm": 150.9875,
+    "flag": "artifact",
+    "reason": "Kelly suffix/lemmatisation error from 'behov' (rank 438) putting 'royal court' at rank 588 (ahead of rolig/gilla/glömma)."
+  },
+  {
+    "rank": 863,
+    "kelly_id": 949,
+    "lemma": "ens",
+    "pos": "adverb",
+    "wpm": 102.0852,
+    "flag": "dup",
+    "reason": "Duplicate of 'inte ens' (adverb, rank 624), which already teaches this negative-polarity word 'even'."
+  },
+  {
+    "rank": 896,
+    "kelly_id": 982,
+    "lemma": "rycka",
+    "pos": "verb",
+    "wpm": 97.445,
+    "flag": "artifact",
+    "reason": "Kelly exact WPM-clone suffix bug from 'trycka' (rank 897, identical wpm 97.445) inflating 'rycka' far above its real frequency."
+  },
+  {
+    "rank": 917,
+    "kelly_id": 1003,
+    "lemma": "list",
+    "pos": "noun-en",
+    "wpm": 94.8924,
+    "flag": "artifact",
+    "reason": "Web-corpus artifact (English 'list' / journalist / lista confusion) inflating rare 'molding, trim; cunning' to rank 917."
+  },
+  {
+    "rank": 953,
+    "kelly_id": 1040,
+    "lemma": "ryck",
+    "pos": "noun-ett",
+    "wpm": 91.7609,
+    "flag": "artifact",
+    "reason": "Kelly exact WPM-clone suffix bug from 'tryck' (rank 954, identical wpm 91.7609) putting a rare noun at rank 953."
+  },
+  {
+    "rank": 996,
+    "kelly_id": 1083,
+    "lemma": "nyttja",
+    "pos": "verb",
+    "wpm": 88.2873,
+    "flag": "artifact",
+    "reason": "Kelly exact WPM-clone suffix bug from 'utnyttja' (rank 997, identical wpm 88.2873); 'utnyttja' stays."
+  },
+  {
+    "rank": 1015,
+    "kelly_id": 1102,
+    "lemma": "ösa",
+    "pos": "verb",
+    "wpm": 87.1207,
+    "flag": "artifact",
+    "reason": "Kelly suffix/lemmatisation error from 'lösa' (rank 765) inflating rare 'to scoop, ladle' to rank 1015."
+  },
+  {
+    "rank": 1036,
+    "kelly_id": 1123,
+    "lemma": "sedan",
+    "pos": "subj",
+    "wpm": 84.7874,
+    "flag": "dup",
+    "reason": "Third entry for 'sedan'; overlaps with 'sedan' (prep, rank 422 'since') alongside 'sedan' (adverb, rank 99 'then')."
+  },
+  {
+    "rank": 1206,
+    "kelly_id": 1293,
+    "lemma": "kull",
+    "pos": "noun-en",
+    "wpm": 71.0333,
+    "flag": "artifact",
+    "reason": "Kelly lemmatisation error from 'omkull'/'skull' inflating rare 'litter, brood' to rank 1206."
+  },
+  {
+    "rank": 1223,
+    "kelly_id": 1310,
+    "lemma": "tiga",
+    "pos": "verb",
+    "wpm": 69.9106,
+    "flag": "artifact",
+    "reason": "Kelly exact WPM-clone suffix bug from 'stiga' (rank 1222, identical wpm 69.9106) inflating a literary verb to rank 1223."
+  },
+  {
+    "rank": 1289,
+    "kelly_id": 1376,
+    "lemma": "an",
+    "pos": "particle",
+    "wpm": 65.437,
+    "flag": "artifact",
+    "reason": "Kelly exact WPM-clone suffix bug from 'samman' (rank 1290, identical wpm 65.437) and not a usable standalone lemma for a learner."
+  },
+  {
+    "rank": 1392,
+    "kelly_id": 1479,
+    "lemma": "roligt",
+    "pos": "adverb",
+    "wpm": 59.4196,
+    "flag": "artifact",
+    "reason": "Kelly exact WPM-clone suffix bug from 'otroligt' (rank 1391, identical wpm 59.4196); 'rolig' (adj, rank 604) already stays."
+  },
+  {
+    "rank": 1400,
+    "kelly_id": 1487,
+    "lemma": "mana",
+    "pos": "verb",
+    "wpm": 58.8757,
+    "flag": "artifact",
+    "reason": "Kelly suffix-split artifact from 'uppmana' (rank 1402, wpm 58.76); 'uppmana' stays."
+  },
+  {
+    "rank": 1459,
+    "kelly_id": 1546,
+    "lemma": "omkring",
+    "pos": "prep",
+    "wpm": 56.367,
+    "flag": "dup",
+    "reason": "Duplicate POS entry teaching the same word and meaning ('around, about') as 'omkring' (adverb, rank 1280)."
+  },
+  {
+    "rank": 1531,
+    "kelly_id": 1618,
+    "lemma": "fast",
+    "pos": "subj",
+    "wpm": 53.0075,
+    "flag": "dup",
+    "reason": "Duplicate POS entry teaching the exact same word and meaning ('although, though') as 'fast' (conj, rank 1016)."
+  },
+  {
+    "rank": 1710,
+    "kelly_id": 1797,
+    "lemma": "kvar",
+    "pos": "adverb",
+    "wpm": 45.6919,
+    "flag": "dup",
+    "reason": "Duplicate POS entry teaching the exact same word and meaning ('left, remaining') as 'kvar' (particle, rank 386)."
+  },
+  {
+    "rank": 1845,
+    "kelly_id": 1932,
+    "lemma": "oavsett",
+    "pos": "adverb",
+    "wpm": 40.8674,
+    "flag": "dup",
+    "reason": "Duplicate POS entry teaching the exact same word and meaning ('regardless of') as 'oavsett' (prep, rank 1023)."
+  },
+  {
+    "rank": 1981,
+    "kelly_id": 2068,
+    "lemma": "än",
+    "pos": "subj",
+    "wpm": 36.9552,
+    "flag": "dup",
+    "reason": "Third entry for 'än'; overlaps with 'än' (conj, rank 79 'than') and 'än' (adverb, rank 1090 'yet, still')."
+  },
+  {
+    "rank": 2140,
+    "kelly_id": 2227,
+    "lemma": "anställd",
+    "pos": "adjective",
+    "wpm": 33.104,
+    "flag": "dup",
+    "reason": "Same form and core meaning ('employed') as nominalized 'anställd' (noun-en, rank 1442 'employee')."
+  },
+  {
+    "rank": 2230,
+    "kelly_id": 2317,
+    "lemma": "visst",
+    "pos": "interj",
+    "wpm": 31.4027,
+    "flag": "dup",
+    "reason": "Duplicate POS entry teaching the same word and meaning ('sure, certainly') as 'visst' (adverb, rank 790)."
+  },
+  {
+    "rank": 2285,
+    "kelly_id": 2372,
+    "lemma": "ensamt",
+    "pos": "adverb",
+    "wpm": 30.4115,
+    "flag": "artifact",
+    "reason": "Kelly exact WPM-clone suffix bug from 'gemensamt' (rank 2286, identical wpm 30.4115); idiomatic Swedish uses adjective 'ensam'."
+  },
+  {
+    "rank": 2287,
+    "kelly_id": 2374,
+    "lemma": "bort",
+    "pos": "adverb",
+    "wpm": 30.4028,
+    "flag": "dup",
+    "reason": "Duplicate POS entry teaching the exact same directional word ('away, off') as 'bort' (particle, rank 291)."
+  },
+  {
+    "rank": 2293,
+    "kelly_id": 2380,
+    "lemma": "annorlunda",
+    "pos": "adverb",
+    "wpm": 30.3501,
+    "flag": "dup",
+    "reason": "Duplicate POS entry for the same indeclinable word ('different/differently') as 'annorlunda' (adjective, rank 1796)."
+  },
+  {
+    "rank": 2528,
+    "kelly_id": 2615,
+    "lemma": "förhålla",
+    "pos": "verb",
+    "wpm": 26.2713,
+    "flag": "dup",
+    "reason": "Adjacent exact-WPM duplicate (26.2713) of reflexive 'förhålla sig' (verb, rank 2527), which is the real idiomatic lemma."
+  },
+  {
+    "rank": 2641,
+    "kelly_id": 2728,
+    "lemma": "över huvud taget",
+    "pos": "adverb",
+    "wpm": 24.7889,
+    "flag": "dup",
+    "reason": "Spacing variant of 'överhuvudtaget' (adverb, rank 1841) with the exact same meaning ('at all, whatsoever')."
+  },
+  {
+    "rank": 2756,
+    "kelly_id": 2843,
+    "lemma": "såväl som",
+    "pos": "conj",
+    "wpm": 22.9994,
+    "flag": "dup",
+    "reason": "Teaches the same correlative conjunction ('both ... and / as well as') already covered by 'såväl' (conj, rank 545)."
+  },
+  {
+    "rank": 2818,
+    "kelly_id": 2905,
+    "lemma": "lugn",
+    "pos": "noun-ett",
+    "wpm": 22.324,
+    "flag": "dup",
+    "reason": "Same word and core meaning ('calm, quiet') as 'lugn' (adjective, rank 1787)."
+  },
+  {
+    "rank": 2844,
+    "kelly_id": 2931,
+    "lemma": "övrigt",
+    "pos": "adverb",
+    "wpm": 22.0433,
+    "flag": "artifact",
+    "reason": "Multiword-splitting artifact: 'övrigt' is not a standalone adverb in Swedish (both 'för övrigt' r=1212 and 'i övrigt' r=1486 stay)."
+  },
+  {
+    "rank": 2964,
+    "kelly_id": 3051,
+    "lemma": "höger",
+    "pos": "noun",
+    "wpm": 20.4293,
+    "flag": "dup",
+    "reason": "Duplicate POS entry teaching the same word and meaning ('right, right-wing') as 'höger' (adjective, rank 1558)."
+  }
+]

@@ -14,6 +14,12 @@ Keep all files in this folder together — the games share `swedish-data.js`, `g
 | 🧩 Sentence Builder | `sentence.html` | Word order: SVO, **V2 inversion**, questions, **bisats & BIFF** — 5 levels + free practice |
 | 🗣️ Sound Lab | `pronounce.html` | Hard/soft **K, G, SK**, the sj-sound [ɧ] and tje-sound [ɕ], with exceptions |
 | ⚒️ Grammar Forge | `grammar.html` | Verb tenses (30 irregulars + 4 groups), noun forms (en/ett, plural, definite), adjective agreement |
+| 🧠 Svåra ord | `hardwords.html` | The 1000 hardest frequent Swedish words for English speakers — 7 sentence patterns each, plain-English grammar notes, FSRS scheduling |
+
+## Svåra ord
+**Svåra ord** ("hard words") targets the 1000 hardest Swedish words for an English speaker out of the 3000 most frequent words, ordered by frequency rank and scheduled with FSRS. Each word comes with its key forms, why it trips English speakers, a memory hook, sound tips, and seven everyday sentence patterns (subject-first, object-first V2, question, past, perfect, future, and *bisats* with *inte*).
+
+Word frequency and CEFR levels from the Swedish Kelly list (Volodina & Johansson Kokkinakis, Språkbanken, CC BY 4.0, https://doi.org/10.23695/6act-rs25).
 
 ## Content sources
 - 964 words + example sentences parsed from *1000 Swedish Words — Enhanced with Sentences* (your PDF guide)
