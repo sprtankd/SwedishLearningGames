@@ -851,3 +851,78 @@ html, body {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid var(--line);
 }
+
+/* Back / next row: last word · last sentence · next sentence · next word */
+.hw-nav4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin: -4px 0 14px;
+}
+.hw-nav4 .btn {
+  padding: 8px 6px;
+  font-size: 0.82rem;
+  line-height: 1.2;
+  text-align: center;
+  white-space: normal;
+}
+.hw-nav4 .btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.hw-nav4.hw-nav-review { grid-template-columns: minmax(0, 160px); }
+.hw-nav4.hw-nav-sheet { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 520px) {
+  /* phone: sentence back/next on top, word back/next below */
+  .hw-nav4 { grid-template-columns: repeat(2, 1fr); gap: 6px; }
+  .hw-nav4 #nav-prev-sent { order: 1; }
+  .hw-nav4 #nav-next-sent { order: 2; }
+  .hw-nav4 #nav-prev-word { order: 3; }
+  .hw-nav4 #nav-next-word { order: 4; }
+}
+
+/* Word sheet (all sentences of one word) */
+.hw-sheet-h {
+  margin: 22px 0 8px;
+  font-size: 1.05rem;
+}
+.hw-sheet-sent {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+.hw-sheet-sent .hw-sv-answer { margin: 6px 0 4px; }
+.hw-sheet-why { margin-top: 6px; }
+.hw-sheet-why summary {
+  cursor: pointer;
+  color: var(--hw-sky);
+  font-size: 0.86rem;
+}
+
+/* My words list */
+.hw-mw-day {
+  margin: 14px 0 6px;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--hw-sky);
+  font-weight: 700;
+}
+.hw-mw-day:first-child { margin-top: 0; }
+.hw-mw-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 6px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+}
+.hw-mw-row:hover { border-color: var(--hw-sky); }
+.hw-mw-row .sv { font-weight: 700; }
+.hw-mw-row .en { color: var(--dim); font-size: 0.9rem; text-align: right; }

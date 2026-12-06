@@ -676,6 +676,9 @@
     } else if (due.length > 0) {
       startLabel = "Start reviews (" + due.length + " due) ▸";
       planSummary = "Clear due reviews first, then learn up to " + newLeft.length + " new word" + (newLeft.length === 1 ? "" : "s") + ".";
+    } else if (newLeft.length > 0 && hasNewWordInProgress()) {
+      startLabel = "Continue where you left off ▸";
+      planSummary = "You stopped in the middle of a word. Pick up at the same step and sentence.";
     } else if (newLeft.length > 0) {
       startLabel = "Learn new word ▸";
       planSummary = "No reviews due right now — jump into today's new words in frequency order.";
@@ -782,6 +785,7 @@
         </div>
 
         <div class="hw-nav-row">
+          <button class="btn hw-nav-btn" id="nav-mywords">📚 My words</button>
           <button class="btn hw-nav-btn" id="nav-guide">📘 Grammar guide</button>
           <button class="btn hw-nav-btn" id="nav-why">🧠 Why it works</button>
           <button class="btn hw-nav-btn" id="nav-settings">⚙️ Settings</button>
@@ -816,6 +820,7 @@
     const extraBtn = $("#extra-review-btn");
     if (extraBtn) extraBtn.onclick = startExtraPractice;
 
+    $("#nav-mywords").onclick = renderMyWords;
     $("#nav-guide").onclick = renderGrammarGuide;
     $("#nav-why").onclick = renderWhyItWorks;
     $("#nav-settings").onclick = renderSettings;
@@ -866,25 +871,157 @@
   }
 
   /* ======================== NEW WORD FLOW (a -> b -> c -> d) ======================== */
-  function startNewWordQueue(words) {
+  /* Today's new-word list and where the learner is in each word. Kept in state.newProg so a reload,
+     a closed phone tab or "← Plan" resumes at the same word and sentence. Reset each day. */
+  function newProgStore() {
+    const today = todayStr();
+    if (!state.newProg || state.newProg.day !== today) {
+      state.newProg = { day: today, ids: [], cur: null, byId: {} };
+    }
+    if (!Array.isArray(state.newProg.ids)) state.newProg.ids = [];
+    if (!state.newProg.byId) state.newProg.byId = {};
+    return state.newProg;
+  }
+
+  // stage = the step being viewed (guess/card/lab/recall/done); solved[i] = sentence i built or shown
+  function wordProg(word) {
+    const st = newProgStore();
+    let p = st.byId[word.id];
+    if (!p) p = st.byId[word.id] = { stage: "guess", labIdx: 0, solved: [], misses: 0, hints: 0 };
+    if (!Array.isArray(p.solved)) p.solved = [];
+    return p;
+  }
+
+  function setProg(word, patch) {
+    Object.assign(wordProg(word), patch || {});
+    const st = newProgStore();
+    st.cur = word.id;
+    if (session && session.mode === "new") st.ids = session.words.map(w => w.id);
+    saveState();
+  }
+
+  function isWordDone(word) {
+    return !!(word && state.cards[word.id]);
+  }
+
+  function hasNewWordInProgress() {
+    const st = state.newProg;
+    if (!st || st.day !== todayStr() || !st.cur) return false;
+    const w = wordsById[st.cur];
+    const p = st.byId && st.byId[st.cur];
+    return !!(w && p && !isWordDone(w) && p.stage !== "guess");
+  }
+
+  function startNewWordQueue(fresh) {
+    const st = newProgStore();
+    const saved = st.ids.map(id => wordsById[id]).filter(Boolean);
+    const have = new Set(saved.map(w => w.id));
+    const words = saved.concat(fresh.filter(w => !have.has(w.id)));
     session = {
       mode: "new",
       words: words,
       wIdx: 0,
       stage: "guess", // guess -> card -> lab -> recall -> done
-      labIdx: 0,
-      labMisses: 0,
-      labHints: 0,
       combo: 0,
       xp: 0,
       currentSentence: null,
       currentWord: words[0]
     };
-    renderGuessStage();
+    st.ids = words.map(w => w.id);
+    let start = words.findIndex(w => w.id === st.cur && !isWordDone(w));
+    if (start < 0) start = words.findIndex(w => !isWordDone(w));
+    goWord(start < 0 ? 0 : start);
   }
 
   function currentNewWord() {
     return session.words[session.wIdx];
+  }
+
+  function nextOpenWordIdx() {
+    const n = session.words.length;
+    for (let k = 1; k <= n; k++) {
+      const j = (session.wIdx + k) % n;
+      if (!isWordDone(session.words[j])) return j;
+    }
+    return -1;
+  }
+
+  // Open word j at the step the learner last viewed (finished words open on their word card)
+  function goWord(j) {
+    if (!session || j < 0 || j >= session.words.length) return;
+    if (typeof Speech !== "undefined") Speech.stopAll();
+    session.wIdx = j;
+    const w = session.words[j];
+    const p = wordProg(w);
+    setProg(w);
+    if (isWordDone(w) || p.stage === "card" || p.stage === "done") return renderWordCardStage();
+    if (p.stage === "lab") return renderLabStage();
+    if (p.stage === "recall") return renderRecallStage();
+    return renderGuessStage();
+  }
+
+  // k = -1 word card, 0..n-1 a lab sentence, n = final recall
+  function goSentence(k) {
+    const w = currentNewWord();
+    const n = (w.sentences || []).length;
+    if (typeof Speech !== "undefined") Speech.stopAll();
+    if (k < 0) return renderWordCardStage();
+    if (k >= n) {
+      if (isWordDone(w)) return;
+      setProg(w, { stage: "recall" });
+      return renderRecallStage();
+    }
+    setProg(w, isWordDone(w) ? { labIdx: k } : { stage: "lab", labIdx: k });
+    renderLabStage();
+  }
+
+  function goNextOpenWord() {
+    const j = nextOpenWordIdx();
+    if (j >= 0) return goWord(j);
+    renderSessionDone();
+  }
+
+  function goNextWord() {
+    if (session.wIdx + 1 < session.words.length) return goWord(session.wIdx + 1);
+    const j = nextOpenWordIdx();
+    if (j >= 0) return goWord(j);
+    renderSessionDone();
+  }
+
+  /* Back/next row under the session bar: last word · last sentence · next sentence · next word */
+  function mountNewNav(kind) {
+    const bar = $(".hw-sessbar");
+    if (!bar || !session || session.mode !== "new") return;
+    const w = currentNewWord();
+    const n = (w.sentences || []).length;
+    const p = wordProg(w);
+    const done = isWordDone(w);
+    let prevS = null;
+    let nextS = null;
+    if (kind === "card") {
+      nextS = 0;
+    } else if (kind === "lab") {
+      prevS = p.labIdx - 1;
+      nextS = p.labIdx + 1 < n || !done ? p.labIdx + 1 : null;
+    } else if (kind === "recall") {
+      prevS = n - 1;
+    }
+    const prevWord = session.wIdx > 0;
+    const nextWord = session.wIdx + 1 < session.words.length || nextOpenWordIdx() >= 0;
+    const prevSLabel = prevS === -1 ? "◀ Word card" : "◀ Last sentence";
+    const nextSLabel = nextS === n ? "Final recall ▶" : "Next sentence ▶";
+    const nextWLabel = session.wIdx + 1 < session.words.length ? "Next word ⏭" : "First skipped word ⏭";
+    bar.insertAdjacentHTML("afterend", `
+      <div class="hw-nav4" id="hw-nav4">
+        <button class="btn" id="nav-prev-word" type="button" ${prevWord ? "" : "disabled"} title="Go back to the word before this one">⏮ Last word</button>
+        <button class="btn" id="nav-prev-sent" type="button" ${prevS === null ? "disabled" : ""}>${prevSLabel}</button>
+        <button class="btn" id="nav-next-sent" type="button" ${nextS === null ? "disabled" : ""} title="Skip ahead (nothing is graded)">${nextSLabel}</button>
+        <button class="btn" id="nav-next-word" type="button" ${nextWord ? "" : "disabled"} title="Leave this word for later (it stays in today's list)">${nextWLabel}</button>
+      </div>`);
+    $("#nav-prev-word").onclick = () => goWord(session.wIdx - 1);
+    $("#nav-next-word").onclick = goNextWord;
+    $("#nav-prev-sent").onclick = () => { if (prevS !== null) goSentence(prevS); };
+    $("#nav-next-sent").onclick = () => { if (nextS !== null) goSentence(nextS); };
   }
 
   function pickEnglishDistractors(word, count) {
@@ -956,6 +1093,7 @@
       </div>`;
 
     bindSessionHome();
+    mountNewNav("guess");
     $("#play-guess").onclick = () => HardAudio.play(displaySv, "A", false);
     setTimeout(() => HardAudio.play(displaySv, "A", true), 250);
 
@@ -965,6 +1103,7 @@
       locked = true;
       // Count this word as started today (daily cap across all sessions)
       markNewWordStarted(word.id);
+      setProg(word, { stage: "card" });
 
       const btns = $$("#guess-choices .hw-choice");
       const rightIdx = options.findIndex(o => o.right);
@@ -1269,11 +1408,11 @@
       if (extra) session.words.push(extra);
     }
 
-    const hasMoreNew = session.wIdx + 1 < session.words.length;
+    setProg(word, { stage: "done" });
+    const hasMoreNew = nextOpenWordIdx() >= 0;
     const fb = $("#hw-feedback");
     if (!fb) {
-      if (hasMoreNew) { session.wIdx++; renderGuessStage(); }
-      else renderSessionDone();
+      goNextOpenWord();
       return;
     }
 
@@ -1305,7 +1444,7 @@
     const ps = $("#play-sent");
     if (ps && sent) ps.onclick = () => HardAudio.play(sent.sv, "A", false);
     const nw = $("#btn-next-word");
-    if (nw) nw.onclick = () => { session.wIdx++; renderGuessStage(); };
+    if (nw) nw.onclick = goNextOpenWord;
     const fn = $("#btn-finish-new");
     if (fn) fn.onclick = renderSessionDone;
   }
@@ -1377,21 +1516,13 @@
     return `<div class="hw-small" style="margin-bottom:14px">Invariable word — keeps the same spelling <b>${esc(word.lemma)}</b> in every sentence.</div>`;
   }
 
-  function renderWordCardStage() {
-    screen = "new_card";
-    const word = currentNewWord();
-    session.stage = "card";
-    session.currentWord = word;
+  // Word card body (head, meaning, voices, false friend, forms, info boxes); used by step 2 and the word sheet
+  function wordCardInnerHtml(word, kicker) {
     const displaySv = shownForm(word);
-
-    app.innerHTML = `
-      <div class="fadein">
-        ${demoBadgeHtml()}
-        ${sessionBarHtml("New word " + (session.wIdx + 1) + "/" + session.words.length + " · Step 2/4 Word card", 25)}
-        <div class="card hw-stage-card" id="word-card">
+    return `
           <div class="hw-card-head">
             <div>
-              <div class="hw-stage-kicker">Step 2 of 4 · Word card</div>
+              <div class="hw-stage-kicker">${esc(kicker)}</div>
               <div class="hw-big-word" style="justify-content:flex-start;margin:4px 0">${esc(displaySv)}</div>
             </div>
             <div class="hw-badges">
@@ -1431,50 +1562,108 @@
               <div class="lbl">Sound tip${word.sound && word.sound.trap ? " · " + esc(word.sound.trap) : ""}${word.sound && word.sound.accent ? " · Accent " + word.sound.accent : ""}</div>
               <div>${esc((word.sound && word.sound.tip) || "Listen closely to both voices above.")}</div>
             </div>
-          </div>
+          </div>`;
+  }
 
+  function bindWordCardVoices(word) {
+    const displaySv = shownForm(word);
+    $("#play-va").onclick = () => HardAudio.play(displaySv, "A", false);
+    $("#play-vb").onclick = () => HardAudio.play(displaySv, "B", false);
+  }
+
+  function renderWordCardStage() {
+    screen = "new_card";
+    const word = currentNewWord();
+    session.stage = "card";
+    session.currentWord = word;
+    session.currentSentence = null;
+    const done = isWordDone(word);
+    const p = wordProg(word);
+    if (!done) setProg(word, { stage: "card" });
+    const sents = word.sentences || [];
+    const solvedCount = sents.filter((s, i) => p.solved[i]).length;
+    const firstOpen = sents.findIndex((s, i) => !p.solved[i]);
+    let labLabel = "Start Sentence Lab (" + sents.length + " patterns) ▸";
+    if (done) labLabel = "See its " + sents.length + " sentences ▸";
+    else if (solvedCount > 0 && firstOpen >= 0) labLabel = "Continue Sentence Lab (" + solvedCount + "/" + sents.length + " done) ▸";
+    else if (solvedCount > 0) labLabel = "Final recall ▸";
+
+    app.innerHTML = `
+      <div class="fadein">
+        ${demoBadgeHtml()}
+        ${sessionBarHtml("New word " + (session.wIdx + 1) + "/" + session.words.length + (done ? " · Learned ✓" : " · Step 2/4 Word card"), done ? 100 : 25)}
+        <div class="card hw-stage-card" id="word-card">
+          ${wordCardInnerHtml(word, done ? "Learned word · look back" : "Step 2 of 4 · Word card")}
           <div class="hw-actions" style="justify-content:flex-end">
-            <button class="btn gold" id="btn-to-lab" data-enter-action="1">Start Sentence Lab (7 patterns) ▸</button>
+            <button class="btn gold" id="btn-to-lab" data-enter-action="1">${esc(labLabel)}</button>
           </div>
         </div>
       </div>`;
 
     bindSessionHome();
-    $("#play-va").onclick = () => HardAudio.play(displaySv, "A", false);
-    $("#play-vb").onclick = () => HardAudio.play(displaySv, "B", false);
+    mountNewNav("card");
+    bindWordCardVoices(word);
     $("#btn-to-lab").onclick = () => {
-      session.labIdx = 0;
-      session.labMisses = 0;
-      session.labHints = 0;
-      renderLabStage();
+      if (done) return goSentence(0);
+      goSentence(firstOpen >= 0 ? firstOpen : sents.length);
     };
   }
 
   /* ---- (c) Sentence Lab (7 types in order) ---- */
-  function renderLabStage() {
+  // Answer block shown after a build, and when the learner steps back to a sentence already done
+  function sentenceAnswerHtml(sent, headline) {
+    return `
+          <div>${headline}</div>
+          <div class="hw-sv-answer">
+            <span>${esc(sent.sv)}</span>
+            <button class="speak" id="play-sent" data-space-audio="1" title="Hear sentence (Space)">🔊</button>
+          </div>
+          ${sent.no_target_reason ? `<div class="hw-notarget">ℹ️ ${esc(sent.no_target_reason)}</div>` : ""}
+          <div class="hw-explain">${esc(sent.explain)}</div>
+          ${renderSlotDiagram(sent)}`;
+  }
+
+  function renderLabStage(opts) {
     screen = "new_lab";
     const word = currentNewWord();
     const sents = word.sentences || [];
-    if (session.labIdx >= sents.length) {
-      return renderRecallStage();
+    const p = wordProg(word);
+    const done = isWordDone(word);
+    if (p.labIdx >= sents.length) {
+      if (done) p.labIdx = sents.length - 1;
+      else return goSentence(sents.length);
     }
-    const sent = sents[session.labIdx];
+    if (p.labIdx < 0) p.labIdx = 0;
+    const li = p.labIdx;
+    const sent = sents[li];
     session.stage = "lab";
     session.currentSentence = sent;
     const tInfo = TYPE_MAP[sent.type] || { name: sent.type, short: sent.type };
-
-    const tiles = prepareShuffledChunks(sent);
-    const pct = 30 + Math.round((session.labIdx / sents.length) * 55);
+    // A sentence already built (or a word already learned) opens as its answer; "Build it again" is practice only
+    const practice = !!(opts && opts.practice);
+    const showSolved = !practice && (done || !!p.solved[li]);
+    const isLast = li >= sents.length - 1;
+    const nextLabel = isLast ? (done ? "" : "Final recall ▸") : "Next pattern ▸";
+    const pct = done ? 100 : 30 + Math.round((li / sents.length) * 55);
+    const kicker = (done ? "Learned word · Sentence " : "Step 3 of 4 · Sentence Lab · Pattern ") + (li + 1) + " of " + sents.length;
+    const tiles = showSolved ? [] : prepareShuffledChunks(sent);
 
     app.innerHTML = `
       <div class="fadein">
         ${demoBadgeHtml()}
-        ${sessionBarHtml("Sentence Lab " + (session.labIdx + 1) + "/" + sents.length, pct)}
+        ${sessionBarHtml("Sentence Lab " + (li + 1) + "/" + sents.length + (done ? " · Learned ✓" : ""), pct)}
         <div class="card hw-stage-card" id="lab-card">
-          <div class="hw-stage-kicker">Step 3 of 4 · Sentence Lab · Pattern ${session.labIdx + 1} of ${sents.length}</div>
+          <div class="hw-stage-kicker">${esc(kicker)}</div>
           <div class="hw-type-pill">${esc(tInfo.name)}</div>
           <div class="hw-en-prompt">“${esc(sent.en)}”</div>
-
+          ${showSolved ? `
+          <div class="hw-feedback ok">
+            ${sentenceAnswerHtml(sent, done && !p.solved[li] ? "Swedish:" : "✓ You built this one:")}
+            <div class="hw-actions" style="justify-content:flex-end;margin-top:14px">
+              <button class="btn" id="btn-rebuild" type="button">↺ Build it again</button>
+              ${nextLabel ? `<button class="btn gold" id="btn-next" data-enter-action="1">${nextLabel}</button>` : ""}
+            </div>
+          </div>` : `
           <div id="builder-area">
             <div class="hw-slots" id="hw-slots">
               <span class="hw-slots-placeholder">Tap chunks below in Swedish word order…</span>
@@ -1499,37 +1688,56 @@
             <button class="btn primary" id="btn-check" type="button" data-enter-action="1">Check ✓</button>
           </div>
 
-          <div id="hw-feedback"></div>
+          <div id="hw-feedback"></div>`}
         </div>
       </div>`;
 
     bindSessionHome();
+    mountNewNav("lab");
+    const goOn = () => goSentence(li + 1);
+
+    if (showSolved) {
+      $("#play-sent").onclick = () => HardAudio.play(sent.sv, "A", false);
+      $("#btn-rebuild").onclick = () => renderLabStage({ practice: true });
+      const nb = $("#btn-next");
+      if (nb) nb.onclick = goOn;
+      return;
+    }
+
     wireChunkBuilder({
       sent: sent,
       onComplete(result) {
         // result: { ok, usedHint, gaveUp, ms, wrongTries }
-        if (result.wrongTries > 0 || result.gaveUp) session.labMisses++;
-        if (result.usedHint) session.labHints++;
         const gradedOk = result.ok && !result.gaveUp;
-        recordZoneAnswer(gradedOk);
-        if (gradedOk) {
-          session.combo++;
-          const pts = result.usedHint ? 8 : 12;
-          session.xp += pts;
-          awardXP(pts);
-          Sfx.ok();
+        if (practice || done) {
+          if (gradedOk) Sfx.ok(); else Sfx.click();
         } else {
-          session.combo = 0;
-          Sfx.click();
+          const patch = { solved: p.solved.slice() };
+          patch.solved[li] = true;
+          if (result.wrongTries > 0 || result.gaveUp) patch.misses = (p.misses || 0) + 1;
+          if (result.usedHint) patch.hints = (p.hints || 0) + 1;
+          setProg(word, patch);
+          recordZoneAnswer(gradedOk);
+          if (gradedOk) {
+            session.combo++;
+            const pts = result.usedHint ? 8 : 12;
+            session.xp += pts;
+            awardXP(pts);
+            Sfx.ok();
+          } else {
+            session.combo = 0;
+            Sfx.click();
+          }
         }
-        const isLast = session.labIdx >= sents.length - 1;
         const nextBtn = $("#btn-next");
         if (nextBtn) {
-          nextBtn.textContent = isLast ? "Final recall ▸" : "Next pattern ▸";
-          nextBtn.onclick = () => {
-            session.labIdx++;
-            renderLabStage();
-          };
+          if (!nextLabel) {
+            nextBtn.textContent = "Back to word card ▸";
+            nextBtn.onclick = () => goSentence(-1);
+          } else {
+            nextBtn.textContent = nextLabel;
+            nextBtn.onclick = goOn;
+          }
         }
       }
     });
@@ -1688,16 +1896,9 @@
 
       fb.innerHTML = `
         <div class="hw-feedback ${ok ? "ok" : "kind-miss"}">
-          <div>${ok
+          ${sentenceAnswerHtml(sent, ok
             ? (usedHint ? "✅ <b>Got it (with hint)</b>" : "✅ <b>Perfekt!</b>")
-            : "✨ Here's the natural Swedish order:"}</div>
-          <div class="hw-sv-answer">
-            <span>${esc(sent.sv)}</span>
-            <button class="speak" id="play-sent" data-space-audio="1" title="Hear sentence (Space)">🔊</button>
-          </div>
-          ${sent.no_target_reason ? `<div class="hw-notarget">ℹ️ ${esc(sent.no_target_reason)}</div>` : ""}
-          <div class="hw-explain">${esc(sent.explain)}</div>
-          ${renderSlotDiagram(sent)}
+            : "✨ Here's the natural Swedish order:")}
           <div class="hw-actions" style="justify-content:flex-end;margin-top:14px">
             <button class="btn gold" id="btn-next" data-enter-action="1">Next ▸</button>
           </div>
@@ -1751,6 +1952,8 @@
   function renderRecallStage() {
     screen = "new_recall";
     const word = currentNewWord();
+    if (isWordDone(word)) return renderWordCardStage();
+    const p = wordProg(word);
     session.stage = "recall";
     session.currentSentence = null;
     const displaySv = shownForm(word);
@@ -1784,6 +1987,7 @@
       </div>`;
 
     bindSessionHome();
+    mountNewNav("recall");
     const inp = $("#recall-input");
     setTimeout(() => inp.focus(), 50);
 
@@ -1807,9 +2011,9 @@
       let grade;
       if (!recallOk || gaveUp) {
         grade = FSRS.GRADES.AGAIN;
-      } else if (usedHint || ms > 12000 || session.labMisses >= 3) {
+      } else if (usedHint || ms > 12000 || (p.misses || 0) >= 3) {
         grade = FSRS.GRADES.HARD;
-      } else if (ms < 6000 && session.labMisses === 0 && session.labHints === 0) {
+      } else if (ms < 6000 && !p.misses && !p.hints) {
         grade = FSRS.GRADES.EASY;
       } else {
         grade = FSRS.GRADES.GOOD;
@@ -1839,8 +2043,9 @@
 
       HardAudio.play(displaySv, "A", true);
 
+      setProg(word, { stage: "done" });
       const gradeNames = { 1: "Again", 2: "Hard", 3: "Good", 4: "Easy" };
-      const hasMoreNew = session.wIdx + 1 < session.words.length;
+      const hasMoreNew = nextOpenWordIdx() >= 0;
 
       $("#hw-feedback").innerHTML = `
         <div class="hw-feedback ${recallOk && !gaveUp ? "ok" : "kind-miss"}">
@@ -1865,7 +2070,7 @@
 
       $("#play-rec").onclick = () => HardAudio.play(displaySv, "A", false);
       const nw = $("#btn-next-word");
-      if (nw) nw.onclick = () => { session.wIdx++; renderGuessStage(); };
+      if (nw) nw.onclick = goNextOpenWord;
       const fn = $("#btn-finish-new");
       if (fn) fn.onclick = renderSessionDone;
     }
@@ -1966,6 +2171,7 @@
     if (!session.isExtra) {
       state.cards[word.id] = updated;
     }
+    session.gradedIdx = session.idx;
     const ok = grade >= 2;
     recordZoneAnswer(ok);
     if (ok) {
@@ -2018,6 +2224,30 @@
     } else if (picked.task === "predict_last") {
       renderReviewPredictLast(word, picked.sent, barLabel, pct);
     }
+    mountReviewNav();
+  }
+
+  // Reviews: "Last word" opens the word before as a read-only sheet; coming back skips an item already graded
+  function mountReviewNav() {
+    const bar = $(".hw-sessbar");
+    if (!bar || !session || session.idx < 1) return;
+    bar.insertAdjacentHTML("afterend", `
+      <div class="hw-nav4 hw-nav-review" id="hw-nav4">
+        <button class="btn" id="nav-prev-word" type="button" title="See the word before this one, with all its sentences">⏮ Last word</button>
+      </div>`);
+    $("#nav-prev-word").onclick = () => {
+      const back = session.idx;
+      const prevWord = session.words[back - 1];
+      if (typeof Speech !== "undefined") Speech.stopAll();
+      renderWordSheet(prevWord, {
+        backLabel: "Back to review ▸",
+        onBack: () => {
+          if (!session) return renderHome();
+          if (session.gradedIdx === back) advanceReview();
+          else renderNextReviewItem();
+        }
+      });
+    };
   }
 
   function advanceReview() {
@@ -2536,6 +2766,106 @@
   }
 
   /* ======================== SESSION COMPLETE ======================== */
+  /* ======================== WORD SHEET & MY WORDS ======================== */
+  // One word on one page: the word card plus all its sentences with audio and the "why" notes
+  function renderWordSheet(word, opts) {
+    screen = "sheet";
+    const sents = word.sentences || [];
+    const list = opts.list || null;
+    const at = list ? list.findIndex(w => w.id === word.id) : -1;
+    app.innerHTML = `
+      <div class="fadein">
+        ${demoBadgeHtml()}
+        <div class="hw-sessbar">
+          <button class="btn hw-back-inline" id="sheet-back">${esc(opts.backLabel || "◀ Back")}</button>
+          ${list ? `<span class="chip">${at + 1} / ${list.length}</span>` : ""}
+        </div>
+        ${list ? `
+        <div class="hw-nav4 hw-nav-sheet">
+          <button class="btn" id="sheet-prev" type="button" ${at > 0 ? "" : "disabled"}>⏮ Last word</button>
+          <button class="btn" id="sheet-next" type="button" ${at >= 0 && at < list.length - 1 ? "" : "disabled"}>Next word ⏭</button>
+        </div>` : ""}
+        <div class="card hw-stage-card">
+          ${wordCardInnerHtml(word, "Word sheet")}
+          <h3 class="hw-sheet-h">Its ${sents.length} sentences</h3>
+          ${sents.map((s, i) => {
+            const tInfo = TYPE_MAP[s.type] || { name: s.type };
+            return `
+            <div class="hw-sheet-sent">
+              <div class="hw-type-pill">${esc(tInfo.name)}</div>
+              <div class="hw-sv-answer">
+                <span>${esc(s.sv)}</span>
+                <button class="speak" data-sheet-play="${i}" title="Hear sentence">🔊</button>
+              </div>
+              <div class="hw-small">“${esc(s.en)}”</div>
+              <details class="hw-sheet-why">
+                <summary>Why this word order</summary>
+                ${s.no_target_reason ? `<div class="hw-notarget">ℹ️ ${esc(s.no_target_reason)}</div>` : ""}
+                <div class="hw-explain">${esc(s.explain)}</div>
+                ${renderSlotDiagram(s)}
+              </details>
+            </div>`;
+          }).join("")}
+        </div>
+      </div>`;
+    bindWordCardVoices(word);
+    $$("[data-sheet-play]").forEach(b => {
+      b.onclick = () => HardAudio.play(sents[+b.dataset.sheetPlay].sv, +b.dataset.sheetPlay % 2 ? "B" : "A", false);
+    });
+    $("#sheet-back").onclick = () => {
+      if (typeof Speech !== "undefined") Speech.stopAll();
+      opts.onBack();
+    };
+    const open = j => {
+      if (typeof Speech !== "undefined") Speech.stopAll();
+      renderWordSheet(list[j], opts);
+      window.scrollTo(0, 0);
+    };
+    if (list) {
+      $("#sheet-prev").onclick = () => { if (at > 0) open(at - 1); };
+      $("#sheet-next").onclick = () => { if (at < list.length - 1) open(at + 1); };
+    }
+  }
+
+  // Every word with a card, newest first, so any word's sentences can be looked up later
+  function renderMyWords() {
+    screen = "mywords";
+    session = null;
+    const today = todayStr();
+    const words = playableWords
+      .filter(w => state.cards[w.id])
+      .sort((a, b) => String(state.cards[b.id].learnedDay || "").localeCompare(String(state.cards[a.id].learnedDay || "")) || (a.rank - b.rank));
+    const dayLabel = d => d === today ? "Today" : d === todayStr(-1) ? "Yesterday" : (d || "");
+    let lastDay = null;
+    app.innerHTML = `
+      <div class="fadein">
+        ${demoBadgeHtml()}
+        <div class="hw-sessbar">
+          <button class="btn hw-back-inline" id="mw-back">← Plan</button>
+          <span class="chip">📚 My words · ${words.length}</span>
+        </div>
+        <div class="card">
+          ${words.length ? words.map((w, i) => {
+            const d = state.cards[w.id].learnedDay || "";
+            const head = d !== lastDay ? `<div class="hw-mw-day">${esc(dayLabel(d))}</div>` : "";
+            lastDay = d;
+            return head + `
+              <button class="hw-mw-row" type="button" data-mw="${i}">
+                <span class="sv">${esc(shownForm(w))}</span>
+                <span class="en">${esc(w.en)}</span>
+              </button>`;
+          }).join("") : `<p class="hw-small">No words learned yet. Words show up here after their first card.</p>`}
+        </div>
+      </div>`;
+    $("#mw-back").onclick = renderHome;
+    $$("[data-mw]").forEach(b => {
+      b.onclick = () => {
+        renderWordSheet(words[+b.dataset.mw], { backLabel: "◀ My words", onBack: renderMyWords, list: words });
+        window.scrollTo(0, 0);
+      };
+    });
+  }
+
   function renderSessionDone() {
     screen = "done";
     const due = getDueReviews();
