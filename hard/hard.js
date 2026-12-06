@@ -1535,6 +1535,71 @@
     });
   }
 
+  /* Wrong-order feedback: find the first slot that differs from the answer and explain THAT rule,
+     instead of one fixed message. placedNorms = lower-cased chunk texts in the learner's order. */
+  const ORDINALS = ["1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "8th", "9th", "10th", "11th", "12th"];
+  function orderMissHint(sent, placedNorms) {
+    const ch = sent.chunks;
+    let i = 0;
+    while (i < ch.length && placedNorms[i] === ch[i].t.toLowerCase()) i++;
+    if (i >= ch.length) return "Almost — check the order once more.";
+    const q = t => "„<b>" + esc(t) + "</b>”";
+    const want = ch[i];
+    const w = q(want.t);
+    const gotChunk = ch.find(c => c.t.toLowerCase() === placedNorms[i]);
+    const prev = i > 0 ? ch[i - 1] : null;
+    const next = i + 1 < ch.length ? ch[i + 1] : null;
+    const cIdx = ch.findIndex(c => c.r === "C");
+    const inSub = cIdx >= 0 && i > cIdx;            // inside the att/om/när-clause
+    const conj = cIdx >= 0 ? q(ch[cIdx].t) : "";
+    let rule;
+    switch (want.r) {
+      case "V":
+        if (inSub) rule = "After " + conj + " the order is subject → inte/adverb → verb, so the verb " + w + " comes here.";
+        else if (i === 0) rule = "A yes/no question starts with the verb: " + w + " comes 1st.";
+        else if (i === 1) rule = "The verb that carries the tense, " + w + ", always stands in 2nd place (V2), whatever comes 1st.";
+        else rule = w + " is the verb that carries the tense; it comes right after the 1st-place part (V2).";
+        break;
+      case "S":
+        if (i === 0) rule = "Start with the subject " + w + ".";
+        else if (inSub && prev && prev.r === "C") rule = "Right after " + conj + " comes the subject " + w + ".";
+        else if (prev && prev.r === "V") rule = "The 1st place is taken, so the subject " + w + " moves to right after the verb " + q(prev.t) + ".";
+        else rule = "The subject " + w + " comes here.";
+        break;
+      case "A":
+        if (inSub) rule = "Inside the " + conj + "-clause, " + w + " comes BEFORE the verb (subject → inte → verb).";
+        else rule = w + " goes right after " + (prev ? q(prev.t) : "the verb") + (next ? ", before " + q(next.t) : "") +
+          ". Small words like inte, aldrig and ju come straight after the 2nd-place verb (or after the subject, when the subject follows the verb).";
+        break;
+      case "v":
+        rule = w + " is the second verb (supine or infinitive): it comes after the 2nd-place verb" +
+          (ch.some(c => c.r === "A") ? " and after words like inte/aldrig" : "") + ".";
+        break;
+      case "P":
+        rule = "The particle " + w + " sticks right after its verb" + (prev ? " " + q(prev.t) : "") + ".";
+        break;
+      case "O":
+        rule = i === 0 ? "This pattern puts the object first: " + w + " starts the sentence, then the verb (V2)."
+                       : "The object " + w + " comes here, after the verbs.";
+        break;
+      case "F":
+        rule = "This pattern starts with " + w + "; the verb follows straight after it (V2).";
+        break;
+      case "C":
+        rule = w + " starts the second clause.";
+        break;
+      case "Q":
+        rule = "A question word like " + w + " comes 1st, then the verb.";
+        break;
+      default:
+        rule = w + " belongs in " + (ORDINALS[i] || (i + 1) + "th") + " place." +
+          (i >= ch.length - 2 ? " Time and place phrases usually come last." : "");
+    }
+    const where = "<b>" + (ORDINALS[i] || (i + 1) + "th") + " place:</b> you have " +
+      (gotChunk ? q(gotChunk.t) : "another tile") + ", but " + w + " belongs here.";
+    return where + " " + rule;
+  }
+
   function wireChunkBuilder(cfg) {
     const sent = cfg.sent;
     const expectedNorm = sent.chunks.map(c => c.t.toLowerCase()).join(" ");
@@ -1673,7 +1738,11 @@
         area.classList.add("show-roles");
         const leg = $("#role-legend");
         if (leg) leg.style.display = "flex";
-        fb.innerHTML = `<div class="hw-feedback kind-miss">Not quite yet — role colours are now shown to help you spot <b>V (Verb 2nd)</b>. Adjust the tiles and check again, or tap <b>Visa</b>.</div>`;
+        const placedNorms = $$(".hw-tile", slots).map(t => t.dataset.norm);
+        const extra = wrongTries >= 2 && sent.explain
+          ? `<div class="hw-small" style="margin-top:8px">💡 ${esc(sent.explain)}</div>` : "";
+        fb.innerHTML = `<div class="hw-feedback kind-miss">Not quite yet. ${orderMissHint(sent, placedNorms)}${extra}
+          <div class="hw-small" style="margin-top:8px">Role colours are on now. Fix it and check again, or tap <b>Visa</b>.</div></div>`;
       }
     };
   }
