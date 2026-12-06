@@ -1,0 +1,1711 @@
+[
+  {
+    "id": "hw0084",
+    "rank": 293,
+    "lemma": "möjlig",
+    "pos": "adjective",
+    "cefr": "A1",
+    "en": "possible / feasible",
+    "en_more": [
+      "potential",
+      "if possible (om möjligt)"
+    ],
+    "forms": {
+      "adj": {
+        "utr": "möjlig",
+        "neu": "möjligt",
+        "pl_def": "möjliga",
+        "comp": "mer möjlig",
+        "sup": "mest möjlig"
+      }
+    },
+    "why_hard": "No English look-alike, and the neuter form 'möjligt' appears everywhere in everyday phrases like 'Det är möjligt' (It's possible) and 'så snart som möjligt' (ASAP).",
+    "hook": "Root of 'möjlighet' (possibility): 'möjlig' = 'possible'.",
+    "false_friend": null,
+    "sound": {
+      "trap": null,
+      "tip": "Say 'MÖJ-lig' with a soft 'j' like 'y'; the final 'g' is often quiet in 'möjligt' ('MÖJ-lit').",
+      "accent": 2
+    },
+    "sentences": [
+      {
+        "type": "subject_first",
+        "sv": "Det är möjligt att boka biljetter online.",
+        "en": "It is possible to book tickets online.",
+        "chunks": [
+          { "t": "Det", "r": "S" },
+          { "t": "är", "r": "V" },
+          { "t": "möjligt", "r": "X" },
+          { "t": "att boka biljetter online", "r": "X" }
+        ],
+        "end": ".",
+        "target": "möjligt",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Subject 'Det' is 1st, verb 'är' is 2nd (V2), and 'möjligt' takes '-t' to match neuter 'Det'."
+      },
+      {
+        "type": "object_first",
+        "sv": "En möjlig lösning har vi redan hittat.",
+        "en": "We have already found a possible solution.",
+        "chunks": [
+          { "t": "En möjlig lösning", "r": "O" },
+          { "t": "har", "r": "V" },
+          { "t": "vi", "r": "S" },
+          { "t": "redan", "r": "A" },
+          { "t": "hittat", "r": "v" }
+        ],
+        "end": ".",
+        "target": "möjlig",
+        "no_target_reason": null,
+        "tense": "perfect",
+        "explain": "Object 'En möjlig lösning' (en-gender) fronts to 1st place, so V2 keeps 'har' 2nd and pushes 'vi' to 3rd."
+      },
+      {
+        "type": "question",
+        "sv": "Är det möjligt att byta tid på fredag?",
+        "en": "Is it possible to change the time on Friday?",
+        "chunks": [
+          { "t": "Är", "r": "V" },
+          { "t": "det", "r": "S" },
+          { "t": "möjligt", "r": "X" },
+          { "t": "att byta tid på fredag", "r": "X" }
+        ],
+        "end": "?",
+        "target": "möjligt",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Yes/no question opens with verb 'Är' then subject 'det', followed by neuter 'möjligt'."
+      },
+      {
+        "type": "past",
+        "sv": "Vi provade alla möjliga vägar till sjön.",
+        "en": "We tried all possible paths to the lake.",
+        "chunks": [
+          { "t": "Vi", "r": "S" },
+          { "t": "provade", "r": "V" },
+          { "t": "alla möjliga vägar", "r": "O" },
+          { "t": "till sjön", "r": "X" }
+        ],
+        "end": ".",
+        "target": "möjliga",
+        "no_target_reason": null,
+        "tense": "past",
+        "explain": "Past verb 'provade' is 2nd (V2) after 'Vi'; 'möjliga' takes '-a' to agree with plural 'vägar'."
+      },
+      {
+        "type": "perfect",
+        "sv": "Det har inte varit möjligt att nå honom.",
+        "en": "It has not been possible to reach him.",
+        "chunks": [
+          { "t": "Det", "r": "S" },
+          { "t": "har", "r": "V" },
+          { "t": "inte", "r": "A" },
+          { "t": "varit", "r": "v" },
+          { "t": "möjligt", "r": "X" },
+          { "t": "att nå honom", "r": "X" }
+        ],
+        "end": ".",
+        "target": "möjligt",
+        "no_target_reason": null,
+        "tense": "perfect",
+        "explain": "Perfect tense pairs 'har' (2nd place) with supine 'varit', with 'inte' tucked between them."
+      },
+      {
+        "type": "future",
+        "sv": "Jag ska svara så snart som möjligt.",
+        "en": "I will reply as soon as possible.",
+        "chunks": [
+          { "t": "Jag", "r": "S" },
+          { "t": "ska", "r": "V" },
+          { "t": "svara", "r": "v" },
+          { "t": "så snart som möjligt", "r": "X" }
+        ],
+        "end": ".",
+        "target": "möjligt",
+        "no_target_reason": null,
+        "tense": "future",
+        "explain": "Future plan uses 'ska' (2nd place) + infinitive 'svara', ending with the fixed phrase 'så snart som möjligt'."
+      },
+      {
+        "type": "bisats_neg",
+        "sv": "Hon tror att det inte är möjligt i år.",
+        "en": "She thinks that it is not possible this year.",
+        "chunks": [
+          { "t": "Hon", "r": "S" },
+          { "t": "tror", "r": "V" },
+          { "t": "att", "r": "C" },
+          { "t": "det", "r": "S" },
+          { "t": "inte", "r": "A" },
+          { "t": "är", "r": "V" },
+          { "t": "möjligt i år", "r": "X" }
+        ],
+        "end": ".",
+        "target": "möjligt",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Main clause is V2 ('Hon tror'). After 'att', BIFF order places 'inte' before verb 'är'."
+      }
+    ]
+  },
+  {
+    "id": "hw0085",
+    "rank": 297,
+    "lemma": "endast",
+    "pos": "adverb",
+    "cefr": "A1",
+    "en": "only / solely / merely",
+    "en_more": [
+      "exclusively"
+    ],
+    "forms": {},
+    "why_hard": "The formal written cousin of 'bara' ('only'). You see it constantly on Swedish signs ('Endast kort', 'Endast för personal') and in news articles.",
+    "hook": "Starts with 'en' (one) → 'endast' = 'ONLY one / solely'.",
+    "false_friend": null,
+    "sound": {
+      "trap": null,
+      "tip": "Short 'e' before 'nd', stress on the first syllable: 'EN-dast'.",
+      "accent": 2
+    },
+    "sentences": [
+      {
+        "type": "subject_first",
+        "sv": "Butiken tar endast kort som betalning.",
+        "en": "The store accepts only cards as payment.",
+        "chunks": [
+          { "t": "Butiken", "r": "S" },
+          { "t": "tar", "r": "V" },
+          { "t": "endast", "r": "A" },
+          { "t": "kort som betalning", "r": "O" }
+        ],
+        "end": ".",
+        "target": "endast",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Subject 'Butiken' is 1st, verb 'tar' is 2nd (V2), and formal adverb 'endast' ('only') modifies 'kort'."
+      },
+      {
+        "type": "object_first",
+        "sv": "Endast med biljett kommer man in här.",
+        "en": "You can only get in here with a ticket.",
+        "chunks": [
+          { "t": "Endast med biljett", "r": "F" },
+          { "t": "kommer", "r": "V" },
+          { "t": "man", "r": "S" },
+          { "t": "in", "r": "P" },
+          { "t": "här", "r": "X" }
+        ],
+        "end": ".",
+        "target": "Endast",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Prepositional phrase 'Endast med biljett' fronts to 1st place (F), so V2 keeps 'kommer' 2nd and 'man' 3rd."
+      },
+      {
+        "type": "question",
+        "sv": "Gäller rabatten endast för studenter?",
+        "en": "Does the discount apply only to students?",
+        "chunks": [
+          { "t": "Gäller", "r": "V" },
+          { "t": "rabatten", "r": "S" },
+          { "t": "endast för studenter", "r": "X" }
+        ],
+        "end": "?",
+        "target": "endast",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Yes/no question opens with verb 'Gäller' then subject 'rabatten', followed by 'endast för studenter'."
+      },
+      {
+        "type": "past",
+        "sv": "Mötet varade endast tjugo minuter i går.",
+        "en": "The meeting lasted only twenty minutes yesterday.",
+        "chunks": [
+          { "t": "Mötet", "r": "S" },
+          { "t": "varade", "r": "V" },
+          { "t": "endast tjugo minuter", "r": "X" },
+          { "t": "i går", "r": "X" }
+        ],
+        "end": ".",
+        "target": "endast",
+        "no_target_reason": null,
+        "tense": "past",
+        "explain": "Past verb 'varade' sits in 2nd place (V2) after 'Mötet', followed by 'endast tjugo minuter'."
+      },
+      {
+        "type": "perfect",
+        "sv": "Hon har endast bott här i tre månader.",
+        "en": "She has only lived here for three months.",
+        "chunks": [
+          { "t": "Hon", "r": "S" },
+          { "t": "har", "r": "V" },
+          { "t": "endast", "r": "A" },
+          { "t": "bott", "r": "v" },
+          { "t": "här i tre månader", "r": "X" }
+        ],
+        "end": ".",
+        "target": "endast",
+        "no_target_reason": null,
+        "tense": "perfect",
+        "explain": "Perfect tense pairs 'har' (2nd place) with supine 'bott', with 'endast' tucked between them."
+      },
+      {
+        "type": "future",
+        "sv": "Vi ska endast bjuda in närmaste familjen.",
+        "en": "We will invite only the closest family.",
+        "chunks": [
+          { "t": "Vi", "r": "S" },
+          { "t": "ska", "r": "V" },
+          { "t": "endast", "r": "A" },
+          { "t": "bjuda", "r": "v" },
+          { "t": "in", "r": "P" },
+          { "t": "närmaste familjen", "r": "O" }
+        ],
+        "end": ".",
+        "target": "endast",
+        "no_target_reason": null,
+        "tense": "future",
+        "explain": "Future plan puts 'ska' in 2nd place (V2), followed by 'endast' and particle verb 'bjuda in'."
+      },
+      {
+        "type": "bisats_neg",
+        "sv": "Chefen säger att mötet inte gäller endast oss.",
+        "en": "The boss says that the meeting does not apply only to us.",
+        "chunks": [
+          { "t": "Chefen", "r": "S" },
+          { "t": "säger", "r": "V" },
+          { "t": "att", "r": "C" },
+          { "t": "mötet", "r": "S" },
+          { "t": "inte", "r": "A" },
+          { "t": "gäller", "r": "V" },
+          { "t": "endast oss", "r": "O" }
+        ],
+        "end": ".",
+        "target": "endast",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Main clause is V2 ('Chefen säger'). After 'att', BIFF order puts 'inte' before verb 'gäller'."
+      }
+    ]
+  },
+  {
+    "id": "hw0086",
+    "rank": 299,
+    "lemma": "vidare",
+    "pos": "adverb",
+    "cefr": "A1",
+    "en": "further / on / onward",
+    "en_more": [
+      "move on (gå vidare)",
+      "and so on (och så vidare)",
+      "not particularly (inte vidare)"
+    ],
+    "forms": {},
+    "why_hard": "Literally 'wider / further', used in essential everyday expressions: 'gå vidare' (move on), 'läsa vidare' (keep reading), 'och så vidare' (and so on), and 'inte så vidare bra' (not very good).",
+    "hook": "'vid' (wide) + '-are' (-er) = wider/further → 'onward / move on'.",
+    "false_friend": null,
+    "sound": {
+      "trap": null,
+      "tip": "Long 'i' (like 'ee' in 'see') in the first syllable: 'VEE-da-re'.",
+      "accent": 2
+    },
+    "sentences": [
+      {
+        "type": "subject_first",
+        "sv": "Vi går vidare till nästa fråga nu.",
+        "en": "We are moving on to the next question now.",
+        "chunks": [
+          { "t": "Vi", "r": "S" },
+          { "t": "går", "r": "V" },
+          { "t": "vidare", "r": "P" },
+          { "t": "till nästa fråga nu", "r": "X" }
+        ],
+        "end": ".",
+        "target": "vidare",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Subject 'Vi' is 1st, verb 'går' is 2nd (V2), and particle 'vidare' makes 'gå vidare' ('move on')."
+      },
+      {
+        "type": "object_first",
+        "sv": "Efter lunchen kör vi vidare mot norr.",
+        "en": "After lunch we drive on toward the north.",
+        "chunks": [
+          { "t": "Efter lunchen", "r": "F" },
+          { "t": "kör", "r": "V" },
+          { "t": "vi", "r": "S" },
+          { "t": "vidare", "r": "P" },
+          { "t": "mot norr", "r": "X" }
+        ],
+        "end": ".",
+        "target": "vidare",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Time phrase 'Efter lunchen' takes 1st place (F), V2 keeps 'kör' 2nd and 'vi' 3rd, then 'vidare' ('onward')."
+      },
+      {
+        "type": "question",
+        "sv": "Ska du läsa vidare på universitetet?",
+        "en": "Are you going to continue studying at university?",
+        "chunks": [
+          { "t": "Ska", "r": "V" },
+          { "t": "du", "r": "S" },
+          { "t": "läsa", "r": "v" },
+          { "t": "vidare", "r": "P" },
+          { "t": "på universitetet", "r": "X" }
+        ],
+        "end": "?",
+        "target": "vidare",
+        "no_target_reason": null,
+        "tense": "future",
+        "explain": "Yes/no question opens with 'Ska' then subject 'du'; 'läsa vidare' means 'continue studying'."
+      },
+      {
+        "type": "past",
+        "sv": "Hon skickade vidare mejlet till hela gruppen.",
+        "en": "She forwarded the email to the whole group.",
+        "chunks": [
+          { "t": "Hon", "r": "S" },
+          { "t": "skickade", "r": "V" },
+          { "t": "vidare", "r": "P" },
+          { "t": "mejlet", "r": "O" },
+          { "t": "till hela gruppen", "r": "X" }
+        ],
+        "end": ".",
+        "target": "vidare",
+        "no_target_reason": null,
+        "tense": "past",
+        "explain": "Past verb 'skickade' is 2nd (V2) after 'Hon', and 'skicka vidare' means 'forward / pass on'."
+      },
+      {
+        "type": "perfect",
+        "sv": "Laget har gått vidare till finalen.",
+        "en": "The team has advanced to the final.",
+        "chunks": [
+          { "t": "Laget", "r": "S" },
+          { "t": "har", "r": "V" },
+          { "t": "gått", "r": "v" },
+          { "t": "vidare", "r": "P" },
+          { "t": "till finalen", "r": "X" }
+        ],
+        "end": ".",
+        "target": "vidare",
+        "no_target_reason": null,
+        "tense": "perfect",
+        "explain": "Perfect tense pairs 'har' (2nd place) with supine 'gått', followed by 'vidare' ('advanced / moved on')."
+      },
+      {
+        "type": "future",
+        "sv": "Vi ska prata vidare om planen i morgon.",
+        "en": "We will talk further about the plan tomorrow.",
+        "chunks": [
+          { "t": "Vi", "r": "S" },
+          { "t": "ska", "r": "V" },
+          { "t": "prata", "r": "v" },
+          { "t": "vidare", "r": "P" },
+          { "t": "om planen i morgon", "r": "X" }
+        ],
+        "end": ".",
+        "target": "vidare",
+        "no_target_reason": null,
+        "tense": "future",
+        "explain": "Future plan uses 'ska' (2nd place) + infinitive 'prata' + 'vidare' ('talk further')."
+      },
+      {
+        "type": "bisats_neg",
+        "sv": "Han tycker att filmen inte är så vidare bra.",
+        "en": "He thinks that the movie is not particularly good.",
+        "chunks": [
+          { "t": "Han", "r": "S" },
+          { "t": "tycker", "r": "V" },
+          { "t": "att", "r": "C" },
+          { "t": "filmen", "r": "S" },
+          { "t": "inte", "r": "A" },
+          { "t": "är", "r": "V" },
+          { "t": "så vidare bra", "r": "X" }
+        ],
+        "end": ".",
+        "target": "vidare",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Main clause is V2 ('Han tycker'). After 'att', BIFF order puts 'inte' before 'är'; 'inte så vidare' here means 'not particularly'."
+      }
+    ]
+  },
+  {
+    "id": "hw0087",
+    "rank": 300,
+    "lemma": "ganska",
+    "pos": "adverb",
+    "cefr": "A1",
+    "en": "quite / rather / fairly",
+    "en_more": [
+      "pretty (good, cold)"
+    ],
+    "forms": {},
+    "why_hard": "No English look-alike, and one of the most frequent understatement words in Swedish — 'ganska bra' often means 'really quite good'!",
+    "hook": "Swedes love understatement: 'ganska' = 'quite / pretty' (Ganska gott = pretty tasty!).",
+    "false_friend": null,
+    "sound": {
+      "trap": null,
+      "tip": "Short 'a' in both syllables, stress on the first: 'GAN-ska'.",
+      "accent": 2
+    },
+    "sentences": [
+      {
+        "type": "subject_first",
+        "sv": "Vattnet i sjön är ganska kallt.",
+        "en": "The water in the lake is fairly cold.",
+        "chunks": [
+          { "t": "Vattnet i sjön", "r": "S" },
+          { "t": "är", "r": "V" },
+          { "t": "ganska kallt", "r": "X" }
+        ],
+        "end": ".",
+        "target": "ganska",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Subject 'Vattnet i sjön' is 1st, verb 'är' is 2nd (V2), and 'ganska' softens 'kallt' to 'fairly cold'."
+      },
+      {
+        "type": "object_first",
+        "sv": "Ganska mycket tid sparar vi med tåget.",
+        "en": "We save quite a lot of time with the train.",
+        "chunks": [
+          { "t": "Ganska mycket tid", "r": "O" },
+          { "t": "sparar", "r": "V" },
+          { "t": "vi", "r": "S" },
+          { "t": "med tåget", "r": "X" }
+        ],
+        "end": ".",
+        "target": "Ganska",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Object 'Ganska mycket tid' fronts to 1st place, so V2 keeps verb 'sparar' 2nd and pushes subject 'vi' to 3rd."
+      },
+      {
+        "type": "question",
+        "sv": "Är det ganska dyrt att bo i Stockholm?",
+        "en": "Is it fairly expensive to live in Stockholm?",
+        "chunks": [
+          { "t": "Är", "r": "V" },
+          { "t": "det", "r": "S" },
+          { "t": "ganska dyrt", "r": "X" },
+          { "t": "att bo i Stockholm", "r": "X" }
+        ],
+        "end": "?",
+        "target": "ganska",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Yes/no question opens with verb 'Är' then subject 'det', followed by 'ganska dyrt'."
+      },
+      {
+        "type": "past",
+        "sv": "Resan gick ganska fort i går kväll.",
+        "en": "The trip went quite fast last night.",
+        "chunks": [
+          { "t": "Resan", "r": "S" },
+          { "t": "gick", "r": "V" },
+          { "t": "ganska fort", "r": "X" },
+          { "t": "i går kväll", "r": "X" }
+        ],
+        "end": ".",
+        "target": "ganska",
+        "no_target_reason": null,
+        "tense": "past",
+        "explain": "Past verb 'gick' sits in 2nd place (V2) after 'Resan', followed by 'ganska fort'."
+      },
+      {
+        "type": "perfect",
+        "sv": "Det har varit ganska lugnt på jobbet.",
+        "en": "It has been pretty quiet at work.",
+        "chunks": [
+          { "t": "Det", "r": "S" },
+          { "t": "har", "r": "V" },
+          { "t": "varit", "r": "v" },
+          { "t": "ganska lugnt", "r": "X" },
+          { "t": "på jobbet", "r": "X" }
+        ],
+        "end": ".",
+        "target": "ganska",
+        "no_target_reason": null,
+        "tense": "perfect",
+        "explain": "Perfect tense pairs 'har' (2nd place) with supine 'varit', followed by 'ganska lugnt'."
+      },
+      {
+        "type": "future",
+        "sv": "Det kommer att bli ganska varmt i morgon.",
+        "en": "It is going to be fairly warm tomorrow.",
+        "chunks": [
+          { "t": "Det", "r": "S" },
+          { "t": "kommer", "r": "V" },
+          { "t": "att bli", "r": "v" },
+          { "t": "ganska varmt", "r": "X" },
+          { "t": "i morgon", "r": "X" }
+        ],
+        "end": ".",
+        "target": "ganska",
+        "no_target_reason": null,
+        "tense": "future",
+        "explain": "Future weather prediction uses 'kommer' (2nd place) + 'att bli' + 'ganska varmt'."
+      },
+      {
+        "type": "bisats_neg",
+        "sv": "Sofia säger att hon inte hinner fast det är ganska nära.",
+        "en": "Sofia says that she doesn't have time even though it is fairly close.",
+        "chunks": [
+          { "t": "Sofia", "r": "S", "pn": true },
+          { "t": "säger", "r": "V" },
+          { "t": "att", "r": "C" },
+          { "t": "hon", "r": "S" },
+          { "t": "inte", "r": "A" },
+          { "t": "hinner", "r": "V" },
+          { "t": "fast det är ganska nära", "r": "X" }
+        ],
+        "end": ".",
+        "target": "ganska",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Main clause is V2 ('Sofia säger'). After 'att', BIFF order puts 'inte' before verb 'hinner'."
+      }
+    ]
+  },
+  {
+    "id": "hw0088",
+    "rank": 302,
+    "lemma": "varenda",
+    "pos": "det",
+    "cefr": "A1",
+    "en": "every single",
+    "en_more": [
+      "each and every"
+    ],
+    "forms": {},
+    "why_hard": "Emphatic form of 'varje' ('every'): 'varenda' for en-nouns and 'vartenda' for ett-nouns. Always takes a singular indefinite noun ('varenda dag', not 'dagar').",
+    "hook": "'var' (every) + 'enda' (single) = 'every single' (en: varenda / ett: vartenda).",
+    "false_friend": null,
+    "sound": {
+      "trap": null,
+      "tip": "Stress falls on '-en-': 'var-EN-da' (short 'e' before 'nd').",
+      "accent": 2
+    },
+    "sentences": [
+      {
+        "type": "subject_first",
+        "sv": "Han dricker kaffe varenda morgon.",
+        "en": "He drinks coffee every single morning.",
+        "chunks": [
+          { "t": "Han", "r": "S" },
+          { "t": "dricker", "r": "V" },
+          { "t": "kaffe", "r": "O" },
+          { "t": "varenda morgon", "r": "X" }
+        ],
+        "end": ".",
+        "target": "varenda",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Subject 'Han' is 1st, verb 'dricker' is 2nd (V2), and 'varenda' pairs with singular en-noun 'morgon'."
+      },
+      {
+        "type": "object_first",
+        "sv": "Varenda sida läste jag med stort intresse.",
+        "en": "I read every single page with great interest.",
+        "chunks": [
+          { "t": "Varenda sida", "r": "O" },
+          { "t": "läste", "r": "V" },
+          { "t": "jag", "r": "S" },
+          { "t": "med stort intresse", "r": "X" }
+        ],
+        "end": ".",
+        "target": "Varenda",
+        "no_target_reason": null,
+        "tense": "past",
+        "explain": "Object 'Varenda sida' fronts to 1st place for emphasis, so V2 keeps past verb 'läste' 2nd and 'jag' 3rd."
+      },
+      {
+        "type": "question",
+        "sv": "Behöver du verkligen spara vartenda kvitto?",
+        "en": "Do you really need to save every single receipt?",
+        "chunks": [
+          { "t": "Behöver", "r": "V" },
+          { "t": "du", "r": "S" },
+          { "t": "verkligen", "r": "A" },
+          { "t": "spara", "r": "v" },
+          { "t": "vartenda kvitto", "r": "O" }
+        ],
+        "end": "?",
+        "target": "vartenda",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Yes/no question opens with 'Behöver' then 'du'; ett-noun 'kvitto' takes the neuter form 'vartenda'."
+      },
+      {
+        "type": "past",
+        "sv": "Det regnade varenda dag under semestern.",
+        "en": "It rained every single day during the vacation.",
+        "chunks": [
+          { "t": "Det", "r": "S" },
+          { "t": "regnade", "r": "V" },
+          { "t": "varenda dag", "r": "X" },
+          { "t": "under semestern", "r": "X" }
+        ],
+        "end": ".",
+        "target": "varenda",
+        "no_target_reason": null,
+        "tense": "past",
+        "explain": "Past verb 'regnade' sits in 2nd place (V2) after 'Det', followed by 'varenda dag'."
+      },
+      {
+        "type": "perfect",
+        "sv": "Hon har svarat på varenda fråga rätt.",
+        "en": "She has answered every single question right.",
+        "chunks": [
+          { "t": "Hon", "r": "S" },
+          { "t": "har", "r": "V" },
+          { "t": "svarat", "r": "v" },
+          { "t": "på varenda fråga rätt", "r": "X" }
+        ],
+        "end": ".",
+        "target": "varenda",
+        "no_target_reason": null,
+        "tense": "perfect",
+        "explain": "Perfect tense pairs 'har' (2nd place) with supine 'svarat', followed by 'på varenda fråga'."
+      },
+      {
+        "type": "future",
+        "sv": "Vi ska städa vartenda rum före helgen.",
+        "en": "We will clean every single room before the weekend.",
+        "chunks": [
+          { "t": "Vi", "r": "S" },
+          { "t": "ska", "r": "V" },
+          { "t": "städa", "r": "v" },
+          { "t": "vartenda rum", "r": "O" },
+          { "t": "före helgen", "r": "X" }
+        ],
+        "end": ".",
+        "target": "vartenda",
+        "no_target_reason": null,
+        "tense": "future",
+        "explain": "Future plan uses 'ska' (2nd place) + infinitive 'städa'; neuter 'rum' takes 'vartenda'."
+      },
+      {
+        "type": "bisats_neg",
+        "sv": "Läraren säger att man inte behöver kunna vartenda ord.",
+        "en": "The teacher says that you don't need to know every single word.",
+        "chunks": [
+          { "t": "Läraren", "r": "S" },
+          { "t": "säger", "r": "V" },
+          { "t": "att", "r": "C" },
+          { "t": "man", "r": "S" },
+          { "t": "inte", "r": "A" },
+          { "t": "behöver", "r": "V" },
+          { "t": "kunna", "r": "v" },
+          { "t": "vartenda ord", "r": "O" }
+        ],
+        "end": ".",
+        "target": "vartenda",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Main clause is V2 ('Läraren säger'). After 'att', BIFF order puts 'inte' before 'behöver'; ett-noun 'ord' takes 'vartenda'."
+      }
+    ]
+  },
+  {
+    "id": "hw0089",
+    "rank": 303,
+    "lemma": "istället",
+    "pos": "adverb",
+    "cefr": "A1",
+    "en": "instead",
+    "en_more": [
+      "instead of (istället för)"
+    ],
+    "forms": {},
+    "why_hard": "Literally 'in the place' ('i stället' — also written as two words). At the start of a sentence it triggers V2 inversion; with 'för' it means 'instead of'.",
+    "hook": "'i' (in) + 'stället' (the place/stead) = 'in stead' → 'instead'.",
+    "false_friend": null,
+    "sound": {
+      "trap": null,
+      "tip": "Stress falls on '-ställ-' with a short 'ä' before double 'll': 'i-STÄL-let'.",
+      "accent": 2
+    },
+    "sentences": [
+      {
+        "type": "subject_first",
+        "sv": "Jag tar te istället för kaffe.",
+        "en": "I'll have tea instead of coffee.",
+        "chunks": [
+          { "t": "Jag", "r": "S" },
+          { "t": "tar", "r": "V" },
+          { "t": "te", "r": "O" },
+          { "t": "istället för kaffe", "r": "X" }
+        ],
+        "end": ".",
+        "target": "istället",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Subject 'Jag' is 1st, verb 'tar' is 2nd (V2), and 'istället för' means 'instead of'."
+      },
+      {
+        "type": "object_first",
+        "sv": "Istället tar vi bussen hem i kväll.",
+        "en": "Instead, we'll take the bus home tonight.",
+        "chunks": [
+          { "t": "Istället", "r": "F" },
+          { "t": "tar", "r": "V" },
+          { "t": "vi", "r": "S" },
+          { "t": "bussen hem i kväll", "r": "O" }
+        ],
+        "end": ".",
+        "target": "Istället",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Adverb 'Istället' takes 1st place (F), so V2 keeps verb 'tar' 2nd and pushes subject 'vi' to 3rd."
+      },
+      {
+        "type": "question",
+        "sv": "Kan du komma på torsdag istället?",
+        "en": "Can you come on Thursday instead?",
+        "chunks": [
+          { "t": "Kan", "r": "V" },
+          { "t": "du", "r": "S" },
+          { "t": "komma", "r": "v" },
+          { "t": "på torsdag istället", "r": "X" }
+        ],
+        "end": "?",
+        "target": "istället",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Yes/no question opens with 'Kan' then subject 'du', with 'istället' naturally placed at the end."
+      },
+      {
+        "type": "past",
+        "sv": "Hon cyklade till jobbet istället för att köra.",
+        "en": "She cycled to work instead of driving.",
+        "chunks": [
+          { "t": "Hon", "r": "S" },
+          { "t": "cyklade", "r": "V" },
+          { "t": "till jobbet", "r": "X" },
+          { "t": "istället för att köra", "r": "X" }
+        ],
+        "end": ".",
+        "target": "istället",
+        "no_target_reason": null,
+        "tense": "past",
+        "explain": "Past verb 'cyklade' sits in 2nd place (V2) after 'Hon'; Swedish uses 'istället för att' + infinitive for 'instead of -ing'."
+      },
+      {
+        "type": "perfect",
+        "sv": "Vi har lagat soppa istället för pasta.",
+        "en": "We have made soup instead of pasta.",
+        "chunks": [
+          { "t": "Vi", "r": "S" },
+          { "t": "har", "r": "V" },
+          { "t": "lagat", "r": "v" },
+          { "t": "soppa", "r": "O" },
+          { "t": "istället för pasta", "r": "X" }
+        ],
+        "end": ".",
+        "target": "istället",
+        "no_target_reason": null,
+        "tense": "perfect",
+        "explain": "Perfect tense pairs 'har' (2nd place) with supine 'lagat', followed by 'istället för pasta'."
+      },
+      {
+        "type": "future",
+        "sv": "Jag ska vila hemma istället i helgen.",
+        "en": "I will rest at home instead this weekend.",
+        "chunks": [
+          { "t": "Jag", "r": "S" },
+          { "t": "ska", "r": "V" },
+          { "t": "vila", "r": "v" },
+          { "t": "hemma istället i helgen", "r": "X" }
+        ],
+        "end": ".",
+        "target": "istället",
+        "no_target_reason": null,
+        "tense": "future",
+        "explain": "Future plan uses 'ska' (2nd place) + infinitive 'vila', followed by 'hemma istället'."
+      },
+      {
+        "type": "bisats_neg",
+        "sv": "Erik säger att han inte vill åka bil utan gå istället.",
+        "en": "Erik says that he doesn't want to drive but walk instead.",
+        "chunks": [
+          { "t": "Erik", "r": "S", "pn": true },
+          { "t": "säger", "r": "V" },
+          { "t": "att", "r": "C" },
+          { "t": "han", "r": "S" },
+          { "t": "inte", "r": "A" },
+          { "t": "vill", "r": "V" },
+          { "t": "åka bil utan gå istället", "r": "X" }
+        ],
+        "end": ".",
+        "target": "istället",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Main clause is V2 ('Erik säger'). After 'att', BIFF order puts 'inte' before modal 'vill'."
+      }
+    ]
+  },
+  {
+    "id": "hw0090",
+    "rank": 306,
+    "lemma": "heller",
+    "pos": "adverb",
+    "cefr": "A1",
+    "en": "either / neither",
+    "en_more": [
+      "me neither (inte jag heller)",
+      "nor (och inte ... heller)"
+    ],
+    "forms": {},
+    "why_hard": "ONLY used in negative sentences! Where positive sentences use 'också' ('also'), negative sentences MUST switch to 'inte ... heller' ('not ... either').",
+    "hook": "Positive = 'också' (too); Negative = 'inte heller' (not either — never 'inte också'!).",
+    "false_friend": null,
+    "sound": {
+      "trap": null,
+      "tip": "Short 'e' before double 'll': 'HEL-ler'.",
+      "accent": 1
+    },
+    "sentences": [
+      {
+        "type": "subject_first",
+        "sv": "Jag dricker inte kaffe heller.",
+        "en": "I don't drink coffee either.",
+        "chunks": [
+          { "t": "Jag", "r": "S" },
+          { "t": "dricker", "r": "V" },
+          { "t": "inte", "r": "A" },
+          { "t": "kaffe", "r": "O" },
+          { "t": "heller", "r": "A" }
+        ],
+        "end": ".",
+        "target": "heller",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Subject 'Jag' is 1st, verb 'dricker' is 2nd (V2), 'inte' negates it, and 'heller' at the end means 'either'."
+      },
+      {
+        "type": "object_first",
+        "sv": "Inte heller i morgon hinner vi ses.",
+        "en": "We don't have time to meet tomorrow either.",
+        "chunks": [
+          { "t": "Inte heller i morgon", "r": "F" },
+          { "t": "hinner", "r": "V" },
+          { "t": "vi", "r": "S" },
+          { "t": "ses", "r": "v" }
+        ],
+        "end": ".",
+        "target": "heller",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Negative time phrase 'Inte heller i morgon' takes 1st place (F), so V2 keeps 'hinner' 2nd and 'vi' 3rd."
+      },
+      {
+        "type": "question",
+        "sv": "Kan du inte heller komma på lördag?",
+        "en": "Can't you come on Saturday either?",
+        "chunks": [
+          { "t": "Kan", "r": "V" },
+          { "t": "du", "r": "S" },
+          { "t": "inte heller", "r": "A" },
+          { "t": "komma", "r": "v" },
+          { "t": "på lördag", "r": "X" }
+        ],
+        "end": "?",
+        "target": "heller",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Negative yes/no question opens with 'Kan' then subject 'du', followed by 'inte heller' ('not either')."
+      },
+      {
+        "type": "past",
+        "sv": "Hon såg inte bussen heller i går.",
+        "en": "She didn't see the bus yesterday either.",
+        "chunks": [
+          { "t": "Hon", "r": "S" },
+          { "t": "såg", "r": "V" },
+          { "t": "inte", "r": "A" },
+          { "t": "bussen", "r": "O" },
+          { "t": "heller i går", "r": "X" }
+        ],
+        "end": ".",
+        "target": "heller",
+        "no_target_reason": null,
+        "tense": "past",
+        "explain": "Past verb 'såg' sits in 2nd place (V2) after 'Hon', with 'inte ... heller' meaning 'not ... either'."
+      },
+      {
+        "type": "perfect",
+        "sv": "Vi har inte heller hört något från honom.",
+        "en": "We haven't heard anything from him either.",
+        "chunks": [
+          { "t": "Vi", "r": "S" },
+          { "t": "har", "r": "V" },
+          { "t": "inte heller", "r": "A" },
+          { "t": "hört", "r": "v" },
+          { "t": "något från honom", "r": "O" }
+        ],
+        "end": ".",
+        "target": "heller",
+        "no_target_reason": null,
+        "tense": "perfect",
+        "explain": "Perfect tense pairs 'har' (2nd place) with supine 'hört', with 'inte heller' tucked between them."
+      },
+      {
+        "type": "future",
+        "sv": "Han ska inte heller jobba på fredag.",
+        "en": "He isn't going to work on Friday either.",
+        "chunks": [
+          { "t": "Han", "r": "S" },
+          { "t": "ska", "r": "V" },
+          { "t": "inte heller", "r": "A" },
+          { "t": "jobba", "r": "v" },
+          { "t": "på fredag", "r": "X" }
+        ],
+        "end": ".",
+        "target": "heller",
+        "no_target_reason": null,
+        "tense": "future",
+        "explain": "Future plan uses 'ska' (2nd place) + 'inte heller' + infinitive 'jobba'."
+      },
+      {
+        "type": "bisats_neg",
+        "sv": "Sara säger att hon inte heller hinner fika.",
+        "en": "Sara says that she doesn't have time for fika either.",
+        "chunks": [
+          { "t": "Sara", "r": "S", "pn": true },
+          { "t": "säger", "r": "V" },
+          { "t": "att", "r": "C" },
+          { "t": "hon", "r": "S" },
+          { "t": "inte", "r": "A" },
+          { "t": "heller", "r": "A" },
+          { "t": "hinner", "r": "V" },
+          { "t": "fika", "r": "v" }
+        ],
+        "end": ".",
+        "target": "heller",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Main clause is V2 ('Sara säger'). After 'att', BIFF order puts 'inte heller' before finite verb 'hinner'."
+      }
+    ]
+  },
+  {
+    "id": "hw0091",
+    "rank": 307,
+    "lemma": "riktigt",
+    "pos": "adverb",
+    "cefr": "A1",
+    "en": "really / quite / properly",
+    "en_more": [
+      "not quite (inte riktigt)",
+      "truly"
+    ],
+    "forms": {},
+    "why_hard": "Has two everyday jobs: before an adjective it means 'really' ('riktigt bra'), and with 'inte' it means 'not quite' ('Jag vet inte riktigt').",
+    "hook": "From 'riktig' (real/proper): 'riktigt bra' = 'really good'; 'inte riktigt' = 'not quite'.",
+    "false_friend": null,
+    "sound": {
+      "trap": null,
+      "tip": "The 'g' is silent in natural speech, so 'riktigt' sounds like 'RIK-tit' (short 'i').",
+      "accent": 2
+    },
+    "sentences": [
+      {
+        "type": "subject_first",
+        "sv": "Det här brödet är riktigt gott.",
+        "en": "This bread is really delicious.",
+        "chunks": [
+          { "t": "Det här brödet", "r": "S" },
+          { "t": "är", "r": "V" },
+          { "t": "riktigt gott", "r": "X" }
+        ],
+        "end": ".",
+        "target": "riktigt",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Subject 'Det här brödet' is 1st, verb 'är' is 2nd (V2), and 'riktigt' intensifies 'gott' ('really good')."
+      },
+      {
+        "type": "object_first",
+        "sv": "I dag är det riktigt skönt ute.",
+        "en": "Today it is really pleasant outside.",
+        "chunks": [
+          { "t": "I dag", "r": "F" },
+          { "t": "är", "r": "V" },
+          { "t": "det", "r": "S" },
+          { "t": "riktigt skönt ute", "r": "X" }
+        ],
+        "end": ".",
+        "target": "riktigt",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Time phrase 'I dag' takes 1st place (F), V2 keeps 'är' 2nd and 'det' 3rd, followed by 'riktigt skönt'."
+      },
+      {
+        "type": "question",
+        "sv": "Är du riktigt säker på adressen?",
+        "en": "Are you really sure about the address?",
+        "chunks": [
+          { "t": "Är", "r": "V" },
+          { "t": "du", "r": "S" },
+          { "t": "riktigt säker", "r": "X" },
+          { "t": "på adressen", "r": "X" }
+        ],
+        "end": "?",
+        "target": "riktigt",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Yes/no question opens with verb 'Är' then subject 'du', followed by 'riktigt säker'."
+      },
+      {
+        "type": "past",
+        "sv": "Vi hade det riktigt mysigt i går.",
+        "en": "We had a really cozy time yesterday.",
+        "chunks": [
+          { "t": "Vi", "r": "S" },
+          { "t": "hade", "r": "V" },
+          { "t": "det", "r": "O" },
+          { "t": "riktigt mysigt", "r": "X" },
+          { "t": "i går", "r": "X" }
+        ],
+        "end": ".",
+        "target": "riktigt",
+        "no_target_reason": null,
+        "tense": "past",
+        "explain": "Past verb 'hade' sits in 2nd place (V2) after 'Vi', followed by 'det riktigt mysigt'."
+      },
+      {
+        "type": "perfect",
+        "sv": "Hon har inte riktigt bestämt sig ännu.",
+        "en": "She hasn't quite made up her mind yet.",
+        "chunks": [
+          { "t": "Hon", "r": "S" },
+          { "t": "har", "r": "V" },
+          { "t": "inte riktigt", "r": "A" },
+          { "t": "bestämt", "r": "v" },
+          { "t": "sig", "r": "O" },
+          { "t": "ännu", "r": "X" }
+        ],
+        "end": ".",
+        "target": "riktigt",
+        "no_target_reason": null,
+        "tense": "perfect",
+        "explain": "Perfect tense pairs 'har' (2nd place) with supine 'bestämt'; here 'inte riktigt' means 'not quite'."
+      },
+      {
+        "type": "future",
+        "sv": "Det kommer att bli riktigt roligt i sommar.",
+        "en": "It is going to be really fun this summer.",
+        "chunks": [
+          { "t": "Det", "r": "S" },
+          { "t": "kommer", "r": "V" },
+          { "t": "att bli", "r": "v" },
+          { "t": "riktigt roligt", "r": "X" },
+          { "t": "i sommar", "r": "X" }
+        ],
+        "end": ".",
+        "target": "riktigt",
+        "no_target_reason": null,
+        "tense": "future",
+        "explain": "Future prediction uses 'kommer' (2nd place) + 'att bli', followed by 'riktigt roligt'."
+      },
+      {
+        "type": "bisats_neg",
+        "sv": "Han sa att han inte riktigt förstod frågan.",
+        "en": "He said that he didn't quite understand the question.",
+        "chunks": [
+          { "t": "Han", "r": "S" },
+          { "t": "sa", "r": "V" },
+          { "t": "att", "r": "C" },
+          { "t": "han", "r": "S" },
+          { "t": "inte", "r": "A" },
+          { "t": "riktigt", "r": "A" },
+          { "t": "förstod", "r": "V" },
+          { "t": "frågan", "r": "O" }
+        ],
+        "end": ".",
+        "target": "riktigt",
+        "no_target_reason": null,
+        "tense": "past",
+        "explain": "Main clause is V2 ('Han sa'). After 'att', BIFF order places 'inte riktigt' ('not quite') before verb 'förstod'."
+      }
+    ]
+  },
+  {
+    "id": "hw0092",
+    "rank": 321,
+    "lemma": "bland annat",
+    "pos": "adverb",
+    "cefr": "A1",
+    "en": "among other things",
+    "en_more": [
+      "for example / including",
+      "abbreviated 'bl.a.'"
+    ],
+    "forms": {},
+    "why_hard": "Two-word phrase (often written 'bl.a.') that Swedes use constantly in speech and news where English says 'including / among other things / such as'.",
+    "hook": "'bland' (among) + 'annat' (other) = 'among other things' (bl.a.).",
+    "false_friend": null,
+    "sound": {
+      "trap": null,
+      "tip": "Short 'a' in both words; 'bland annat' flows smoothly with stress on 'AN-nat'.",
+      "accent": 2
+    },
+    "sentences": [
+      {
+        "type": "subject_first",
+        "sv": "Butiken säljer bland annat färskt bröd.",
+        "en": "The shop sells fresh bread, among other things.",
+        "chunks": [
+          { "t": "Butiken", "r": "S" },
+          { "t": "säljer", "r": "V" },
+          { "t": "bland annat", "r": "A" },
+          { "t": "färskt bröd", "r": "O" }
+        ],
+        "end": ".",
+        "target": "bland annat",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Subject 'Butiken' is 1st, verb 'säljer' is 2nd (V2), and 'bland annat' introduces one example."
+      },
+      {
+        "type": "object_first",
+        "sv": "Bland annat gillar jag att laga mat.",
+        "en": "Among other things, I like to cook.",
+        "chunks": [
+          { "t": "Bland annat", "r": "F" },
+          { "t": "gillar", "r": "V" },
+          { "t": "jag", "r": "S" },
+          { "t": "att laga mat", "r": "O" }
+        ],
+        "end": ".",
+        "target": "Bland annat",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "'Bland annat' fronts to 1st place (F), so V2 keeps verb 'gillar' 2nd and pushes subject 'jag' to 3rd."
+      },
+      {
+        "type": "question",
+        "sv": "Ingår frukost bland annat i priset?",
+        "en": "Is breakfast included in the price, among other things?",
+        "chunks": [
+          { "t": "Ingår", "r": "V" },
+          { "t": "frukost", "r": "S" },
+          { "t": "bland annat", "r": "A" },
+          { "t": "i priset", "r": "X" }
+        ],
+        "end": "?",
+        "target": "bland annat",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Yes/no question opens with verb 'Ingår' then subject 'frukost', followed by 'bland annat'."
+      },
+      {
+        "type": "past",
+        "sv": "Vi besökte bland annat ett museum i går.",
+        "en": "Yesterday we visited a museum, among other things.",
+        "chunks": [
+          { "t": "Vi", "r": "S" },
+          { "t": "besökte", "r": "V" },
+          { "t": "bland annat", "r": "A" },
+          { "t": "ett museum", "r": "O" },
+          { "t": "i går", "r": "X" }
+        ],
+        "end": ".",
+        "target": "bland annat",
+        "no_target_reason": null,
+        "tense": "past",
+        "explain": "Past verb 'besökte' sits in 2nd place (V2) after 'Vi', followed directly by 'bland annat'."
+      },
+      {
+        "type": "perfect",
+        "sv": "Hon har bland annat jobbat på sjukhus.",
+        "en": "She has worked at a hospital, among other places.",
+        "chunks": [
+          { "t": "Hon", "r": "S" },
+          { "t": "har", "r": "V" },
+          { "t": "bland annat", "r": "A" },
+          { "t": "jobbat", "r": "v" },
+          { "t": "på sjukhus", "r": "X" }
+        ],
+        "end": ".",
+        "target": "bland annat",
+        "no_target_reason": null,
+        "tense": "perfect",
+        "explain": "Perfect tense pairs 'har' (2nd place) with supine 'jobbat', with 'bland annat' tucked between them."
+      },
+      {
+        "type": "future",
+        "sv": "Vi ska bland annat prata om budgeten.",
+        "en": "We will talk about the budget, among other things.",
+        "chunks": [
+          { "t": "Vi", "r": "S" },
+          { "t": "ska", "r": "V" },
+          { "t": "bland annat", "r": "A" },
+          { "t": "prata", "r": "v" },
+          { "t": "om budgeten", "r": "X" }
+        ],
+        "end": ".",
+        "target": "bland annat",
+        "no_target_reason": null,
+        "tense": "future",
+        "explain": "Future plan puts 'ska' in 2nd place (V2), 'bland annat' right after it, then infinitive 'prata'."
+      },
+      {
+        "type": "bisats_neg",
+        "sv": "Hon nämnde att kursen bland annat inte har prov.",
+        "en": "She mentioned that the course has no exams, among other things.",
+        "chunks": [
+          { "t": "Hon", "r": "S" },
+          { "t": "nämnde", "r": "V" },
+          { "t": "att", "r": "C" },
+          { "t": "kursen", "r": "S" },
+          { "t": "bland annat", "r": "A" },
+          { "t": "inte", "r": "A" },
+          { "t": "har", "r": "V" },
+          { "t": "prov", "r": "O" }
+        ],
+        "end": ".",
+        "target": "bland annat",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Main clause is V2 ('Hon nämnde'). After 'att', BIFF order puts 'bland annat' and 'inte' before verb 'har'."
+      }
+    ]
+  },
+  {
+    "id": "hw0093",
+    "rank": 327,
+    "lemma": "val",
+    "pos": "noun",
+    "cefr": "A1",
+    "en": "choice / election",
+    "en_more": [
+      "option",
+      "vote (in politics)"
+    ],
+    "forms": {
+      "noun": {
+        "gender": "ett",
+        "indef_sg": "val",
+        "def_sg": "valet",
+        "indef_pl": "val",
+        "def_pl": "valen"
+      }
+    },
+    "why_hard": "Short 'ett' noun with zero plural ('ett val, flera val') that covers both an everyday 'choice' and a political 'election'. (As an en-word, 'en val' means 'a whale'!)",
+    "hook": "'ett val' = a CHOICE (or election) — think of 'välj!' (choose!).",
+    "false_friend": null,
+    "sound": {
+      "trap": null,
+      "tip": "Long dark 'a' (like 'ah' in 'father'): 'vahl'.",
+      "accent": 1
+    },
+    "sentences": [
+      {
+        "type": "subject_first",
+        "sv": "Det här är ett svårt val för mig.",
+        "en": "This is a hard choice for me.",
+        "chunks": [
+          { "t": "Det här", "r": "S" },
+          { "t": "är", "r": "V" },
+          { "t": "ett svårt val", "r": "O" },
+          { "t": "för mig", "r": "X" }
+        ],
+        "end": ".",
+        "target": "val",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Subject 'Det här' is 1st, verb 'är' is 2nd (V2), and ett-noun 'ett svårt val' follows."
+      },
+      {
+        "type": "object_first",
+        "sv": "Det valet förstår jag mycket väl.",
+        "en": "I understand that choice very well.",
+        "chunks": [
+          { "t": "Det valet", "r": "O" },
+          { "t": "förstår", "r": "V" },
+          { "t": "jag", "r": "S" },
+          { "t": "mycket väl", "r": "X" }
+        ],
+        "end": ".",
+        "target": "valet",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Definite object 'Det valet' fronts to 1st place, so V2 keeps 'förstår' 2nd and pushes subject 'jag' to 3rd."
+      },
+      {
+        "type": "question",
+        "sv": "Har vi något annat val i dag?",
+        "en": "Do we have any other choice today?",
+        "chunks": [
+          { "t": "Har", "r": "V" },
+          { "t": "vi", "r": "S" },
+          { "t": "något annat val", "r": "O" },
+          { "t": "i dag", "r": "X" }
+        ],
+        "end": "?",
+        "target": "val",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Yes/no question opens with verb 'Har' then subject 'vi'; 'något annat' agrees with ett-noun 'val'."
+      },
+      {
+        "type": "past",
+        "sv": "Många röstade i valet i september.",
+        "en": "Many people voted in the election in September.",
+        "chunks": [
+          { "t": "Många", "r": "S" },
+          { "t": "röstade", "r": "V" },
+          { "t": "i valet", "r": "X" },
+          { "t": "i september", "r": "X" }
+        ],
+        "end": ".",
+        "target": "valet",
+        "no_target_reason": null,
+        "tense": "past",
+        "explain": "Past verb 'röstade' sits in 2nd place (V2) after 'Många'; here 'valet' means 'the election'."
+      },
+      {
+        "type": "perfect",
+        "sv": "Hon har gjort flera kloka val i livet.",
+        "en": "She has made several wise choices in life.",
+        "chunks": [
+          { "t": "Hon", "r": "S" },
+          { "t": "har", "r": "V" },
+          { "t": "gjort", "r": "v" },
+          { "t": "flera kloka val", "r": "O" },
+          { "t": "i livet", "r": "X" }
+        ],
+        "end": ".",
+        "target": "val",
+        "no_target_reason": null,
+        "tense": "perfect",
+        "explain": "Perfect tense pairs 'har' (2nd place) with supine 'gjort'; ett-noun 'val' keeps the same form in plural."
+      },
+      {
+        "type": "future",
+        "sv": "Vi kommer att stå inför ett viktigt val.",
+        "en": "We will face an important choice.",
+        "chunks": [
+          { "t": "Vi", "r": "S" },
+          { "t": "kommer", "r": "V" },
+          { "t": "att stå inför", "r": "v" },
+          { "t": "ett viktigt val", "r": "O" }
+        ],
+        "end": ".",
+        "target": "val",
+        "no_target_reason": null,
+        "tense": "future",
+        "explain": "Future prediction uses 'kommer' (2nd place) + 'att stå inför' ('face') + ett-noun 'ett viktigt val'."
+      },
+      {
+        "type": "bisats_neg",
+        "sv": "Han säger att han inte ångrar sitt val.",
+        "en": "He says that he does not regret his choice.",
+        "chunks": [
+          { "t": "Han", "r": "S" },
+          { "t": "säger", "r": "V" },
+          { "t": "att", "r": "C" },
+          { "t": "han", "r": "S" },
+          { "t": "inte", "r": "A" },
+          { "t": "ångrar", "r": "V" },
+          { "t": "sitt val", "r": "O" }
+        ],
+        "end": ".",
+        "target": "val",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Main clause is V2 ('Han säger'). After 'att', BIFF order puts 'inte' before verb 'ångrar'."
+      }
+    ]
+  },
+  {
+    "id": "hw0094",
+    "rank": 329,
+    "lemma": "egentligen",
+    "pos": "adverb",
+    "cefr": "A1",
+    "en": "actually / really",
+    "en_more": [
+      "strictly speaking",
+      "in fact"
+    ],
+    "forms": {},
+    "why_hard": "Long 4-syllable sentence adverb that Swedes use constantly to soften questions ('Vad menar du egentligen?') or contrast theory with reality.",
+    "hook": "From 'egen' (own/true): 'egentligen' = 'in its own true sense' → 'actually'.",
+    "false_friend": null,
+    "sound": {
+      "trap": null,
+      "tip": "Stress falls on '-gent-', and in speech the 't' often fades: 'e-JENK-li-gen'.",
+      "accent": 1
+    },
+    "sentences": [
+      {
+        "type": "subject_first",
+        "sv": "Jag bor egentligen i Uppsala men jobbar här.",
+        "en": "I actually live in Uppsala, though I work here.",
+        "chunks": [
+          { "t": "Jag", "r": "S" },
+          { "t": "bor", "r": "V" },
+          { "t": "egentligen", "r": "A" },
+          { "t": "i Uppsala", "r": "X", "pn": true },
+          { "t": "men jobbar här", "r": "X" }
+        ],
+        "end": ".",
+        "target": "egentligen",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Subject 'Jag' is 1st, verb 'bor' is 2nd (V2), and sentence adverb 'egentligen' sits right after the verb."
+      },
+      {
+        "type": "object_first",
+        "sv": "Egentligen vill jag stanna hemma i kväll.",
+        "en": "Actually, I want to stay home tonight.",
+        "chunks": [
+          { "t": "Egentligen", "r": "F" },
+          { "t": "vill", "r": "V" },
+          { "t": "jag", "r": "S" },
+          { "t": "stanna", "r": "v" },
+          { "t": "hemma i kväll", "r": "X" }
+        ],
+        "end": ".",
+        "target": "Egentligen",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Adverb 'Egentligen' takes 1st place (F), so V2 keeps modal 'vill' 2nd and pushes subject 'jag' to 3rd."
+      },
+      {
+        "type": "question",
+        "sv": "Vad betyder det här ordet egentligen?",
+        "en": "What does this word actually mean?",
+        "chunks": [
+          { "t": "Vad", "r": "Q" },
+          { "t": "betyder", "r": "V" },
+          { "t": "det här ordet", "r": "S" },
+          { "t": "egentligen", "r": "A" }
+        ],
+        "end": "?",
+        "target": "egentligen",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Question word 'Vad' is 1st, verb 'betyder' is 2nd (V2), subject 'det här ordet' is 3rd, and 'egentligen' softens the question."
+      },
+      {
+        "type": "past",
+        "sv": "Vi tänkte egentligen åka till kusten i går.",
+        "en": "We actually planned to go to the coast yesterday.",
+        "chunks": [
+          { "t": "Vi", "r": "S" },
+          { "t": "tänkte", "r": "V" },
+          { "t": "egentligen", "r": "A" },
+          { "t": "åka", "r": "v" },
+          { "t": "till kusten i går", "r": "X" }
+        ],
+        "end": ".",
+        "target": "egentligen",
+        "no_target_reason": null,
+        "tense": "past",
+        "explain": "Past verb 'tänkte' sits in 2nd place (V2) after 'Vi', followed directly by 'egentligen'."
+      },
+      {
+        "type": "perfect",
+        "sv": "Hon har egentligen aldrig gillat vinter.",
+        "en": "She has actually never liked winter.",
+        "chunks": [
+          { "t": "Hon", "r": "S" },
+          { "t": "har", "r": "V" },
+          { "t": "egentligen", "r": "A" },
+          { "t": "aldrig", "r": "A" },
+          { "t": "gillat", "r": "v" },
+          { "t": "vinter", "r": "O" }
+        ],
+        "end": ".",
+        "target": "egentligen",
+        "no_target_reason": null,
+        "tense": "perfect",
+        "explain": "Perfect tense pairs 'har' (2nd place) with supine 'gillat', with 'egentligen aldrig' tucked between them."
+      },
+      {
+        "type": "future",
+        "sv": "Jag ska egentligen sluta klockan fyra i dag.",
+        "en": "I am actually supposed to finish at four today.",
+        "chunks": [
+          { "t": "Jag", "r": "S" },
+          { "t": "ska", "r": "V" },
+          { "t": "egentligen", "r": "A" },
+          { "t": "sluta", "r": "v" },
+          { "t": "klockan fyra i dag", "r": "X" }
+        ],
+        "end": ".",
+        "target": "egentligen",
+        "no_target_reason": null,
+        "tense": "future",
+        "explain": "Future schedule uses 'ska' (2nd place) + 'egentligen' + infinitive 'sluta'."
+      },
+      {
+        "type": "bisats_neg",
+        "sv": "Han erkände att han egentligen inte gillar kaffe.",
+        "en": "He admitted that he doesn't actually like coffee.",
+        "chunks": [
+          { "t": "Han", "r": "S" },
+          { "t": "erkände", "r": "V" },
+          { "t": "att", "r": "C" },
+          { "t": "han", "r": "S" },
+          { "t": "egentligen", "r": "A" },
+          { "t": "inte", "r": "A" },
+          { "t": "gillar", "r": "V" },
+          { "t": "kaffe", "r": "O" }
+        ],
+        "end": ".",
+        "target": "egentligen",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Main clause is V2 ('Han erkände'). After 'att', BIFF order puts 'egentligen inte' before verb 'gillar'."
+      }
+    ]
+  },
+  {
+    "id": "hw0095",
+    "rank": 330,
+    "lemma": "inför",
+    "pos": "prep",
+    "cefr": "A1",
+    "en": "ahead of / before / facing",
+    "en_more": [
+      "in front of (an audience)",
+      "prior to (a big event)"
+    ],
+    "forms": {},
+    "why_hard": "More specific than 'före' (plain 'before'): 'inför' means 'ahead of / preparing for' an upcoming event ('inför provet', 'inför helgen') or 'in front of' a group.",
+    "hook": "'in' + 'för' (before) = standing right BEFORE an event → 'ahead of / facing'.",
+    "false_friend": null,
+    "sound": {
+      "trap": null,
+      "tip": "Stress falls on 'in-' (short 'i'), then a rounded 'ö' in '-för': 'IN-för'.",
+      "accent": 2
+    },
+    "sentences": [
+      {
+        "type": "subject_first",
+        "sv": "Jag är lite nervös inför intervjun.",
+        "en": "I am a bit nervous ahead of the interview.",
+        "chunks": [
+          { "t": "Jag", "r": "S" },
+          { "t": "är", "r": "V" },
+          { "t": "lite nervös", "r": "X" },
+          { "t": "inför intervjun", "r": "X" }
+        ],
+        "end": ".",
+        "target": "inför",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Subject 'Jag' is 1st, verb 'är' is 2nd (V2), and 'inför intervjun' means 'ahead of / facing the interview'."
+      },
+      {
+        "type": "object_first",
+        "sv": "Inför resan packar vi bara lätt.",
+        "en": "Ahead of the trip, we are only packing light.",
+        "chunks": [
+          { "t": "Inför resan", "r": "F" },
+          { "t": "packar", "r": "V" },
+          { "t": "vi", "r": "S" },
+          { "t": "bara lätt", "r": "X" }
+        ],
+        "end": ".",
+        "target": "Inför",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Prepositional phrase 'Inför resan' takes 1st place (F), so V2 keeps 'packar' 2nd and pushes 'vi' to 3rd."
+      },
+      {
+        "type": "question",
+        "sv": "Är du redo inför provet i morgon?",
+        "en": "Are you ready for the test tomorrow?",
+        "chunks": [
+          { "t": "Är", "r": "V" },
+          { "t": "du", "r": "S" },
+          { "t": "redo", "r": "X" },
+          { "t": "inför provet i morgon", "r": "X" }
+        ],
+        "end": "?",
+        "target": "inför",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Yes/no question opens with verb 'Är' then subject 'du', followed by 'inför provet'."
+      },
+      {
+        "type": "past",
+        "sv": "Hon höll ett tal inför hela skolan.",
+        "en": "She gave a speech in front of the whole school.",
+        "chunks": [
+          { "t": "Hon", "r": "S" },
+          { "t": "höll", "r": "V" },
+          { "t": "ett tal", "r": "O" },
+          { "t": "inför hela skolan", "r": "X" }
+        ],
+        "end": ".",
+        "target": "inför",
+        "no_target_reason": null,
+        "tense": "past",
+        "explain": "Past verb 'höll' is 2nd (V2) after 'Hon'; here 'inför' means 'in front of' an audience."
+      },
+      {
+        "type": "perfect",
+        "sv": "Vi har handlat mat inför helgen.",
+        "en": "We have bought groceries ahead of the weekend.",
+        "chunks": [
+          { "t": "Vi", "r": "S" },
+          { "t": "har", "r": "V" },
+          { "t": "handlat", "r": "v" },
+          { "t": "mat", "r": "O" },
+          { "t": "inför helgen", "r": "X" }
+        ],
+        "end": ".",
+        "target": "inför",
+        "no_target_reason": null,
+        "tense": "perfect",
+        "explain": "Perfect tense pairs 'har' (2nd place) with supine 'handlat', followed by 'inför helgen'."
+      },
+      {
+        "type": "future",
+        "sv": "Laget ska träna extra inför matchen.",
+        "en": "The team will practice extra ahead of the match.",
+        "chunks": [
+          { "t": "Laget", "r": "S" },
+          { "t": "ska", "r": "V" },
+          { "t": "träna extra", "r": "v" },
+          { "t": "inför matchen", "r": "X" }
+        ],
+        "end": ".",
+        "target": "inför",
+        "no_target_reason": null,
+        "tense": "future",
+        "explain": "Future plan uses 'ska' (2nd place) + infinitive 'träna', followed by 'inför matchen'."
+      },
+      {
+        "type": "bisats_neg",
+        "sv": "Ali säger att han inte känner stress inför flytten.",
+        "en": "Ali says that he doesn't feel stressed ahead of the move.",
+        "chunks": [
+          { "t": "Ali", "r": "S", "pn": true },
+          { "t": "säger", "r": "V" },
+          { "t": "att", "r": "C" },
+          { "t": "han", "r": "S" },
+          { "t": "inte", "r": "A" },
+          { "t": "känner", "r": "V" },
+          { "t": "stress", "r": "O" },
+          { "t": "inför flytten", "r": "X" }
+        ],
+        "end": ".",
+        "target": "inför",
+        "no_target_reason": null,
+        "tense": "present",
+        "explain": "Main clause is V2 ('Ali säger'). After 'att', BIFF order places 'inte' before verb 'känner'."
+      }
+    ]
+  }
+]

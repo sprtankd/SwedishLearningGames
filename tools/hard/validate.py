@@ -294,10 +294,10 @@ def validate_word_file(path: Path, index_by_id: dict) -> tuple[int, list[str]]:
                 if not has_v:
                     errors.append(f"{sp}: perfect must have a 'v' (supine) chunk (roles={roles})")
 
-            # future: has ska or "kommer att"
+            # future: has ska or "kommer att" (adverbs may sit between: "kommer inte/nog/knappast att")
             if st == "future":
                 sv_low = sv.lower()
-                has_fut = bool(re.search(r"\bska\b", sv_low)) or ("kommer att" in sv_low)
+                has_fut = bool(re.search(r"\bska\b", sv_low)) or bool(re.search(r"\bkommer(\s+\w+){0,2}\s+att\b", sv_low))
                 if not has_fut:
                     errors.append(f"{sp}: future must contain 'ska' or 'kommer att' (sv={sv!r})")
 

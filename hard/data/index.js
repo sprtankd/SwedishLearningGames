@@ -5,7 +5,9 @@ window.HARD_INDEX = {
   "files": [
     "words_00.js",
     "words_01.js",
+    "words_02.js",
     "words_05.js",
+    "words_06.js",
     "words_09.js",
     "words_13.js",
     "words_17.js"
