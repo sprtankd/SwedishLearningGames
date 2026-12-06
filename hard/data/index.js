@@ -20,7 +20,8 @@ window.HARD_INDEX = {
     "words_15.js",
     "words_16.js",
     "words_17.js",
-    "words_18.js"
+    "words_18.js",
+    "words_19.js"
   ],
   "words": [
     {
