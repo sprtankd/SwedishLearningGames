@@ -154,19 +154,44 @@
       const prefix = voice === "B" ? "B|" : "";
       if (window.HARD_AUDIO[prefix + raw]) return window.HARD_AUDIO[prefix + raw];
       if (window.HARD_AUDIO[prefix + stripped]) return window.HARD_AUDIO[prefix + stripped];
-      if (voice === "B") {
-        // Fallback to Voice A clip if B clip missing
-        if (window.HARD_AUDIO[raw]) return window.HARD_AUDIO[raw];
-        if (window.HARD_AUDIO[stripped]) return window.HARD_AUDIO[stripped];
+      return null; // no silent swap to the other voice: play() decides what to do
+    },
+    // A male Swedish browser voice (Edge has "Mattias Online"; iPhone may have "Oskar"), or null
+    maleVoice() {
+      if (!("speechSynthesis" in window)) return null;
+      const vs = speechSynthesis.getVoices().filter(v => /^sv/i.test(v.lang));
+      return vs.find(v => /mattias/i.test(v.name)) || vs.find(v => /oskar|bengt|alvar|\bmale\b/i.test(v.name)) || null;
+    },
+    sayVoiceB(text) {
+      const v = this.maleVoice();
+      if (!v) return false;
+      if (typeof Speech !== "undefined") Speech.stopAll();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = "sv-SE";
+      u.rate = 0.88;
+      u.voice = v;
+      speechSynthesis.speak(u);
+      return true;
+    },
+    noteBMissing() {
+      if (this.bNoted) return;
+      this.bNoted = true;
+      if (typeof toast === "function") {
+        toast("🎙️ Mattias has not recorded this word yet, so you hear Sofie. His recordings are being added.", 6000);
       }
-      return null;
     },
     hasClip(text, voice) {
       return !!this.lookup(text, voice || "A");
     },
     play(text, voice, silentAutoplay, onUnavailable) {
       if (!text) return;
-      const f = this.lookup(text, voice || "A");
+      let f = this.lookup(text, voice || "A");
+      if (!f && voice === "B") {
+        // No Mattias clip yet: a male browser voice if this device has one, else Sofie's clip and say so once
+        if (!silentAutoplay && this.sayVoiceB(text)) return;
+        f = this.lookup(text, "A");
+        if (f && !silentAutoplay) this.noteBMissing();
+      }
       if (f) {
         try {
           if (typeof Speech !== "undefined") Speech.stopAll();
@@ -2810,7 +2835,7 @@
       </div>`;
     bindWordCardVoices(word);
     $$("[data-sheet-play]").forEach(b => {
-      b.onclick = () => HardAudio.play(sents[+b.dataset.sheetPlay].sv, +b.dataset.sheetPlay % 2 ? "B" : "A", false);
+      b.onclick = () => HardAudio.play(sents[+b.dataset.sheetPlay].sv, "A", false);
     });
     $("#sheet-back").onclick = () => {
       if (typeof Speech !== "undefined") Speech.stopAll();
