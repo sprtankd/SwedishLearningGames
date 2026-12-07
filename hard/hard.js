@@ -194,13 +194,8 @@
       }
       if (f) {
         try {
-          if (typeof Speech !== "undefined") Speech.stopAll();
-          const a = this.cache[f] || (this.cache[f] = new Audio("audio/" + f));
-          a.onended = null;
-          a.currentTime = 0;
-          a.playbackRate = 1;
-          if (typeof Speech !== "undefined") Speech.now = a;
-          const p = a.play();
+          // Speech.clip mixes with background music (Web Audio) instead of pausing it
+          const p = Speech.clip(f, 1);
           if (p && typeof p.catch === "function") {
             p.catch(() => {
               if (!silentAutoplay && hasSwedishSpeech(text)) {

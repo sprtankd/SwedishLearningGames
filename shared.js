@@ -64,6 +64,84 @@ const Store = {
   seenCount() { return Object.keys(this.load().srs).length; }
 };
 
+/* ---------- mix-friendly playback ----------
+   On phones an <audio> element grabs audio focus and pauses background
+   music (YouTube, Spotify…). Web Audio mixes with it instead, so clips
+   play on top of the music. iOS: the "ambient" audio session also mixes
+   (note: ambient sound follows the ring/silent switch). If Web Audio
+   can't play a clip we fall back to <audio> so nothing goes silent. */
+try { if (navigator.audioSession) navigator.audioSession.type = "ambient"; } catch (e) {}
+const MixAudio = {
+  ctx: null,
+  bufs: new Map(),
+  max: 120, // decoded clips kept in memory (LRU)
+  get() {
+    if (!this.ctx) try {
+      const C = window.AudioContext || window.webkitAudioContext;
+      if (C) this.ctx = new C();
+    } catch (e) {}
+    return this.ctx;
+  },
+  unlock() {
+    const c = MixAudio.get();
+    if (c && c.state !== "running") { try { c.resume(); } catch (e) {} }
+  },
+  ready() {
+    const c = this.get();
+    if (!c) return Promise.reject(new Error("no web audio"));
+    if (c.state === "running") return Promise.resolve(c);
+    return new Promise((res, rej) => {
+      let done = false;
+      const fin = ok => { if (done) return; done = true; clearTimeout(t); ok && c.state === "running" ? res(c) : rej(new Error("suspended")); };
+      const t = setTimeout(() => fin(false), 800);
+      try { Promise.resolve(c.resume()).then(() => fin(true), () => fin(false)); } catch (e) { fin(false); }
+    });
+  },
+  load(url) {
+    if (this.bufs.has(url)) {
+      const hit = this.bufs.get(url);
+      this.bufs.delete(url); this.bufs.set(url, hit);
+      return hit;
+    }
+    const c = this.get();
+    const p = fetch(url)
+      .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.arrayBuffer(); })
+      .then(ab => new Promise((res, rej) => {
+        const q = c.decodeAudioData(ab, res, rej); // callback form for older Safari
+        if (q && typeof q.then === "function") q.then(res, rej);
+      }));
+    p.catch(() => this.bufs.delete(url));
+    this.bufs.set(url, p);
+    while (this.bufs.size > this.max) this.bufs.delete(this.bufs.keys().next().value);
+    return p;
+  },
+  // Returns an <audio>-like handle: pause(), onended, plus a `started` promise.
+  play(url, rate) {
+    const h = {
+      stopped: false, src: null, onended: null,
+      pause() {
+        this.stopped = true;
+        if (this.src) { try { this.src.onended = null; this.src.stop(); } catch (e) {} this.src = null; }
+      }
+    };
+    if (!this.get()) { h.started = Promise.reject(new Error("no web audio")); return h; }
+    h.started = Promise.all([this.ready(), this.load(url)]).then(([c, buf]) => {
+      if (h.stopped) return h;
+      const s = c.createBufferSource();
+      s.buffer = buf;
+      s.playbackRate.value = rate || 1;
+      s.connect(c.destination);
+      s.onended = () => { if (h.src === s) h.src = null; if (!h.stopped && h.onended) h.onended(); };
+      h.src = s;
+      s.start();
+      return h;
+    });
+    return h;
+  }
+};
+["pointerdown", "touchend", "click", "keydown"].forEach(ev =>
+  window.addEventListener(ev, MixAudio.unlock, { capture: true, passive: true }));
+
 /* ---------- authentic Swedish audio ----------
    1) Native-speaker recordings (audio/ folder, mapped in audio-map.js)
    2) Swedish TTS voice — STRICTLY sv-SE; we never let an English voice
@@ -86,14 +164,28 @@ const Speech = {
     if (this.now) { this.now.pause(); this.now = null; }
     if ("speechSynthesis" in window) speechSynthesis.cancel();
   },
-  playFile(f, rate) {
+  seq: 0,
+  // Play audio/<f> without pausing background music; resolves when playing,
+  // rejects only if both Web Audio and the <audio> fallback fail.
+  clip(f, rate, onended) {
     this.stopAll();
-    const a = this.cache[f] || (this.cache[f] = new Audio("audio/" + f));
-    a.onended = null;
-    a.currentTime = 0;
-    a.playbackRate = rate && rate < 0.85 ? 0.72 : 1; // recordings are natural speed
-    this.now = a;
-    return a.play();
+    const my = ++this.seq;
+    const url = "audio/" + f;
+    const h = MixAudio.play(url, rate);
+    h.onended = onended || null;
+    this.now = h;
+    return h.started.catch(() => {
+      if (h.stopped || this.seq !== my) return h; // user already moved on
+      const a = this.cache[f] || (this.cache[f] = new Audio(url));
+      a.onended = onended || null;
+      a.currentTime = 0;
+      a.playbackRate = rate || 1;
+      this.now = a;
+      return a.play();
+    });
+  },
+  playFile(f, rate) {
+    return this.clip(f, rate && rate < 0.85 ? 0.72 : 1); // recordings are natural speed
   },
   say(text, rate) {
     // multi-part demos like "kall ... kär": play recordings in sequence
@@ -107,15 +199,13 @@ const Speech = {
     this.tts(text, rate);
   },
   sayQueue(files, rate) {
-    this.stopAll();
+    const r = rate && rate < 0.85 ? 0.72 : 1;
     const next = i => {
       if (i >= files.length) return;
-      const a = this.cache[files[i]] || (this.cache[files[i]] = new Audio("audio/" + files[i]));
-      a.onended = () => setTimeout(() => next(i + 1), 350);
-      a.currentTime = 0;
-      a.playbackRate = rate && rate < 0.85 ? 0.72 : 1;
-      this.now = a;
-      a.play().catch(() => {});
+      this.clip(files[i], r, () => {
+        const my = this.seq;
+        setTimeout(() => { if (this.seq === my) next(i + 1); }, 350);
+      }).catch(() => {});
     };
     next(0);
   },
@@ -182,7 +272,7 @@ function toast(html, ms) {
 const Sfx = {
   ctx: null,
   get() {
-    if (!this.ctx) try { this.ctx = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) {}
+    if (!this.ctx) this.ctx = MixAudio.get(); // one shared context (iOS limits them)
     return this.ctx;
   },
   tone(freq, dur, type, gain, when) {
